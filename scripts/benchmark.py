@@ -112,7 +112,7 @@ def run(project: Path, n_queries: int, typos: bool, seed: int, mode: str = "name
             "hit_at_3": any(is_target(b, target) for b in results),
             "snippet_tokens": injected,
             "file_tokens": full,
-            "reduction": 1 - injected / full if full else 0.0,
+            "reduction": round(1 - injected / full, 4) if full else 0.0,
         })
 
     reductions = [r["reduction"] for r in rows]
@@ -127,8 +127,8 @@ def run(project: Path, n_queries: int, typos: bool, seed: int, mode: str = "name
                      else "character heuristic (install tiktoken for BPE counts)",
         "hit_at_1": sum(r["hit_at_1"] for r in rows) / len(rows),
         "hit_at_3": sum(r["hit_at_3"] for r in rows) / len(rows),
-        "mean_reduction": statistics.mean(reductions),
-        "median_reduction": statistics.median(reductions),
+        "mean_reduction": round(statistics.mean(reductions), 4),
+        "median_reduction": round(statistics.median(reductions), 4),
         "rows": rows,
     }
 
