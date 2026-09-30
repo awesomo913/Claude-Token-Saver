@@ -31,7 +31,11 @@ fi
 # 2-minute PyInstaller run. Output goes to logs/ for post-mortem.
 mkdir -p "$repo_root/logs"
 log="$repo_root/logs/post_commit_rebuild_$(date +%Y%m%d_%H%M%S).log"
-nohup python "$repo_root/scripts/ensure_exe_current.py" --quiet \
+# Prefer the repo venv: a bare `python` on PATH may lack PyInstaller.
+py="$repo_root/.venv/Scripts/python.exe"
+[ -x "$py" ] || py="$repo_root/.venv/bin/python"
+[ -x "$py" ] || py=python
+nohup "$py" "$repo_root/scripts/ensure_exe_current.py" --quiet \
     >"$log" 2>&1 < /dev/null &
 disown 2>/dev/null || true
 echo "[post-commit] background rebuild fired -> $log"
