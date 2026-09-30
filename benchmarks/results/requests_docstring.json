@@ -1,0 +1,916 @@
+{
+  "project": "requests",
+  "blocks_indexed": 807,
+  "queries": 100,
+  "mode": "docstring",
+  "typos": false,
+  "seed": 0,
+  "tokenizer": "tiktoken cl100k_base (approximates Claude)",
+  "hit_at_1": 0.46,
+  "hit_at_3": 0.7,
+  "mean_reduction": -0.11511643085924153,
+  "median_reduction": 0.8028672704627295,
+  "rows": [
+    {
+      "query": "Verify that the fragment portion of a URI isn't sent to the server.",
+      "target": "tests/test_lowlevel.py::test_fragment_not_sent_with_request",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1018,
+      "file_tokens": 3732,
+      "reduction": 0.7272240085744909
+    },
+    {
+      "query": "Ensure headers containing leading whitespace raise",
+      "target": "tests/test_requests.py::test_header_no_leading_space",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 289,
+      "file_tokens": 25274,
+      "reduction": 0.9885653240484292
+    },
+    {
+      "query": "Sends a POST request.",
+      "target": "src/requests/api.py::post",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1701,
+      "file_tokens": 1837,
+      "reduction": 0.07403375068045726
+    },
+    {
+      "query": "Send a given PreparedRequest.",
+      "target": "src/requests/sessions.py::send",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 3709,
+      "file_tokens": 7336,
+      "reduction": 0.49441112322791714
+    },
+    {
+      "query": "Tests for function should_bypass_proxies to check if proxy",
+      "target": "tests/test_utils.py::test_should_bypass_proxies",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 784,
+      "file_tokens": 7943,
+      "reduction": 0.9012967392672794
+    },
+    {
+      "query": "warnings are emitted with requests.get",
+      "target": "tests/test_requests.py::test_https_warnings",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 424,
+      "file_tokens": 25274,
+      "reduction": 0.9832238664239931
+    },
+    {
+      "query": "Stream decodes an iterator.",
+      "target": "src/requests/utils.py::stream_decode_response_unicode",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 347,
+      "file_tokens": 8618,
+      "reduction": 0.9597354374564864
+    },
+    {
+      "query": "the server thread exits even if an exception exits the context manager",
+      "target": "tests/test_testserver.py::test_server_finishes_on_error",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 941,
+      "file_tokens": 1118,
+      "reduction": 0.1583184257602862
+    },
+    {
+      "query": "Remove proxy related environment variables for every test.",
+      "target": "tests/conftest.py::clean_proxy_environ",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 891,
+      "file_tokens": 428,
+      "reduction": -1.0817757009345796
+    },
+    {
+      "query": "Raises :class:`HTTPError`, if one occurred.",
+      "target": "src/requests/models.py::raise_for_status",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 317,
+      "file_tokens": 9114,
+      "reduction": 0.9652183454026773
+    },
+    {
+      "query": "Sends a PUT request. Returns :class:`Response` object.",
+      "target": "src/requests/sessions.py::put",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1058,
+      "file_tokens": 7336,
+      "reduction": 0.8557797164667393
+    },
+    {
+      "query": "Produce an appropriate Cookie header string to be sent with `request`, or None.",
+      "target": "src/requests/cookies.py::get_cookie_header",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1592,
+      "file_tokens": 4906,
+      "reduction": 0.6754993885038728
+    },
+    {
+      "query": "Initialize RequestException with `request` and `response` objects.",
+      "target": "src/requests/exceptions.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 937,
+      "reduction": -1.5997865528281752
+    },
+    {
+      "query": "Tests for function should_bypass_proxies to check if proxy",
+      "target": "tests/test_utils.py::test_should_bypass_proxies_win_registry",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 784,
+      "file_tokens": 7943,
+      "reduction": 0.9012967392672794
+    },
+    {
+      "query": "Ensure we correctly throw an InvalidHeader error if multiple",
+      "target": "tests/test_lowlevel.py::test_conflicting_content_lengths",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 119,
+      "file_tokens": 3732,
+      "reduction": 0.9681136120042872
+    },
+    {
+      "query": "Returns a Basic Auth string.",
+      "target": "src/requests/auth.py::_basic_auth_str",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 711,
+      "file_tokens": 2846,
+      "reduction": 0.7501756851721715
+    },
+    {
+      "query": "Un-escape any percent-escape sequences in a URI that are unreserved",
+      "target": "src/requests/utils.py::unquote_unreserved",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 469,
+      "file_tokens": 8618,
+      "reduction": 0.9455790206544442
+    },
+    {
+      "query": "Do not send headers in Session.headers with None values.",
+      "target": "tests/test_requests.py::test_headers_on_session_with_None_are_not_sent",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 4411,
+      "file_tokens": 25274,
+      "reduction": 0.8254728179156445
+    },
+    {
+      "query": "Unlike a normal CookieJar, this class is pickleable.",
+      "target": "src/requests/cookies.py::__getstate__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2494,
+      "file_tokens": 4906,
+      "reduction": 0.49164288626172037
+    },
+    {
+      "query": "Setting parameters for nonstandard schemes is allowed if those schemes",
+      "target": "tests/test_requests.py::test_parameters_for_nonstandard_schemes",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 345,
+      "file_tokens": 25274,
+      "reduction": 0.9863496082931076
+    },
+    {
+      "query": "Registers a connection adapter to a prefix.",
+      "target": "src/requests/sessions.py::mount",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 5309,
+      "file_tokens": 7336,
+      "reduction": 0.2763086150490731
+    },
+    {
+      "query": "Subtype asserting a PreparedRequest has been fully prepared before calling.",
+      "target": "src/requests/_types.py::_ValidatedRequest",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 3012,
+      "file_tokens": 1466,
+      "reduction": -1.0545702592087314
+    },
+    {
+      "query": "Ensure that we handle partially consumed file like objects.",
+      "target": "tests/test_utils.py::test_super_len_correctly_calculates_len_of_partially_read_file",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 219,
+      "file_tokens": 7943,
+      "reduction": 0.9724285534432834
+    },
+    {
+      "query": "Returns encodings from given HTTP Header Dict.",
+      "target": "src/requests/utils.py::get_encoding_from_headers",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1116,
+      "file_tokens": 8618,
+      "reduction": 0.8705035971223022
+    },
+    {
+      "query": "Check that you can set None as a valid timeout value.",
+      "target": "tests/test_requests.py::test_none_timeout",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 353,
+      "file_tokens": 25274,
+      "reduction": 0.9860330774709187
+    },
+    {
+      "query": "There are two cookies that meet the criteria specified in the cookie jar.",
+      "target": "src/requests/cookies.py::CookieConflictError",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2568,
+      "file_tokens": 4906,
+      "reduction": 0.4765593151243376
+    },
+    {
+      "query": "A user-created :class:`Request <Request>` object.",
+      "target": "src/requests/models.py::Request",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2436,
+      "file_tokens": 9114,
+      "reduction": 0.7327188940092166
+    },
+    {
+      "query": "Base class that all auth implementations derive from",
+      "target": "src/requests/auth.py::AuthBase",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 221,
+      "file_tokens": 2846,
+      "reduction": 0.9223471539002108
+    },
+    {
+      "query": "Older versions of IDNA don't provide a __version__ attribute, verify",
+      "target": "tests/test_help.py::test_idna_without_version_attribute",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 499,
+      "file_tokens": 196,
+      "reduction": -1.545918367346939
+    },
+    {
+      "query": "Sends an OPTIONS request.",
+      "target": "src/requests/api.py::options",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1612,
+      "file_tokens": 1837,
+      "reduction": 0.12248230811105065
+    },
+    {
+      "query": "multiple requests can be served",
+      "target": "tests/test_testserver.py::test_multiple_requests",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 3212,
+      "file_tokens": 1118,
+      "reduction": -1.8729874776386404
+    },
+    {
+      "query": "Ensure stream wrappers that don't implement __iter__ directly are still detected.",
+      "target": "tests/test_requests.py::test_getattr_proxy_stream_follows_redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 187,
+      "file_tokens": 25274,
+      "reduction": 0.9926010920313365
+    },
+    {
+      "query": "Return True, if the host should be bypassed.",
+      "target": "src/requests/utils.py::proxy_bypass",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 776,
+      "file_tokens": 8618,
+      "reduction": 0.9099559062427477
+    },
+    {
+      "query": "Build the body for a multipart/form-data request.",
+      "target": "src/requests/models.py::_encode_files",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 9114,
+      "reduction": 0.7327188940092166
+    },
+    {
+      "query": "When being redirected we may want to strip authentication from the",
+      "target": "src/requests/sessions.py::rebuild_auth",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 400,
+      "file_tokens": 7336,
+      "reduction": 0.945474372955289
+    },
+    {
+      "query": "Replace nonexistent paths that look like they refer to a member of a zip",
+      "target": "src/requests/utils.py::extract_zipped_paths",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 495,
+      "file_tokens": 8618,
+      "reduction": 0.942562079368763
+    },
+    {
+      "query": "the text_response_server sends the given text",
+      "target": "tests/test_testserver.py::test_text_response",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 441,
+      "file_tokens": 1118,
+      "reduction": 0.6055456171735242
+    },
+    {
+      "query": "Prepares the given HTTP URL.",
+      "target": "src/requests/models.py::prepare_url",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 5888,
+      "file_tokens": 9114,
+      "reduction": 0.3539609392143954
+    },
+    {
+      "query": "Tests set_environ will set environ values and will restore the environ.",
+      "target": "tests/test_utils.py::test_set_environ",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 384,
+      "file_tokens": 7943,
+      "reduction": 0.9516555457635654
+    },
+    {
+      "query": "The fully mutable :class:`PreparedRequest <PreparedRequest>` object,",
+      "target": "src/requests/models.py::PreparedRequest",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 3762,
+      "file_tokens": 9114,
+      "reduction": 0.587228439763002
+    },
+    {
+      "query": "Iterate over slices of a string.",
+      "target": "src/requests/utils.py::iter_slices",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 432,
+      "file_tokens": 8618,
+      "reduction": 0.949872360176375
+    },
+    {
+      "query": "Set the environment variable 'env_name' to 'value'",
+      "target": "src/requests/utils.py::set_environ",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 488,
+      "file_tokens": 8618,
+      "reduction": 0.943374332791831
+    },
+    {
+      "query": "Dict-like items() that returns a list of name-value tuples from the",
+      "target": "src/requests/cookies.py::items",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 368,
+      "file_tokens": 4906,
+      "reduction": 0.9249898083978801
+    },
+    {
+      "query": "Returns the Requests tuple auth for a given url from netrc.",
+      "target": "src/requests/utils.py::get_netrc_auth",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1203,
+      "file_tokens": 8618,
+      "reduction": 0.8604084474356
+    },
+    {
+      "query": "When being redirected we may want to change the method of the request",
+      "target": "src/requests/sessions.py::rebuild_method",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 7336,
+      "reduction": 0.66793893129771
+    },
+    {
+      "query": "Determines appropriate setting for a given request, taking into account",
+      "target": "src/requests/sessions.py::merge_setting",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 7336,
+      "reduction": 0.66793893129771
+    },
+    {
+      "query": "Check the environment and merge it with some settings.",
+      "target": "src/requests/sessions.py::merge_environment_settings",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 673,
+      "file_tokens": 7336,
+      "reduction": 0.9082606324972737
+    },
+    {
+      "query": "Return a copy of this RequestsCookieJar.",
+      "target": "src/requests/cookies.py::copy",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2505,
+      "file_tokens": 4906,
+      "reduction": 0.48940073379535265
+    },
+    {
+      "query": "Sends PreparedRequest object. Returns Response object.",
+      "target": "src/requests/adapters.py::send",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 7235,
+      "file_tokens": 5953,
+      "reduction": -0.21535360322526453
+    },
+    {
+      "query": "Ensure b'test' formats as the byte string \"test\" rather",
+      "target": "tests/test_requests.py::test_basicauth_encodes_byte_strings",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 391,
+      "file_tokens": 25274,
+      "reduction": 0.9845295560655218
+    },
+    {
+      "query": "Returns an internal sequence dictionary update.",
+      "target": "src/requests/utils.py::dict_to_sequence",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 513,
+      "file_tokens": 8618,
+      "reduction": 0.9404734277094453
+    },
+    {
+      "query": "Cleans up adapter specific items.",
+      "target": "src/requests/adapters.py::close",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 4982,
+      "file_tokens": 5953,
+      "reduction": 0.16311103645220892
+    },
+    {
+      "query": "Sends a DELETE request.",
+      "target": "src/requests/api.py::delete",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1612,
+      "file_tokens": 1837,
+      "reduction": 0.12248230811105065
+    },
+    {
+      "query": "See also https://github.com/psf/requests/issues/6643.",
+      "target": "tests/test_adapters.py::test_request_url_handles_leading_path_separators",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5697,
+      "file_tokens": 84,
+      "reduction": -66.82142857142857
+    },
+    {
+      "query": "True if this Response one of the permanent versions of redirect.",
+      "target": "src/requests/models.py::is_permanent_redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 4048,
+      "file_tokens": 9114,
+      "reduction": 0.5558481457098969
+    },
+    {
+      "query": "kwargs for request(), options(), head(), delete().",
+      "target": "src/requests/_types.py::RequestKwargs",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1612,
+      "file_tokens": 1466,
+      "reduction": -0.09959072305593453
+    },
+    {
+      "query": "Tests for morsel_to_cookie when morsel contains max-age.",
+      "target": "tests/test_requests.py::TestMorselToCookieMaxAge",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 651,
+      "file_tokens": 25274,
+      "reduction": 0.9742423043443855
+    },
+    {
+      "query": "Given a url with authentication components, extract them into a tuple of",
+      "target": "src/requests/utils.py::get_auth_from_url",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 923,
+      "file_tokens": 8618,
+      "reduction": 0.8928985843583198
+    },
+    {
+      "query": "This function allows you to check if an IP belongs to a network subnet",
+      "target": "src/requests/utils.py::address_in_network",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1008,
+      "file_tokens": 8618,
+      "reduction": 0.8830355070782084
+    },
+    {
+      "query": "The Base Transport Adapter",
+      "target": "src/requests/adapters.py::BaseAdapter",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5267,
+      "file_tokens": 5953,
+      "reduction": 0.11523601545439277
+    },
+    {
+      "query": "__setitem__ should behave case-insensitively.",
+      "target": "tests/test_requests.py::test_fixes_649",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 764,
+      "file_tokens": 25274,
+      "reduction": 0.9697713064809685
+    },
+    {
+      "query": "Sends a OPTIONS request. Returns :class:`Response` object.",
+      "target": "src/requests/sessions.py::options",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1612,
+      "file_tokens": 7336,
+      "reduction": 0.7802617230098146
+    },
+    {
+      "query": "Properly register a hook.",
+      "target": "src/requests/models.py::register_hook",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 153,
+      "file_tokens": 9114,
+      "reduction": 0.9832126398946676
+    },
+    {
+      "query": "Requests uses this method internally to get cookie values.",
+      "target": "src/requests/cookies.py::_find",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 328,
+      "file_tokens": 4906,
+      "reduction": 0.9331430900937627
+    },
+    {
+      "query": "the server closes when leaving the context manager",
+      "target": "tests/test_testserver.py::test_server_closes",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1501,
+      "file_tokens": 1118,
+      "reduction": -0.34257602862254033
+    },
+    {
+      "query": "Encode parameters in a piece of data.",
+      "target": "src/requests/models.py::_encode_params",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 613,
+      "file_tokens": 9114,
+      "reduction": 0.9327408382707922
+    },
+    {
+      "query": "a biggest timeout can be specified",
+      "target": "tests/test_testserver.py::test_request_recovery_with_bigger_timeout",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 875,
+      "file_tokens": 1118,
+      "reduction": 0.21735241502683367
+    },
+    {
+      "query": "Constructs and sends a :class:`Request <Request>`.",
+      "target": "src/requests/api.py::request",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2436,
+      "file_tokens": 1837,
+      "reduction": -0.3260751224823082
+    },
+    {
+      "query": "Dict-like keys() that returns a list of names of cookies from the",
+      "target": "src/requests/cookies.py::keys",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 457,
+      "file_tokens": 4906,
+      "reduction": 0.9068487566245413
+    },
+    {
+      "query": "Take an object and test to see if it can be represented as a",
+      "target": "src/requests/utils.py::from_key_val_list",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 579,
+      "file_tokens": 8618,
+      "reduction": 0.9328150382919471
+    },
+    {
+      "query": "Takes as an argument an optional domain and path and returns a plain",
+      "target": "src/requests/cookies.py::get_dict",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 417,
+      "file_tokens": 4906,
+      "reduction": 0.9150020383204239
+    },
+    {
+      "query": "Updates this jar with cookies from another CookieJar or dict-like",
+      "target": "src/requests/cookies.py::update",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2623,
+      "file_tokens": 4906,
+      "reduction": 0.465348552792499
+    },
+    {
+      "query": "Unsets a cookie by name, by default over all domains and paths.",
+      "target": "src/requests/cookies.py::remove_cookie_by_name",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 679,
+      "file_tokens": 4906,
+      "reduction": 0.861598043212393
+    },
+    {
+      "query": "Like iteritems(), but with all lowercase keys.",
+      "target": "src/requests/structures.py::lower_items",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 175,
+      "file_tokens": 1025,
+      "reduction": 0.8292682926829268
+    },
+    {
+      "query": "Properly merges both requests and session hooks.",
+      "target": "src/requests/sessions.py::merge_hooks",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 4435,
+      "file_tokens": 7336,
+      "reduction": 0.3954471101417666
+    },
+    {
+      "query": "Ensure prepare_headers regex isn't flagging valid header contents.",
+      "target": "tests/test_requests.py::test_header_validation",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 258,
+      "file_tokens": 25274,
+      "reduction": 0.9897918809844108
+    },
+    {
+      "query": "Ensure that objects without any length methods default to 0",
+      "target": "tests/test_utils.py::test_super_len_with_no_matches",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 230,
+      "file_tokens": 7943,
+      "reduction": 0.9710436862646356
+    },
+    {
+      "query": "The :class:`Response <Response>` object, which contains a",
+      "target": "src/requests/models.py::Response",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 4062,
+      "file_tokens": 9114,
+      "reduction": 0.554312047399605
+    },
+    {
+      "query": "Sends a PATCH request. Returns :class:`Response` object.",
+      "target": "src/requests/sessions.py::patch",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1686,
+      "file_tokens": 7336,
+      "reduction": 0.770174482006543
+    },
+    {
+      "query": "Sends a GET request. Returns :class:`Response` object.",
+      "target": "src/requests/sessions.py::get",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1657,
+      "file_tokens": 7336,
+      "reduction": 0.7741275899672846
+    },
+    {
+      "query": "Attaches HTTP Proxy Authentication to a given Request object.",
+      "target": "src/requests/auth.py::HTTPProxyAuth",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1576,
+      "file_tokens": 2846,
+      "reduction": 0.4462403373155306
+    },
+    {
+      "query": "Pretty-print the bug information as JSON.",
+      "target": "src/requests/help.py::main",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 472,
+      "file_tokens": 911,
+      "reduction": 0.4818880351262349
+    },
+    {
+      "query": "Ensure that a byte stream with size > 0 will not set both a Content-Length",
+      "target": "tests/test_requests.py::test_stream_with_auth_does_not_set_transfer_encoding_header",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 356,
+      "file_tokens": 25274,
+      "reduction": 0.9859143784125979
+    },
+    {
+      "query": "The __reduce__ method called when pickling the object must",
+      "target": "src/requests/exceptions.py::__reduce__",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 361,
+      "file_tokens": 937,
+      "reduction": 0.6147278548559232
+    },
+    {
+      "query": "Verify we only append previous fragment if one doesn't exist on new",
+      "target": "tests/test_lowlevel.py::test_fragment_update_on_redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 895,
+      "file_tokens": 3732,
+      "reduction": 0.760182207931404
+    },
+    {
+      "query": "Find supported character detection libraries.",
+      "target": "src/requests/compat.py::_resolve_char_detection",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 549,
+      "file_tokens": 601,
+      "reduction": 0.08652246256239604
+    },
+    {
+      "query": "Ensure that a header containing return character sequences raise an",
+      "target": "tests/test_requests.py::test_header_no_return_chars",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 409,
+      "file_tokens": 25274,
+      "reduction": 0.9838173617155971
+    },
+    {
+      "query": "Tests resolve_redirect doesn't fail when merging cookies",
+      "target": "tests/test_requests.py::test_cookielib_cookiejar_on_redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 676,
+      "file_tokens": 25274,
+      "reduction": 0.9732531455250455
+    },
+    {
+      "query": "Dictionary lookup object.",
+      "target": "src/requests/structures.py::LookupDict",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1222,
+      "file_tokens": 1025,
+      "reduction": -0.19219512195121946
+    },
+    {
+      "query": "Ensure that requests with a generator body stream using",
+      "target": "tests/test_requests.py::test_chunked_upload_does_not_set_content_length_header",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 984,
+      "file_tokens": 25274,
+      "reduction": 0.9610667088707763
+    },
+    {
+      "query": "can check the requests content",
+      "target": "tests/test_testserver.py::test_request_recovery",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1522,
+      "file_tokens": 1118,
+      "reduction": -0.36135957066189617
+    },
+    {
+      "query": "Check if obj supports read, including __getattr__ based proxies.",
+      "target": "src/requests/_types.py::has_read",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 882,
+      "file_tokens": 1466,
+      "reduction": 0.3983628922237381
+    },
+    {
+      "query": "Returns a key/value dictionary from a CookieJar.",
+      "target": "src/requests/utils.py::dict_from_cookiejar",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 473,
+      "file_tokens": 8618,
+      "reduction": 0.9451148758412625
+    },
+    {
+      "query": "Construct the JSONDecodeError instance first with all",
+      "target": "src/requests/exceptions.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 388,
+      "file_tokens": 937,
+      "reduction": 0.5859124866595518
+    },
+    {
+      "query": "Test `close` call for non-urllib3-like raw objects.",
+      "target": "tests/test_requests.py::test_response_without_release_conn",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 174,
+      "file_tokens": 25274,
+      "reduction": 0.9931154546173934
+    },
+    {
+      "query": "can safely send generators",
+      "target": "tests/test_lowlevel.py::test_chunked_upload",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 853,
+      "file_tokens": 3732,
+      "reduction": 0.7714362272240085
+    },
+    {
+      "query": "Returns encodings from given content string.",
+      "target": "src/requests/utils.py::get_encodings_from_content",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 524,
+      "file_tokens": 8618,
+      "reduction": 0.9391970294731956
+    },
+    {
+      "query": "Returns True if :attr:`status_code` is less than 400.",
+      "target": "src/requests/models.py::__nonzero__",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 293,
+      "file_tokens": 9114,
+      "reduction": 0.967851656791749
+    },
+    {
+      "query": "Verify we're actually setting idna version when it should be available.",
+      "target": "tests/test_help.py::test_idna_with_version_attribute",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 408,
+      "file_tokens": 196,
+      "reduction": -1.0816326530612246
+    },
+    {
+      "query": "Parse lists as described by RFC 2068 Section 2.",
+      "target": "src/requests/utils.py::parse_list_header",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 606,
+      "file_tokens": 8618,
+      "reduction": 0.9296820608029706
+    }
+  ],
+  "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60"
+}

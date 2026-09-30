@@ -1,0 +1,916 @@
+{
+  "project": "flask",
+  "blocks_indexed": 1622,
+  "queries": 100,
+  "mode": "name",
+  "typos": false,
+  "seed": 0,
+  "tokenizer": "tiktoken cl100k_base (approximates Claude)",
+  "hit_at_1": 0.64,
+  "hit_at_3": 0.81,
+  "mean_reduction": 0.5658290435216217,
+  "median_reduction": 0.8857233541663407,
+  "rows": [
+    {
+      "query": "test template global",
+      "target": "tests/test_blueprints.py::test_template_global",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1169,
+      "file_tokens": 7555,
+      "reduction": 0.8452680344142951
+    },
+    {
+      "query": "get answer",
+      "target": "tests/test_blueprints.py::get_answer",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 183,
+      "file_tokens": 7555,
+      "reduction": 0.9757776307081403
+    },
+    {
+      "query": "handle exception",
+      "target": "src/flask/app.py::handle_exception",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 490,
+      "file_tokens": 13737,
+      "reduction": 0.9643299119167212
+    },
+    {
+      "query": "test session using session settings",
+      "target": "tests/test_basic.py::test_session_using_session_settings",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 569,
+      "file_tokens": 13239,
+      "reduction": 0.9570209230304404
+    },
+    {
+      "query": "index",
+      "target": "tests/test_helpers.py::index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 63,
+      "file_tokens": 2485,
+      "reduction": 0.9746478873239437
+    },
+    {
+      "query": "test config missing file",
+      "target": "tests/test_config.py::test_config_missing_file",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2729,
+      "file_tokens": 2031,
+      "reduction": -0.3436730674544559
+    },
+    {
+      "query": "foobar",
+      "target": "tests/test_blueprints.py::foobar",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1144,
+      "file_tokens": 7555,
+      "reduction": 0.8485771012574455
+    },
+    {
+      "query": "clear",
+      "target": "tests/test_basic.py::clear",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 141,
+      "file_tokens": 13239,
+      "reduction": 0.9893496487650124
+    },
+    {
+      "query": "create app",
+      "target": "tests/test_cli.py::create_app",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 329,
+      "file_tokens": 4905,
+      "reduction": 0.9329255861365953
+    },
+    {
+      "query": "view",
+      "target": "tests/test_basic.py::view",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1204,
+      "file_tokens": 13239,
+      "reduction": 0.9090565752700355
+    },
+    {
+      "query": "test add template filter with name",
+      "target": "tests/test_templating.py::test_add_template_filter_with_name",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 262,
+      "file_tokens": 3688,
+      "reduction": 0.9289587852494577
+    },
+    {
+      "query": "standard os environ",
+      "target": "tests/conftest.py::_standard_os_environ",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 779,
+      "file_tokens": 598,
+      "reduction": -0.30267558528428085
+    },
+    {
+      "query": "test streaming with context",
+      "target": "tests/test_helpers.py::test_streaming_with_context",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 619,
+      "file_tokens": 2485,
+      "reduction": 0.7509054325955734
+    },
+    {
+      "query": "response",
+      "target": "src/flask/wrappers.py::Response",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 732,
+      "file_tokens": 2112,
+      "reduction": 0.6534090909090908
+    },
+    {
+      "query": "test static folder with pathlib path",
+      "target": "tests/test_basic.py::test_static_folder_with_pathlib_path",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 282,
+      "file_tokens": 13239,
+      "reduction": 0.9786992975300249
+    },
+    {
+      "query": "max content length",
+      "target": "src/flask/wrappers.py::max_content_length",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 405,
+      "file_tokens": 2112,
+      "reduction": 0.8082386363636364
+    },
+    {
+      "query": "getattr",
+      "target": "src/flask/globals.py::__getattr__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 141,
+      "file_tokens": 591,
+      "reduction": 0.7614213197969544
+    },
+    {
+      "query": "test session transaction ipv6",
+      "target": "tests/test_testing.py::test_session_transaction_ipv6",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 510,
+      "file_tokens": 2463,
+      "reduction": 0.7929354445797807
+    },
+    {
+      "query": "bp after",
+      "target": "tests/test_async.py::bp_after",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 93,
+      "file_tokens": 750,
+      "reduction": 0.876
+    },
+    {
+      "query": "return args unpack",
+      "target": "tests/test_json.py::return_args_unpack",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 269,
+      "file_tokens": 2357,
+      "reduction": 0.8858718710224862
+    },
+    {
+      "query": "index",
+      "target": "tests/test_templating.py::index",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 63,
+      "file_tokens": 3688,
+      "reduction": 0.9829175704989154
+    },
+    {
+      "query": "default jsonprovider",
+      "target": "src/flask/json/provider.py::DefaultJSONProvider",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1649,
+      "file_tokens": 1803,
+      "reduction": 0.0854132002218525
+    },
+    {
+      "query": "get",
+      "target": "tests/test_basic.py::get",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 176,
+      "file_tokens": 13239,
+      "reduction": 0.9867059445577461
+    },
+    {
+      "query": "redirect",
+      "target": "src/flask/helpers.py::redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 407,
+      "file_tokens": 5692,
+      "reduction": 0.9284961349262122
+    },
+    {
+      "query": "from prefixed env",
+      "target": "src/flask/config.py::from_prefixed_env",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 713,
+      "file_tokens": 2834,
+      "reduction": 0.7484121383203952
+    },
+    {
+      "query": "hello json",
+      "target": "tests/type_check/typing_route.py::hello_json",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 64,
+      "file_tokens": 617,
+      "reduction": 0.8962722852512156
+    },
+    {
+      "query": "index",
+      "target": "tests/test_basic.py::index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 63,
+      "file_tokens": 13239,
+      "reduction": 0.9952413324269205
+    },
+    {
+      "query": "test sort",
+      "target": "tests/test_cli.py::test_sort",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 218,
+      "file_tokens": 4905,
+      "reduction": 0.9555555555555556
+    },
+    {
+      "query": "get",
+      "target": "tests/test_reqctx.py::get",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 176,
+      "file_tokens": 1456,
+      "reduction": 0.8791208791208791
+    },
+    {
+      "query": "get flashed messages",
+      "target": "src/flask/helpers.py::get_flashed_messages",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 562,
+      "file_tokens": 5692,
+      "reduction": 0.9012649332396345
+    },
+    {
+      "query": "index",
+      "target": "tests/test_basic.py::index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 63,
+      "file_tokens": 13239,
+      "reduction": 0.9952413324269205
+    },
+    {
+      "query": "app ctx",
+      "target": "tests/test_blueprints.py::app_ctx",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 681,
+      "file_tokens": 7555,
+      "reduction": 0.9098610191925877
+    },
+    {
+      "query": "test with categories",
+      "target": "tests/test_basic.py::test_with_categories",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 269,
+      "file_tokens": 13239,
+      "reduction": 0.9796812448070096
+    },
+    {
+      "query": "index",
+      "target": "tests/test_templating.py::index",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 63,
+      "file_tokens": 3688,
+      "reduction": 0.9829175704989154
+    },
+    {
+      "query": "handle 500",
+      "target": "tests/test_user_error_handler.py::handle_500",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 228,
+      "file_tokens": 1806,
+      "reduction": 0.8737541528239203
+    },
+    {
+      "query": "init",
+      "target": "src/flask/sansio/scaffold.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 555,
+      "file_tokens": 6645,
+      "reduction": 0.9164785553047404
+    },
+    {
+      "query": "test session error pops context",
+      "target": "tests/test_reqctx.py::test_session_error_pops_context",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 660,
+      "file_tokens": 1456,
+      "reduction": 0.5467032967032968
+    },
+    {
+      "query": "error",
+      "target": "tests/test_blueprints.py::error",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 51,
+      "file_tokens": 7555,
+      "reduction": 0.9932495036399736
+    },
+    {
+      "query": "test json bad requests",
+      "target": "tests/test_json.py::test_json_bad_requests",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 590,
+      "file_tokens": 2357,
+      "reduction": 0.7496817988969029
+    },
+    {
+      "query": "test session secret key fallbacks",
+      "target": "tests/test_basic.py::test_session_secret_key_fallbacks",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 442,
+      "file_tokens": 13239,
+      "reduction": 0.9666137925825213
+    },
+    {
+      "query": "run command",
+      "target": "src/flask/cli.py::run_command",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2014,
+      "file_tokens": 8450,
+      "reduction": 0.7616568047337278
+    },
+    {
+      "query": "test teardown on pop",
+      "target": "tests/test_reqctx.py::test_teardown_on_pop",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 611,
+      "file_tokens": 1456,
+      "reduction": 0.5803571428571428
+    },
+    {
+      "query": "update",
+      "target": "examples/tutorial/flaskr/blog.py::update",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 429,
+      "file_tokens": 774,
+      "reduction": 0.44573643410852715
+    },
+    {
+      "query": "init",
+      "target": "src/flask/debughelpers.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 555,
+      "file_tokens": 1381,
+      "reduction": 0.5981173062997828
+    },
+    {
+      "query": "add language code",
+      "target": "tests/test_blueprints.py::add_language_code",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 109,
+      "file_tokens": 7555,
+      "reduction": 0.9855724685638649
+    },
+    {
+      "query": "other",
+      "target": "tests/test_views.py::Other",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 62,
+      "file_tokens": 1647,
+      "reduction": 0.9623557984213722
+    },
+    {
+      "query": "test client pop all preserved",
+      "target": "tests/test_testing.py::test_client_pop_all_preserved",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 674,
+      "file_tokens": 2463,
+      "reduction": 0.7263499796995534
+    },
+    {
+      "query": "block",
+      "target": "examples/celery/src/task_app/tasks.py::block",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 116,
+      "file_tokens": 127,
+      "reduction": 0.08661417322834641
+    },
+    {
+      "query": "create global jinja loader",
+      "target": "tests/test_templating.py::create_global_jinja_loader",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 446,
+      "file_tokens": 3688,
+      "reduction": 0.8790672451193059
+    },
+    {
+      "query": "test sendfile",
+      "target": "tests/test_helpers.py::TestSendfile",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 544,
+      "file_tokens": 2485,
+      "reduction": 0.7810865191146881
+    },
+    {
+      "query": "broken func",
+      "target": "tests/test_basic.py::broken_func",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 285,
+      "file_tokens": 13239,
+      "reduction": 0.9784726943122593
+    },
+    {
+      "query": "dispatch request",
+      "target": "tests/test_async.py::dispatch_request",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 399,
+      "file_tokens": 750,
+      "reduction": 0.46799999999999997
+    },
+    {
+      "query": "before1",
+      "target": "tests/test_basic.py::before1",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 69,
+      "file_tokens": 13239,
+      "reduction": 0.9947881259913891
+    },
+    {
+      "query": "shell command",
+      "target": "src/flask/cli.py::shell_command",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 621,
+      "file_tokens": 8450,
+      "reduction": 0.9265088757396449
+    },
+    {
+      "query": "app template filter",
+      "target": "src/flask/sansio/blueprints.py::app_template_filter",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 404,
+      "file_tokens": 5767,
+      "reduction": 0.9299462458817409
+    },
+    {
+      "query": "test before render template",
+      "target": "tests/test_signals.py::test_before_render_template",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 383,
+      "file_tokens": 1022,
+      "reduction": 0.6252446183953033
+    },
+    {
+      "query": "modules tmp path",
+      "target": "tests/conftest.py::modules_tmp_path",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 194,
+      "file_tokens": 598,
+      "reduction": 0.6755852842809364
+    },
+    {
+      "query": "request teardown",
+      "target": "tests/test_appctx.py::request_teardown",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1834,
+      "file_tokens": 1560,
+      "reduction": -0.17564102564102568
+    },
+    {
+      "query": "max form parts",
+      "target": "src/flask/wrappers.py::max_form_parts",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 494,
+      "file_tokens": 2112,
+      "reduction": 0.7660984848484849
+    },
+    {
+      "query": "test logger debug",
+      "target": "tests/test_logging.py::test_logger_debug",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 398,
+      "file_tokens": 522,
+      "reduction": 0.23754789272030652
+    },
+    {
+      "query": "test scriptinfo",
+      "target": "tests/test_cli.py::test_scriptinfo",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 384,
+      "file_tokens": 4905,
+      "reduction": 0.9217125382262997
+    },
+    {
+      "query": "form data routing redirect",
+      "target": "src/flask/debughelpers.py::FormDataRoutingRedirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 645,
+      "file_tokens": 1381,
+      "reduction": 0.5329471397538016
+    },
+    {
+      "query": "getattr",
+      "target": "src/flask/ctx.py::__getattr__",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 141,
+      "file_tokens": 4062,
+      "reduction": 0.965288035450517
+    },
+    {
+      "query": "before request2",
+      "target": "tests/test_basic.py::before_request2",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 281,
+      "file_tokens": 13239,
+      "reduction": 0.9787748319359468
+    },
+    {
+      "query": "static file app",
+      "target": "tests/test_helpers.py::StaticFileApp",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 8481,
+      "file_tokens": 2485,
+      "reduction": -2.412877263581489
+    },
+    {
+      "query": "list converter",
+      "target": "tests/test_converters.py::ListConverter",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 280,
+      "file_tokens": 260,
+      "reduction": -0.07692307692307687
+    },
+    {
+      "query": "session interface",
+      "target": "src/flask/sessions.py::SessionInterface",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2533,
+      "file_tokens": 3287,
+      "reduction": 0.22938850015211443
+    },
+    {
+      "query": "index",
+      "target": "tests/test_basic.py::index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 63,
+      "file_tokens": 13239,
+      "reduction": 0.9952413324269205
+    },
+    {
+      "query": "test context test",
+      "target": "tests/test_reqctx.py::test_context_test",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 564,
+      "file_tokens": 1456,
+      "reduction": 0.6126373626373627
+    },
+    {
+      "query": "test subdomain matching other name",
+      "target": "tests/test_basic.py::test_subdomain_matching_other_name",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 348,
+      "file_tokens": 13239,
+      "reduction": 0.9737140267391797
+    },
+    {
+      "query": "init",
+      "target": "src/flask/templating.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 555,
+      "file_tokens": 1633,
+      "reduction": 0.6601347213717086
+    },
+    {
+      "query": "index",
+      "target": "tests/test_regression.py::index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 63,
+      "file_tokens": 168,
+      "reduction": 0.625
+    },
+    {
+      "query": "after request",
+      "target": "tests/test_basic.py::after_request",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2006,
+      "file_tokens": 13239,
+      "reduction": 0.8484779817206738
+    },
+    {
+      "query": "test tag interface",
+      "target": "tests/test_json_tag.py::test_tag_interface",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 150,
+      "file_tokens": 520,
+      "reduction": 0.7115384615384616
+    },
+    {
+      "query": "find package",
+      "target": "src/flask/sansio/scaffold.py::find_package",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1042,
+      "file_tokens": 6645,
+      "reduction": 0.8431903686982694
+    },
+    {
+      "query": "boolean 3",
+      "target": "tests/test_templating.py::boolean_3",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 49,
+      "file_tokens": 3688,
+      "reduction": 0.9867136659436009
+    },
+    {
+      "query": "handle foo",
+      "target": "tests/test_regression.py::handle_foo",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 180,
+      "file_tokens": 168,
+      "reduction": -0.0714285714285714
+    },
+    {
+      "query": "test template test with template",
+      "target": "tests/test_templating.py::test_template_test_with_template",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 224,
+      "file_tokens": 3688,
+      "reduction": 0.9392624728850325
+    },
+    {
+      "query": "test routing redirect debugging",
+      "target": "tests/test_basic.py::test_routing_redirect_debugging",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 654,
+      "file_tokens": 13239,
+      "reduction": 0.9506004985270791
+    },
+    {
+      "query": "test find best app",
+      "target": "tests/test_cli.py::test_find_best_app",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 9081,
+      "file_tokens": 4905,
+      "reduction": -0.8513761467889909
+    },
+    {
+      "query": "attach enctype error multidict",
+      "target": "src/flask/debughelpers.py::attach_enctype_error_multidict",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 222,
+      "file_tokens": 1381,
+      "reduction": 0.8392469225199131
+    },
+    {
+      "query": "index",
+      "target": "tests/test_templating.py::index",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 63,
+      "file_tokens": 3688,
+      "reduction": 0.9829175704989154
+    },
+    {
+      "query": "test filters",
+      "target": "tests/test_basic.py::test_filters",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 143,
+      "file_tokens": 13239,
+      "reduction": 0.9891985799531686
+    },
+    {
+      "query": "index",
+      "target": "tests/test_signals.py::index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 63,
+      "file_tokens": 1022,
+      "reduction": 0.9383561643835616
+    },
+    {
+      "query": "async app",
+      "target": "tests/test_async.py::_async_app",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 8640,
+      "file_tokens": 750,
+      "reduction": -10.52
+    },
+    {
+      "query": "test subdomain matching",
+      "target": "tests/test_basic.py::test_subdomain_matching",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 404,
+      "file_tokens": 13239,
+      "reduction": 0.9694841000075535
+    },
+    {
+      "query": "decorator",
+      "target": "src/flask/sansio/app.py::decorator",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 174,
+      "file_tokens": 8695,
+      "reduction": 0.9799884991374354
+    },
+    {
+      "query": "register",
+      "target": "src/flask/sansio/blueprints.py::register",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1351,
+      "file_tokens": 5767,
+      "reduction": 0.7657360846193861
+    },
+    {
+      "query": "check setup finished",
+      "target": "src/flask/sansio/blueprints.py::_check_setup_finished",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 230,
+      "file_tokens": 5767,
+      "reduction": 0.960117912259407
+    },
+    {
+      "query": "init",
+      "target": "src/flask/app.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 555,
+      "file_tokens": 13737,
+      "reduction": 0.9595981655383271
+    },
+    {
+      "query": "handle",
+      "target": "tests/test_templating.py::handle",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 422,
+      "file_tokens": 3688,
+      "reduction": 0.8855748373101953
+    },
+    {
+      "query": "do abort",
+      "target": "tests/test_user_error_handler.py::do_abort",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 250,
+      "file_tokens": 1806,
+      "reduction": 0.8615725359911406
+    },
+    {
+      "query": "test missing session",
+      "target": "tests/test_basic.py::test_missing_session",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 328,
+      "file_tokens": 13239,
+      "reduction": 0.9752247148576176
+    },
+    {
+      "query": "create app",
+      "target": "tests/test_cli.py::create_app",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 329,
+      "file_tokens": 4905,
+      "reduction": 0.9329255861365953
+    },
+    {
+      "query": "convert",
+      "target": "src/flask/cli.py::convert",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 540,
+      "file_tokens": 8450,
+      "reduction": 0.936094674556213
+    },
+    {
+      "query": "repr",
+      "target": "src/flask/ctx.py::__repr__",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 161,
+      "file_tokens": 4062,
+      "reduction": 0.9603643525356967
+    },
+    {
+      "query": "missing template",
+      "target": "tests/test_apps/blueprintapp/apps/frontend/__init__.py::missing_template",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 312,
+      "file_tokens": 60,
+      "reduction": -4.2
+    },
+    {
+      "query": "init",
+      "target": "src/flask/testing.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 555,
+      "file_tokens": 2265,
+      "reduction": 0.7549668874172185
+    },
+    {
+      "query": "response",
+      "target": "src/flask/json/provider.py::response",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 732,
+      "file_tokens": 1803,
+      "reduction": 0.5940099833610649
+    },
+    {
+      "query": "test cli runner",
+      "target": "src/flask/app.py::test_cli_runner",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 530,
+      "file_tokens": 13737,
+      "reduction": 0.9614180679915556
+    }
+  ],
+  "commit": "d73fa1cdcbd8b1465c151db8924ba58b1dd14e35"
+}

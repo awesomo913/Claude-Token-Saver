@@ -1,0 +1,916 @@
+{
+  "project": "requests",
+  "blocks_indexed": 807,
+  "queries": 100,
+  "mode": "name",
+  "typos": true,
+  "seed": 0,
+  "tokenizer": "tiktoken cl100k_base (approximates Claude)",
+  "hit_at_1": 0.45,
+  "hit_at_3": 0.64,
+  "mean_reduction": 0.6949230906286915,
+  "median_reduction": 0.9648268024916169,
+  "rows": [
+    {
+      "query": "test form encoded post query multvialued element",
+      "target": "tests/test_requests.py::test_form_encoded_post_query_multivalued_element",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 432,
+      "file_tokens": 25274,
+      "reduction": 0.9829073356018042
+    },
+    {
+      "query": "test prepared request is picklebale",
+      "target": "tests/test_requests.py::test_prepared_request_is_pickleable",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 25274,
+      "reduction": 0.9036163646435071
+    },
+    {
+      "query": "hanlde 401",
+      "target": "src/requests/auth.py::handle_401",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 917,
+      "file_tokens": 2846,
+      "reduction": 0.6777933942375263
+    },
+    {
+      "query": "test idna with version attrbiute",
+      "target": "tests/test_help.py::test_idna_with_version_attribute",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 207,
+      "file_tokens": 196,
+      "reduction": -0.05612244897959173
+    },
+    {
+      "query": "bulid raw",
+      "target": "tests/test_requests.py::_build_raw",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 953,
+      "file_tokens": 25274,
+      "reduction": 0.9622932658067579
+    },
+    {
+      "query": "test contians",
+      "target": "tests/test_requests.py::test_contains",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 786,
+      "file_tokens": 25274,
+      "reduction": 0.9689008467199494
+    },
+    {
+      "query": "test cokoie as dict keeps items",
+      "target": "tests/test_requests.py::test_cookie_as_dict_keeps_items",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 359,
+      "file_tokens": 25274,
+      "reduction": 0.9857956793542771
+    },
+    {
+      "query": "test no body conetnt length",
+      "target": "tests/test_requests.py::test_no_body_content_length",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 294,
+      "file_tokens": 25274,
+      "reduction": 0.9883674922845612
+    },
+    {
+      "query": "test stream with auth does not set tarnsfer encoding header",
+      "target": "tests/test_requests.py::test_stream_with_auth_does_not_set_transfer_encoding_header",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 356,
+      "file_tokens": 25274,
+      "reduction": 0.9859143784125979
+    },
+    {
+      "query": "test proxy authorziation preserved on request",
+      "target": "tests/test_requests.py::test_proxy_authorization_preserved_on_request",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1603,
+      "file_tokens": 25274,
+      "reduction": 0.9365751365039171
+    },
+    {
+      "query": "test content encoding deteciton",
+      "target": "tests/test_utils.py::TestContentEncodingDetection",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 606,
+      "file_tokens": 7943,
+      "reduction": 0.9237064081581267
+    },
+    {
+      "query": "is ipv4 address",
+      "target": "src/requests/utils.py::is_ipv4_address",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 192,
+      "file_tokens": 8618,
+      "reduction": 0.9777210489672777
+    },
+    {
+      "query": "test read timeuot",
+      "target": "tests/test_requests.py::test_read_timeout",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 273,
+      "file_tokens": 25274,
+      "reduction": 0.9891983856928068
+    },
+    {
+      "query": "is permaennt redirect",
+      "target": "src/requests/models.py::is_permanent_redirect",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 201,
+      "file_tokens": 9114,
+      "reduction": 0.9779460171165241
+    },
+    {
+      "query": "resopnse handler",
+      "target": "tests/test_lowlevel.py::response_handler",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 860,
+      "file_tokens": 3732,
+      "reduction": 0.7695605573419078
+    },
+    {
+      "query": "nxet",
+      "target": "src/requests/models.py::next",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 9114,
+      "reduction": 1.0
+    },
+    {
+      "query": "tiemout",
+      "target": "src/requests/exceptions.py::Timeout",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 5653,
+      "file_tokens": 937,
+      "reduction": -5.033084311632871
+    },
+    {
+      "query": "test super len with no mtaches",
+      "target": "tests/test_utils.py::test_super_len_with_no_matches",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 161,
+      "file_tokens": 7943,
+      "reduction": 0.9797305803852449
+    },
+    {
+      "query": "preapre url",
+      "target": "tests/conftest.py::prepare_url",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 306,
+      "file_tokens": 428,
+      "reduction": 0.2850467289719626
+    },
+    {
+      "query": "bad flie obj",
+      "target": "tests/test_requests.py::BadFileObj",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 137,
+      "file_tokens": 25274,
+      "reduction": 0.9945794096700166
+    },
+    {
+      "query": "test should bypass prxoies no proxy",
+      "target": "tests/test_utils.py::test_should_bypass_proxies_no_proxy",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 716,
+      "file_tokens": 7943,
+      "reduction": 0.909857736371648
+    },
+    {
+      "query": "iter liens",
+      "target": "src/requests/models.py::iter_lines",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 345,
+      "file_tokens": 9114,
+      "reduction": 0.9621461487820935
+    },
+    {
+      "query": "test bniary put",
+      "target": "tests/test_requests.py::test_binary_put",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 359,
+      "file_tokens": 25274,
+      "reduction": 0.9857956793542771
+    },
+    {
+      "query": "reudce",
+      "target": "src/requests/exceptions.py::__reduce__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 937,
+      "reduction": 1.0
+    },
+    {
+      "query": "vaules",
+      "target": "src/requests/cookies.py::values",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 4906,
+      "reduction": 1.0
+    },
+    {
+      "query": "test set cookie on 301",
+      "target": "tests/test_requests.py::test_set_cookie_on_301",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 370,
+      "file_tokens": 25274,
+      "reduction": 0.9853604494737676
+    },
+    {
+      "query": "test porxy auth",
+      "target": "tests/test_requests.py::test_proxy_auth",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 295,
+      "file_tokens": 25274,
+      "reduction": 0.9883279259317876
+    },
+    {
+      "query": "test geatttr default",
+      "target": "tests/test_structures.py::test_getattr_default",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 209,
+      "file_tokens": 611,
+      "reduction": 0.6579378068739771
+    },
+    {
+      "query": "ifno",
+      "target": "src/requests/help.py::info",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 911,
+      "reduction": 1.0
+    },
+    {
+      "query": "test respect proxy env on send session perpared request",
+      "target": "tests/test_requests.py::test_respect_proxy_env_on_send_session_prepared_request",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5022,
+      "file_tokens": 25274,
+      "reduction": 0.8012977763709741
+    },
+    {
+      "query": "test header remove is case inesnsitive",
+      "target": "tests/test_requests.py::test_header_remove_is_case_insensitive",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 353,
+      "file_tokens": 25274,
+      "reduction": 0.9860330774709187
+    },
+    {
+      "query": "test http 307 allow rdeirect post",
+      "target": "tests/test_requests.py::test_HTTP_307_ALLOW_REDIRECT_POST",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 391,
+      "file_tokens": 25274,
+      "reduction": 0.9845295560655218
+    },
+    {
+      "query": "test super len hnadles files raising weird errors in tell",
+      "target": "tests/test_utils.py::test_super_len_handles_files_raising_weird_errors_in_tell",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 227,
+      "file_tokens": 7943,
+      "reduction": 0.9714213773133576
+    },
+    {
+      "query": "dict from cookieajr",
+      "target": "src/requests/utils.py::dict_from_cookiejar",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 313,
+      "file_tokens": 8618,
+      "reduction": 0.963680668368531
+    },
+    {
+      "query": "test lwoer items",
+      "target": "tests/test_structures.py::test_lower_items",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 245,
+      "file_tokens": 611,
+      "reduction": 0.5990180032733224
+    },
+    {
+      "query": "cretae socket and bind",
+      "target": "tests/testserver/server.py::_create_socket_and_bind",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 822,
+      "file_tokens": 1062,
+      "reduction": 0.22598870056497178
+    },
+    {
+      "query": "test can send ojbects with files",
+      "target": "tests/test_requests.py::test_can_send_objects_with_files",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 426,
+      "file_tokens": 25274,
+      "reduction": 0.9831447337184458
+    },
+    {
+      "query": "test different conncetion pool for tls settings verify true",
+      "target": "tests/test_requests.py::test_different_connection_pool_for_tls_settings_verify_True",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 785,
+      "file_tokens": 25274,
+      "reduction": 0.9689404130727229
+    },
+    {
+      "query": "test hooks",
+      "target": "tests/test_hooks.py::test_hooks",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 221,
+      "file_tokens": 102,
+      "reduction": -1.1666666666666665
+    },
+    {
+      "query": "iint",
+      "target": "src/requests/cookies.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 4906,
+      "reduction": 1.0
+    },
+    {
+      "query": "test lookup dict",
+      "target": "tests/test_structures.py::TestLookupDict",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 682,
+      "file_tokens": 611,
+      "reduction": -0.1162029459901801
+    },
+    {
+      "query": "get cnonection",
+      "target": "src/requests/adapters.py::get_connection",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 424,
+      "file_tokens": 5953,
+      "reduction": 0.9287754073576349
+    },
+    {
+      "query": "request excepiton",
+      "target": "src/requests/exceptions.py::RequestException",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 937,
+      "reduction": -1.5997865528281752
+    },
+    {
+      "query": "test perpared from session",
+      "target": "tests/test_requests.py::test_prepared_from_session",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 4382,
+      "file_tokens": 25274,
+      "reduction": 0.826620242146079
+    },
+    {
+      "query": "urllib3 request context",
+      "target": "src/requests/adapters.py::_urllib3_request_context",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1822,
+      "file_tokens": 5953,
+      "reduction": 0.6939358306736099
+    },
+    {
+      "query": "test super len tell ioreror",
+      "target": "tests/test_utils.py::test_super_len_tell_ioerror",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 227,
+      "file_tokens": 7943,
+      "reduction": 0.9714213773133576
+    },
+    {
+      "query": "test perserve key case",
+      "target": "tests/test_requests.py::test_preserve_key_case",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 349,
+      "file_tokens": 25274,
+      "reduction": 0.9861913428820132
+    },
+    {
+      "query": "test cookie quote wrapepd",
+      "target": "tests/test_requests.py::test_cookie_quote_wrapped",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 444,
+      "file_tokens": 25274,
+      "reduction": 0.982432539368521
+    },
+    {
+      "query": "base reuqest kwargs",
+      "target": "src/requests/_types.py::BaseRequestKwargs",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 888,
+      "file_tokens": 1466,
+      "reduction": 0.39427012278308327
+    },
+    {
+      "query": "test header and body removal on rdeirect",
+      "target": "tests/test_requests.py::test_header_and_body_removal_on_redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 359,
+      "file_tokens": 25274,
+      "reduction": 0.9857956793542771
+    },
+    {
+      "query": "get flul url",
+      "target": "src/requests/cookies.py::get_full_url",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 424,
+      "file_tokens": 4906,
+      "reduction": 0.9135752140236445
+    },
+    {
+      "query": "getattr",
+      "target": "src/requests/structures.py::__getattr__",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 132,
+      "file_tokens": 1025,
+      "reduction": 0.871219512195122
+    },
+    {
+      "query": "test request recovrey",
+      "target": "tests/test_testserver.py::test_request_recovery",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2436,
+      "file_tokens": 1118,
+      "reduction": -1.178890876565295
+    },
+    {
+      "query": "get evniron proxies",
+      "target": "src/requests/utils.py::get_environ_proxies",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 424,
+      "file_tokens": 8618,
+      "reduction": 0.9508006498027385
+    },
+    {
+      "query": "supoprts read",
+      "target": "src/requests/_types.py::SupportsRead",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 119,
+      "file_tokens": 1466,
+      "reduction": 0.9188267394270123
+    },
+    {
+      "query": "iter cnotent",
+      "target": "src/requests/models.py::iter_content",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 164,
+      "file_tokens": 9114,
+      "reduction": 0.9820057055080097
+    },
+    {
+      "query": "seek",
+      "target": "tests/test_requests.py::seek",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 80,
+      "file_tokens": 25274,
+      "reduction": 0.9968346917781119
+    },
+    {
+      "query": "test auth is rteained for redirect on host",
+      "target": "tests/test_requests.py::test_auth_is_retained_for_redirect_on_host",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 512,
+      "file_tokens": 25274,
+      "reduction": 0.9797420273799161
+    },
+    {
+      "query": "cpoy",
+      "target": "src/requests/cookies.py::copy",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 4906,
+      "reduction": 1.0
+    },
+    {
+      "query": "ietr",
+      "target": "src/requests/cookies.py::__iter__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 4906,
+      "reduction": 1.0
+    },
+    {
+      "query": "test http 301 chanegs post to get",
+      "target": "tests/test_requests.py::test_http_301_changes_post_to_get",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 207,
+      "file_tokens": 25274,
+      "reduction": 0.9918097649758645
+    },
+    {
+      "query": "iint",
+      "target": "tests/test_requests.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 25274,
+      "reduction": 1.0
+    },
+    {
+      "query": "tset iter",
+      "target": "tests/test_requests.py::test_iter",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 164,
+      "file_tokens": 25274,
+      "reduction": 0.9935111181451294
+    },
+    {
+      "query": "ptah url",
+      "target": "src/requests/models.py::path_url",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 378,
+      "file_tokens": 9114,
+      "reduction": 0.9585253456221198
+    },
+    {
+      "query": "test basic biulding",
+      "target": "tests/test_requests.py::test_basic_building",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 284,
+      "file_tokens": 25274,
+      "reduction": 0.9887631558122972
+    },
+    {
+      "query": "test dleitem",
+      "target": "tests/test_structures.py::test_delitem",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 321,
+      "file_tokens": 611,
+      "reduction": 0.4746317512274959
+    },
+    {
+      "query": "test data arguemnt accepts tuples",
+      "target": "tests/test_requests.py::test_data_argument_accepts_tuples",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 342,
+      "file_tokens": 25274,
+      "reduction": 0.9864683073514283
+    },
+    {
+      "query": "prpeare url",
+      "target": "src/requests/models.py::prepare_url",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 306,
+      "file_tokens": 9114,
+      "reduction": 0.9664252797893351
+    },
+    {
+      "query": "test case insenistive dict",
+      "target": "tests/test_structures.py::TestCaseInsensitiveDict",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2265,
+      "file_tokens": 611,
+      "reduction": -2.707037643207856
+    },
+    {
+      "query": "test cookie remvoed on expire",
+      "target": "tests/test_requests.py::test_cookie_removed_on_expire",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 622,
+      "file_tokens": 25274,
+      "reduction": 0.97538972857482
+    },
+    {
+      "query": "respnose handler",
+      "target": "tests/test_requests.py::response_handler",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 860,
+      "file_tokens": 25274,
+      "reduction": 0.9659729366147028
+    },
+    {
+      "query": "unuqote header value",
+      "target": "src/requests/utils.py::unquote_header_value",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 537,
+      "file_tokens": 8618,
+      "reduction": 0.9376885588303551
+    },
+    {
+      "query": "test add dict to cookieajr",
+      "target": "tests/test_utils.py::test_add_dict_to_cookiejar",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 446,
+      "file_tokens": 7943,
+      "reduction": 0.943849930756641
+    },
+    {
+      "query": "test unquote unresevred",
+      "target": "tests/test_utils.py::test_unquote_unreserved",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 354,
+      "file_tokens": 7943,
+      "reduction": 0.9554324562507869
+    },
+    {
+      "query": "reidrect session",
+      "target": "tests/test_requests.py::RedirectSession",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 6534,
+      "file_tokens": 25274,
+      "reduction": 0.7414734509772889
+    },
+    {
+      "query": "test atuoset header values are native",
+      "target": "tests/test_requests.py::test_autoset_header_values_are_native",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 198,
+      "file_tokens": 25274,
+      "reduction": 0.9921658621508269
+    },
+    {
+      "query": "test super len correctly calculaets len of partially read file",
+      "target": "tests/test_utils.py::test_super_len_correctly_calculates_len_of_partially_read_file",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 227,
+      "file_tokens": 7943,
+      "reduction": 0.9714213773133576
+    },
+    {
+      "query": "text repsonse handler",
+      "target": "tests/testserver/server.py::text_response_handler",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 386,
+      "file_tokens": 1062,
+      "reduction": 0.6365348399246704
+    },
+    {
+      "query": "test http 307 allow reidrect post with seekable",
+      "target": "tests/test_requests.py::test_HTTP_307_ALLOW_REDIRECT_POST_WITH_SEEKABLE",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 391,
+      "file_tokens": 25274,
+      "reduction": 0.9845295560655218
+    },
+    {
+      "query": "tset to key val list",
+      "target": "tests/test_utils.py::TestToKeyValList",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 548,
+      "file_tokens": 7943,
+      "reduction": 0.9310084351000881
+    },
+    {
+      "query": "is prepaerd",
+      "target": "src/requests/_types.py::is_prepared",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 201,
+      "file_tokens": 1466,
+      "reduction": 0.8628922237380627
+    },
+    {
+      "query": "test proxy env vars override default",
+      "target": "tests/test_requests.py::test_proxy_env_vars_override_default",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 547,
+      "file_tokens": 25274,
+      "reduction": 0.9783572050328401
+    },
+    {
+      "query": "case inesnsitive dict",
+      "target": "src/requests/structures.py::CaseInsensitiveDict",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2265,
+      "file_tokens": 1025,
+      "reduction": -1.2097560975609758
+    },
+    {
+      "query": "eq",
+      "target": "src/requests/structures.py::__eq__",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 124,
+      "file_tokens": 1025,
+      "reduction": 0.8790243902439024
+    },
+    {
+      "query": "setietm",
+      "target": "src/requests/structures.py::__setitem__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 388,
+      "file_tokens": 1025,
+      "reduction": 0.6214634146341463
+    },
+    {
+      "query": "iint",
+      "target": "src/requests/auth.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 2846,
+      "reduction": 1.0
+    },
+    {
+      "query": "test not bypass no proxy kyeword",
+      "target": "tests/test_utils.py::test_not_bypass_no_proxy_keyword",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 716,
+      "file_tokens": 7943,
+      "reduction": 0.909857736371648
+    },
+    {
+      "query": "test empty stream with auth does not set contnet length header",
+      "target": "tests/test_requests.py::test_empty_stream_with_auth_does_not_set_content_length_header",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 356,
+      "file_tokens": 25274,
+      "reduction": 0.9859143784125979
+    },
+    {
+      "query": "get",
+      "target": "src/requests/cookies.py::get",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 424,
+      "file_tokens": 4906,
+      "reduction": 0.9135752140236445
+    },
+    {
+      "query": "getsatte",
+      "target": "src/requests/cookies.py::__getstate__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 924,
+      "file_tokens": 4906,
+      "reduction": 0.8116591928251121
+    },
+    {
+      "query": "preapre hooks",
+      "target": "src/requests/models.py::prepare_hooks",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 367,
+      "file_tokens": 9114,
+      "reduction": 0.9597322800087777
+    },
+    {
+      "query": "josn",
+      "target": "src/requests/models.py::json",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 0,
+      "file_tokens": 9114,
+      "reduction": 1.0
+    },
+    {
+      "query": "build diegst header",
+      "target": "src/requests/auth.py::build_digest_header",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 279,
+      "file_tokens": 2846,
+      "reduction": 0.9019676739283204
+    },
+    {
+      "query": "test io straems",
+      "target": "tests/test_utils.py::test_io_streams",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 471,
+      "file_tokens": 7943,
+      "reduction": 0.9407025053506232
+    },
+    {
+      "query": "test should bypass prxoies",
+      "target": "tests/test_utils.py::test_should_bypass_proxies",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 850,
+      "file_tokens": 7943,
+      "reduction": 0.8929875361953922
+    },
+    {
+      "query": "test uincode method name",
+      "target": "tests/test_requests.py::test_unicode_method_name",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 304,
+      "file_tokens": 25274,
+      "reduction": 0.9879718287568252
+    },
+    {
+      "query": "test steram",
+      "target": "tests/test_requests.py::TestStream",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 280,
+      "file_tokens": 25274,
+      "reduction": 0.9889214212233917
+    },
+    {
+      "query": "mlutiple content length response handler",
+      "target": "tests/test_lowlevel.py::multiple_content_length_response_handler",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 3868,
+      "file_tokens": 3732,
+      "reduction": -0.03644158628081451
+    },
+    {
+      "query": "test different conenction pool for tls settings verify bundle expired cert",
+      "target": "tests/test_requests.py::test_different_connection_pool_for_tls_settings_verify_bundle_expired_cert",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 785,
+      "file_tokens": 25274,
+      "reduction": 0.9689404130727229
+    },
+    {
+      "query": "proxy bypsas",
+      "target": "src/requests/utils.py::proxy_bypass",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 421,
+      "file_tokens": 8618,
+      "reduction": 0.9511487584126247
+    }
+  ],
+  "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60"
+}

@@ -1,0 +1,916 @@
+{
+  "project": "rich",
+  "blocks_indexed": 2096,
+  "queries": 100,
+  "mode": "docstring",
+  "typos": false,
+  "seed": 0,
+  "tokenizer": "tiktoken cl100k_base (approximates Claude)",
+  "hit_at_1": 0.36,
+  "hit_at_3": 0.66,
+  "mean_reduction": -0.27810923536704407,
+  "median_reduction": 0.5020948000680403,
+  "rows": [
+    {
+      "query": "A prompt that returns a str.",
+      "target": "rich/prompt.py::Prompt",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1928,
+      "file_tokens": 2625,
+      "reduction": 0.2655238095238095
+    },
+    {
+      "query": "Split a sequence of segments in to a list of lines and a boolean to indicate if there was a new line.",
+      "target": "rich/segment.py::split_lines_terminator",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 748,
+      "file_tokens": 5365,
+      "reduction": 0.8605778191985088
+    },
+    {
+      "query": "Adjust a string by cropping or padding with spaces such that it fits within the given number of cells.",
+      "target": "rich/cells.py::set_cell_size",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1376,
+      "file_tokens": 2903,
+      "reduction": 0.5260075783672064
+    },
+    {
+      "query": "Factory to create markdown element,",
+      "target": "rich/markdown.py::create",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1880,
+      "file_tokens": 5564,
+      "reduction": 0.6621135873472321
+    },
+    {
+      "query": "Get the current number of rows.",
+      "target": "rich/table.py::row_count",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 436,
+      "file_tokens": 8409,
+      "reduction": 0.9481507908193603
+    },
+    {
+      "query": "Get a syntax theme instance.",
+      "target": "rich/syntax.py::get_theme",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 5457,
+      "file_tokens": 7522,
+      "reduction": 0.2745280510502526
+    },
+    {
+      "query": "A console renderable to draw a horizontal rule (line).",
+      "target": "rich/rule.py::Rule",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 17803,
+      "file_tokens": 1048,
+      "reduction": -15.987595419847327
+    },
+    {
+      "query": "Checks if an object is most likely a namedtuple. It is possible",
+      "target": "rich/pretty.py::_is_namedtuple",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 235,
+      "file_tokens": 7641,
+      "reduction": 0.9692448632377961
+    },
+    {
+      "query": "A range to highlight in a Syntax object.",
+      "target": "rich/syntax.py::_SyntaxHighlightRange",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 4954,
+      "file_tokens": 7522,
+      "reduction": 0.3413985642116458
+    },
+    {
+      "query": "Get the default columns used for a new Progress instance:",
+      "target": "rich/progress.py::get_default_columns",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 6106,
+      "file_tokens": 13162,
+      "reduction": 0.5360887403130223
+    },
+    {
+      "query": "Extract traceback information.",
+      "target": "rich/traceback.py::extract",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 6640,
+      "file_tokens": 7344,
+      "reduction": 0.0958605664488017
+    },
+    {
+      "query": "Render the sub_layouts.",
+      "target": "rich/layout.py::render",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 666,
+      "file_tokens": 3031,
+      "reduction": 0.7802705377763115
+    },
+    {
+      "query": "A console renderable to draw a table.",
+      "target": "rich/table.py::Table",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 23335,
+      "file_tokens": 8409,
+      "reduction": -1.7750029730051136
+    },
+    {
+      "query": "Print to the console.",
+      "target": "rich/console.py::print",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 16963,
+      "file_tokens": 21052,
+      "reduction": 0.19423332699981
+    },
+    {
+      "query": "Make padding instance to render an indent.",
+      "target": "rich/padding.py::indent",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1303,
+      "file_tokens": 1117,
+      "reduction": -0.1665174574753805
+    },
+    {
+      "query": "Pretty prints JSON. Output will be valid JSON.",
+      "target": "rich/console.py::print_json",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2138,
+      "file_tokens": 21052,
+      "reduction": 0.8984419532585978
+    },
+    {
+      "query": "Get a thread local buffer.",
+      "target": "rich/console.py::_buffer_index",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 512,
+      "file_tokens": 21052,
+      "reduction": 0.9756792703781113
+    },
+    {
+      "query": "Set the colour attributes for all text written after this function is called.",
+      "target": "rich/_win32_console.py::SetConsoleTextAttribute",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 9864,
+      "file_tokens": 5127,
+      "reduction": -0.9239321240491516
+    },
+    {
+      "query": "An item in a list.",
+      "target": "rich/markdown.py::ListItem",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 868,
+      "file_tokens": 5564,
+      "reduction": 0.8439971243709561
+    },
+    {
+      "query": "Create a Text object from a string containing ANSI escape codes.",
+      "target": "rich/text.py::from_ansi",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 9966,
+      "file_tokens": 10431,
+      "reduction": 0.04457865976416453
+    },
+    {
+      "query": "When the box style is one with a custom header edge, it should be substituted for",
+      "target": "tests/test_table.py::test_table_show_header_false_substitution",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 7358,
+      "file_tokens": 6387,
+      "reduction": -0.15202755597307038
+    },
+    {
+      "query": "Iterate and generate a tuple with a flag for first value.",
+      "target": "rich/_loop.py::loop_first",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 384,
+      "file_tokens": 282,
+      "reduction": -0.36170212765957444
+    },
+    {
+      "query": "Check if the buffer may be rendered. Render it if it can (e.g. Console.quiet is False)",
+      "target": "rich/console.py::_check_buffer",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 17260,
+      "file_tokens": 21052,
+      "reduction": 0.18012540376211283
+    },
+    {
+      "query": "Render the node to a pretty repr.",
+      "target": "rich/pretty.py::render",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1381,
+      "file_tokens": 7641,
+      "reduction": 0.819264494176155
+    },
+    {
+      "query": "Leave buffer context, and render content if required.",
+      "target": "rich/console.py::_exit_buffer",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 687,
+      "file_tokens": 21052,
+      "reduction": 0.9673665209956299
+    },
+    {
+      "query": "A context manager that enables an alternative screen. See :meth:`~rich.console.Console.screen` for usage.",
+      "target": "rich/console.py::ScreenContext",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 17188,
+      "file_tokens": 21052,
+      "reduction": 0.18354550636519096
+    },
+    {
+      "query": "Regression test for https://github.com/Textualize/rich/issues/3115",
+      "target": "tests/test_markdown.py::test_inline_styles_in_table",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 270,
+      "file_tokens": 5168,
+      "reduction": 0.9477554179566563
+    },
+    {
+      "query": "Renders completed filesize.",
+      "target": "rich/progress.py::FileSizeColumn",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 459,
+      "file_tokens": 13162,
+      "reduction": 0.9651268804133111
+    },
+    {
+      "query": "Pop last style and discard.",
+      "target": "rich/style.py::pop",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5872,
+      "file_tokens": 6231,
+      "reduction": 0.057615150056170794
+    },
+    {
+      "query": "Align text to a given width.",
+      "target": "rich/text.py::align",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 11236,
+      "file_tokens": 10431,
+      "reduction": -0.07717380883903746
+    },
+    {
+      "query": "Clear the Live instance. Used by the Live context manager (no need to call directly).",
+      "target": "rich/console.py::clear_live",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2275,
+      "file_tokens": 21052,
+      "reduction": 0.8919342580277408
+    },
+    {
+      "query": "Check if the task has finished.",
+      "target": "rich/progress.py::finished",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 975,
+      "file_tokens": 13162,
+      "reduction": 0.9259231119890594
+    },
+    {
+      "query": "A simple renderable containing a number of lines of segments. May be used as an intermediate",
+      "target": "rich/segment.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1236,
+      "file_tokens": 5365,
+      "reduction": 0.7696178937558248
+    },
+    {
+      "query": "Iterate over attr fields and values.",
+      "target": "rich/pretty.py::iter_attrs",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 323,
+      "file_tokens": 7641,
+      "reduction": 0.9577280460672687
+    },
+    {
+      "query": "Get top of stack.",
+      "target": "rich/_stack.py::top",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 512,
+      "file_tokens": 89,
+      "reduction": -4.752808988764045
+    },
+    {
+      "query": "Show the cursor",
+      "target": "rich/_win32_console.py::show_cursor",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 130,
+      "file_tokens": 5127,
+      "reduction": 0.9746440413497172
+    },
+    {
+      "query": "A renderable to divide a fixed height in to rows or columns.",
+      "target": "rich/layout.py::Layout",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1445,
+      "file_tokens": 3031,
+      "reduction": 0.5232596502804354
+    },
+    {
+      "query": "Render the text as Segments.",
+      "target": "rich/text.py::render",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 9872,
+      "file_tokens": 10431,
+      "reduction": 0.05359025980251175
+    },
+    {
+      "query": "Regression test for https://github.com/Textualize/rich/issues/3838",
+      "target": "tests/test_text.py::test_soft_wrap_styled",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 270,
+      "file_tokens": 8790,
+      "reduction": 0.9692832764505119
+    },
+    {
+      "query": "A terminal style.",
+      "target": "rich/style.py::Style",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 6250,
+      "file_tokens": 6231,
+      "reduction": -0.003049269780131647
+    },
+    {
+      "query": "Get extra width from padding.",
+      "target": "rich/table.py::_get_padding_width",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1140,
+      "file_tokens": 8409,
+      "reduction": 0.864430966821263
+    },
+    {
+      "query": "Current style which is the product of all styles on the stack.",
+      "target": "rich/markdown.py::current_style",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5830,
+      "file_tokens": 5564,
+      "reduction": -0.0478073328540618
+    },
+    {
+      "query": "Convert components into floats between 0 and 1.",
+      "target": "rich/color_triplet.py::normalized",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 418,
+      "file_tokens": 284,
+      "reduction": -0.471830985915493
+    },
+    {
+      "query": "Highlight words with a style.",
+      "target": "rich/text.py::highlight_words",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 5872,
+      "file_tokens": 10431,
+      "reduction": 0.4370626018598408
+    },
+    {
+      "query": "An abstract base class for Rich renderables.",
+      "target": "rich/abc.py::RichRenderable",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2470,
+      "file_tokens": 198,
+      "reduction": -11.474747474747474
+    },
+    {
+      "query": "Set a new file object.",
+      "target": "rich/console.py::file",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 386,
+      "file_tokens": 21052,
+      "reduction": 0.981664449933498
+    },
+    {
+      "query": "Check if an object may be rendered by Rich.",
+      "target": "rich/protocol.py::is_renderable",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 4273,
+      "file_tokens": 312,
+      "reduction": -12.695512820512821
+    },
+    {
+      "query": "Test height is reset when rendering complex renderables.",
+      "target": "tests/test_console.py::test_reset_height",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 631,
+      "file_tokens": 10838,
+      "reduction": 0.9417789260011072
+    },
+    {
+      "query": "Converts a WindowsCoordinates into a wintypes _COORD structure.",
+      "target": "rich/_win32_console.py::from_param",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 439,
+      "file_tokens": 5127,
+      "reduction": 0.9143748780963527
+    },
+    {
+      "query": "Copy data from a url to a local file.",
+      "target": "examples/downloader.py::copy_url",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 249,
+      "file_tokens": 537,
+      "reduction": 0.5363128491620112
+    },
+    {
+      "query": "Push an item on to the stack (append in stack nomenclature).",
+      "target": "rich/_stack.py::push",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 164,
+      "file_tokens": 89,
+      "reduction": -0.8426966292134832
+    },
+    {
+      "query": "Adds a custom style on a part of the code, that will be applied to the syntax display when it's rendered.",
+      "target": "rich/syntax.py::stylize_range",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 10851,
+      "file_tokens": 7522,
+      "reduction": -0.4425684658335549
+    },
+    {
+      "query": "Renders file size downloaded and total, e.g. '0.5/2.3 GB'.",
+      "target": "rich/progress.py::DownloadColumn",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 209,
+      "file_tokens": 13162,
+      "reduction": 0.9841209542622702
+    },
+    {
+      "query": "A horizontal rule to divide sections.",
+      "target": "rich/markdown.py::HorizontalRule",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1159,
+      "file_tokens": 5564,
+      "reduction": 0.7916966211358735
+    },
+    {
+      "query": "A column containing text.",
+      "target": "rich/progress.py::TextColumn",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 10774,
+      "file_tokens": 13162,
+      "reduction": 0.1814313934052576
+    },
+    {
+      "query": "Display renderables in neat columns.",
+      "target": "rich/columns.py::Columns",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1661,
+      "file_tokens": 1495,
+      "reduction": -0.11103678929765892
+    },
+    {
+      "query": "Highlight a str or Text instance.",
+      "target": "rich/highlighter.py::__call__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 9577,
+      "file_tokens": 3469,
+      "reduction": -1.7607379648313635
+    },
+    {
+      "query": "Word wrap the text.",
+      "target": "rich/text.py::wrap",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 9982,
+      "file_tokens": 10431,
+      "reduction": 0.04304477039593524
+    },
+    {
+      "query": "Start live rendering display.",
+      "target": "rich/live.py::start",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2383,
+      "file_tokens": 3095,
+      "reduction": 0.23004846526655898
+    },
+    {
+      "query": "Render log for display.",
+      "target": "rich/logging.py::render",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 894,
+      "file_tokens": 2733,
+      "reduction": 0.672886937431394
+    },
+    {
+      "query": "Update lines of the screen at a given offset.",
+      "target": "rich/console.py::update_screen_lines",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 509,
+      "file_tokens": 21052,
+      "reduction": 0.9758217746532396
+    },
+    {
+      "query": "Apply event handlers (used by Textual project).",
+      "target": "rich/text.py::on",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5419,
+      "file_tokens": 10431,
+      "reduction": 0.4804908445978334
+    },
+    {
+      "query": "Create a blank style with meta information.",
+      "target": "rich/style.py::on",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 5885,
+      "file_tokens": 6231,
+      "reduction": 0.055528807575028094
+    },
+    {
+      "query": "Called with a list of objects to render.",
+      "target": "rich/console.py::process_renderables",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 894,
+      "file_tokens": 21052,
+      "reduction": 0.9575337260117803
+    },
+    {
+      "query": "A high level console interface.",
+      "target": "rich/console.py::Console",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 16764,
+      "file_tokens": 21052,
+      "reduction": 0.20368611058331754
+    },
+    {
+      "query": "A utility class to handle a context for both a reader and a progress.",
+      "target": "rich/progress.py::_ReadContext",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 6832,
+      "file_tokens": 13162,
+      "reduction": 0.4809299498556451
+    },
+    {
+      "query": "Get a table with no lines, headers, or footer.",
+      "target": "rich/table.py::grid",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 6952,
+      "file_tokens": 8409,
+      "reduction": 0.17326673801878945
+    },
+    {
+      "query": "Get a color (if any) for the given token.",
+      "target": "rich/syntax.py::_get_token_color",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 483,
+      "file_tokens": 7522,
+      "reduction": 0.9357883541611274
+    },
+    {
+      "query": "Remove theme from top of stack, restoring previous theme.",
+      "target": "rich/console.py::pop_theme",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 577,
+      "file_tokens": 21052,
+      "reduction": 0.9725916777503325
+    },
+    {
+      "query": "A node in a repr tree. May be atomic or a container.",
+      "target": "rich/pretty.py::Node",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2329,
+      "file_tokens": 7641,
+      "reduction": 0.6951969637482005
+    },
+    {
+      "query": "Set new length of the text, clipping or padding is required.",
+      "target": "rich/text.py::set_length",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 10517,
+      "file_tokens": 10431,
+      "reduction": -0.008244655354232577
+    },
+    {
+      "query": "An alternative constructor that sets expand=False.",
+      "target": "rich/panel.py::fit",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 306,
+      "file_tokens": 2268,
+      "reduction": 0.8650793650793651
+    },
+    {
+      "query": "Display a status and spinner.",
+      "target": "rich/console.py::status",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1767,
+      "file_tokens": 21052,
+      "reduction": 0.9160649819494585
+    },
+    {
+      "query": "Highlight text with a regular expression, where group names are",
+      "target": "rich/text.py::highlight_regex",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 9577,
+      "file_tokens": 10431,
+      "reduction": 0.08187134502923976
+    },
+    {
+      "query": "Renders completed count/total, e.g. '  10/1000'.",
+      "target": "rich/progress.py::MofNCompleteColumn",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 297,
+      "file_tokens": 13162,
+      "reduction": 0.9774350402674366
+    },
+    {
+      "query": "Apply a style to the text, or a portion of the text.",
+      "target": "rich/text.py::stylize",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 15376,
+      "file_tokens": 10431,
+      "reduction": -0.4740676828683732
+    },
+    {
+      "query": "Split a layout region in to columns.",
+      "target": "rich/layout.py::ColumnSplitter",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 3514,
+      "file_tokens": 3031,
+      "reduction": -0.15935334872979223
+    },
+    {
+      "query": "Iterate and generate a tuple with a flag for last value.",
+      "target": "rich/_loop.py::loop_last",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 393,
+      "file_tokens": 282,
+      "reduction": -0.3936170212765957
+    },
+    {
+      "query": "Test newlines are preserved.",
+      "target": "tests/test_ansi.py::test_decode_newlines",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 430,
+      "file_tokens": 1317,
+      "reduction": 0.6735003796507213
+    },
+    {
+      "query": "Extract locals from an iterator of key pairs.",
+      "target": "rich/traceback.py::get_locals",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 882,
+      "file_tokens": 7344,
+      "reduction": 0.8799019607843137
+    },
+    {
+      "query": "A palette of available colors.",
+      "target": "rich/palette.py::Palette",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 615,
+      "file_tokens": 784,
+      "reduction": 0.21556122448979587
+    },
+    {
+      "query": "Create an 'null' style, equivalent to Style(), but more performant.",
+      "target": "rich/style.py::null",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5967,
+      "file_tokens": 6231,
+      "reduction": 0.04236880115551278
+    },
+    {
+      "query": "Non printable characters should report a width of 0.",
+      "target": "tests/test_cells.py::test_non_printable",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 131,
+      "file_tokens": 2499,
+      "reduction": 0.947579031612645
+    },
+    {
+      "query": "Returns the MRO of an object's class as full qualified names, or of the object itself if it's a class.",
+      "target": "rich/_inspect.py::get_object_types_mro_as_strings",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 327,
+      "file_tokens": 2155,
+      "reduction": 0.8482598607888632
+    },
+    {
+      "query": "Check that invalid versions load the latest unicode data.",
+      "target": "tests/test_unicode_data.py::test_load_version_invalid",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 741,
+      "file_tokens": 614,
+      "reduction": -0.20684039087947892
+    },
+    {
+      "query": "A thread to periodically update progress.",
+      "target": "rich/progress.py::_TrackThread",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 4792,
+      "file_tokens": 13162,
+      "reduction": 0.6359215924631515
+    },
+    {
+      "query": "Load a theme from a text mode file.",
+      "target": "rich/theme.py::from_file",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 10164,
+      "file_tokens": 849,
+      "reduction": -10.97173144876325
+    },
+    {
+      "query": "A code block with syntax highlighting.",
+      "target": "rich/markdown.py::CodeBlock",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5264,
+      "file_tokens": 5564,
+      "reduction": 0.053918044572250134
+    },
+    {
+      "query": "A console renderable that draws a border around its contents.",
+      "target": "rich/panel.py::Panel",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 16876,
+      "file_tokens": 2268,
+      "reduction": -6.440917107583775
+    },
+    {
+      "query": "Get proxied file.",
+      "target": "rich/file_proxy.py::rich_proxied_file",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 156,
+      "file_tokens": 397,
+      "reduction": 0.6070528967254408
+    },
+    {
+      "query": "Highlights the text typically produced from ``__repr__`` methods.",
+      "target": "rich/highlighter.py::ReprHighlighter",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 10544,
+      "file_tokens": 3469,
+      "reduction": -2.0394926491784378
+    },
+    {
+      "query": "A highlighter object that doesn't highlight.",
+      "target": "rich/highlighter.py::NullHighlighter",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 295,
+      "file_tokens": 3469,
+      "reduction": 0.9149610838858461
+    },
+    {
+      "query": "Contains unicode data required to measure the cell widths of glyphs.",
+      "target": "rich/cells.py::CellTable",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 399,
+      "file_tokens": 2903,
+      "reduction": 0.8625559765759558
+    },
+    {
+      "query": "print the elapsed time. (only used in debugging)",
+      "target": "rich/_timer.py::timer",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 326,
+      "file_tokens": 105,
+      "reduction": -2.104761904761905
+    },
+    {
+      "query": "Regression test for https://github.com/Textualize/rich/issues/2745",
+      "target": "tests/test_panel.py::test_title_text_with_border_color",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 498,
+      "file_tokens": 1834,
+      "reduction": 0.7284623773173391
+    },
+    {
+      "query": "Syntax theme to use standard colors.",
+      "target": "rich/syntax.py::ANSISyntaxTheme",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5606,
+      "file_tokens": 7522,
+      "reduction": 0.254719489497474
+    },
+    {
+      "query": "A renderable to generate new line(s)",
+      "target": "rich/console.py::NewLine",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 223,
+      "file_tokens": 21052,
+      "reduction": 0.9894071822154664
+    },
+    {
+      "query": "Update the screen.",
+      "target": "rich/console.py::update",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 597,
+      "file_tokens": 21052,
+      "reduction": 0.9716416492494775
+    },
+    {
+      "query": "Measure a renderable. Returns a :class:`~rich.measure.Measurement` object which contains",
+      "target": "rich/console.py::measure",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1157,
+      "file_tokens": 21052,
+      "reduction": 0.9450408512255367
+    },
+    {
+      "query": "Displays a prompt and waits for input from the user. The prompt may contain color / style.",
+      "target": "rich/console.py::input",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 6097,
+      "file_tokens": 21052,
+      "reduction": 0.7103838115143455
+    }
+  ],
+  "commit": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f"
+}

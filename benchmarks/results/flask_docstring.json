@@ -1,0 +1,916 @@
+{
+  "project": "flask",
+  "blocks_indexed": 1622,
+  "queries": 100,
+  "mode": "docstring",
+  "typos": false,
+  "seed": 0,
+  "tokenizer": "tiktoken cl100k_base (approximates Claude)",
+  "hit_at_1": 0.35,
+  "hit_at_3": 0.63,
+  "mean_reduction": -0.15207893637347022,
+  "median_reduction": 0.7267261584194491,
+  "rows": [
+    {
+      "query": "Serialize data as JSON.",
+      "target": "src/flask/json/__init__.py::dumps",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 13744,
+      "file_tokens": 1388,
+      "reduction": -8.902017291066283
+    },
+    {
+      "query": "Register a function to use as a custom Jinja filter.",
+      "target": "src/flask/sansio/app.py::add_template_filter",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 633,
+      "file_tokens": 8695,
+      "reduction": 0.9271995399654974
+    },
+    {
+      "query": "The flask object implements a WSGI application and acts as the central",
+      "target": "src/flask/app.py::Flask",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 15497,
+      "file_tokens": 13737,
+      "reduction": -0.12812113270728687
+    },
+    {
+      "query": "The default session interface that stores sessions in signed cookies",
+      "target": "src/flask/sessions.py::SecureCookieSessionInterface",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2533,
+      "file_tokens": 3287,
+      "reduction": 0.22938850015211443
+    },
+    {
+      "query": "Shortcut for :meth:`route` with ``methods=[\"DELETE\"]``.",
+      "target": "src/flask/sansio/scaffold.py::delete",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 398,
+      "file_tokens": 6645,
+      "reduction": 0.9401053423626787
+    },
+    {
+      "query": "Like :meth:`url_defaults`, but for every request, not only those handled by",
+      "target": "src/flask/sansio/blueprints.py::app_url_defaults",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1936,
+      "file_tokens": 5767,
+      "reduction": 0.6642968614530952
+    },
+    {
+      "query": "Create the object to assign to :attr:`aborter`. That object",
+      "target": "src/flask/sansio/app.py::make_aborter",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 540,
+      "file_tokens": 8695,
+      "reduction": 0.9378953421506613
+    },
+    {
+      "query": "Works like a regular Werkzeug test client, with additional behavior for",
+      "target": "src/flask/testing.py::FlaskClient",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1457,
+      "file_tokens": 2265,
+      "reduction": 0.35673289183222956
+    },
+    {
+      "query": "Like :meth:`teardown_request`, but after every request, not only those",
+      "target": "src/flask/sansio/blueprints.py::teardown_app_request",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2013,
+      "file_tokens": 5767,
+      "reduction": 0.6509450320790706
+    },
+    {
+      "query": "Base class for defining type tags for :class:`TaggedJSONSerializer`.",
+      "target": "src/flask/json/tag.py::JSONTag",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1188,
+      "file_tokens": 2213,
+      "reduction": 0.4631721644826028
+    },
+    {
+      "query": "Wrap a response generator function so that it runs inside the current",
+      "target": "src/flask/helpers.py::stream_with_context",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 732,
+      "file_tokens": 5692,
+      "reduction": 0.8713984539704849
+    },
+    {
+      "query": "Shortcut for :meth:`route` with ``methods=[\"QUERY\"]``.",
+      "target": "src/flask/sansio/scaffold.py::query",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 704,
+      "file_tokens": 6645,
+      "reduction": 0.8940556809631302
+    },
+    {
+      "query": "Run a local development server.",
+      "target": "src/flask/cli.py::run_command",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1318,
+      "file_tokens": 8450,
+      "reduction": 0.8440236686390532
+    },
+    {
+      "query": "Used by session backends to determine if a ``Set-Cookie`` header",
+      "target": "src/flask/sessions.py::should_set_cookie",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 446,
+      "file_tokens": 3287,
+      "reduction": 0.8643139641010039
+    },
+    {
+      "query": "Test jsonify of lists and args unpacking.",
+      "target": "tests/test_json.py::test_jsonify_arrays",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 626,
+      "file_tokens": 2357,
+      "reduction": 0.7344081459482392
+    },
+    {
+      "query": "Called right before the application context is popped. Called by",
+      "target": "src/flask/app.py::do_teardown_appcontext",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2529,
+      "file_tokens": 13737,
+      "reduction": 0.8158986678314042
+    },
+    {
+      "query": "Base class for sessions based on signed cookies.",
+      "target": "src/flask/sessions.py::SecureCookieSession",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2675,
+      "file_tokens": 3287,
+      "reduction": 0.18618801338606628
+    },
+    {
+      "query": "Register a function to handle errors by code or exception class.",
+      "target": "src/flask/sansio/scaffold.py::errorhandler",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 700,
+      "file_tokens": 6645,
+      "reduction": 0.8946576373212942
+    },
+    {
+      "query": "This works exactly like the method of the same name on a regular",
+      "target": "src/flask/cli.py::command",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2749,
+      "file_tokens": 8450,
+      "reduction": 0.6746745562130178
+    },
+    {
+      "query": "When used in combination with a ``with`` statement this opens a",
+      "target": "src/flask/testing.py::session_transaction",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 549,
+      "file_tokens": 2265,
+      "reduction": 0.7576158940397351
+    },
+    {
+      "query": "Create an :class:`.AppContext` with request information representing",
+      "target": "src/flask/app.py::request_context",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 3940,
+      "file_tokens": 13737,
+      "reduction": 0.7131833733711873
+    },
+    {
+      "query": "Does the request dispatching.  Matches the URL and returns the",
+      "target": "src/flask/app.py::dispatch_request",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2065,
+      "file_tokens": 13737,
+      "reduction": 0.8496760573633253
+    },
+    {
+      "query": "The endpoint that matched the request URL.",
+      "target": "src/flask/wrappers.py::endpoint",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1894,
+      "file_tokens": 2112,
+      "reduction": 0.10321969696969702
+    },
+    {
+      "query": "Register a function to use as a custom Jinja global.",
+      "target": "src/flask/sansio/blueprints.py::add_app_template_global",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 633,
+      "file_tokens": 5767,
+      "reduction": 0.8902375585226288
+    },
+    {
+      "query": "Create an :class:`.AppContext` with request information created from",
+      "target": "src/flask/app.py::test_request_context",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 4322,
+      "file_tokens": 13737,
+      "reduction": 0.6853752638858557
+    },
+    {
+      "query": "Deserialize data as JSON from a string or bytes.",
+      "target": "src/flask/json/provider.py::loads",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 909,
+      "file_tokens": 1803,
+      "reduction": 0.49584026622296173
+    },
+    {
+      "query": "Return a registered error handler for an exception in this order:",
+      "target": "src/flask/sansio/app.py::_find_error_handler",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 700,
+      "file_tokens": 8695,
+      "reduction": 0.9194939620471535
+    },
+    {
+      "query": "Dispatches request methods to the corresponding instance methods.",
+      "target": "src/flask/views.py::MethodView",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2190,
+      "file_tokens": 1585,
+      "reduction": -0.3817034700315458
+    },
+    {
+      "query": "Raised in places where we want some better error reporting for",
+      "target": "src/flask/debughelpers.py::UnexpectedUnicodeError",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 388,
+      "file_tokens": 1381,
+      "reduction": 0.719044170890659
+    },
+    {
+      "query": "If request.endpoint (or other URL matching behavior) is needed",
+      "target": "tests/test_session_interface.py::test_open_session_with_endpoint",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1894,
+      "file_tokens": 158,
+      "reduction": -10.987341772151899
+    },
+    {
+      "query": "Called by :meth:`.url_for` if a",
+      "target": "src/flask/sansio/app.py::handle_url_build_error",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1719,
+      "file_tokens": 8695,
+      "reduction": 0.8023001725129385
+    },
+    {
+      "query": "Register a function to run before each request.",
+      "target": "src/flask/sansio/scaffold.py::before_request",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2026,
+      "file_tokens": 6645,
+      "reduction": 0.6951091045899171
+    },
+    {
+      "query": "This reflects the ``'_permanent'`` key in the dict.",
+      "target": "src/flask/sessions.py::permanent",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2496,
+      "file_tokens": 3287,
+      "reduction": 0.24064496501369026
+    },
+    {
+      "query": "Creates a test client for this application.  For information",
+      "target": "src/flask/app.py::test_client",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1148,
+      "file_tokens": 13737,
+      "reduction": 0.916430079347747
+    },
+    {
+      "query": "Create a new post for the current user.",
+      "target": "examples/tutorial/flaskr/blog.py::create",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 248,
+      "file_tokens": 774,
+      "reduction": 0.6795865633074936
+    },
+    {
+      "query": "Called after the request is dispatched and the response is finalized,",
+      "target": "src/flask/app.py::do_teardown_request",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 793,
+      "file_tokens": 13737,
+      "reduction": 0.9422726941835917
+    },
+    {
+      "query": "A standard Python :class:`~logging.Logger` for the app, with",
+      "target": "src/flask/sansio/app.py::logger",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 8690,
+      "file_tokens": 8695,
+      "reduction": 0.0005750431282346424
+    },
+    {
+      "query": "View decorator that redirects anonymous users to the login page.",
+      "target": "examples/tutorial/flaskr/auth.py::login_required",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1383,
+      "file_tokens": 679,
+      "reduction": -1.0368188512518408
+    },
+    {
+      "query": "Find the prefix that a package is installed under, and the path",
+      "target": "src/flask/sansio/scaffold.py::find_package",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 751,
+      "file_tokens": 6645,
+      "reduction": 0.8869826937547027
+    },
+    {
+      "query": "The registered name of the current blueprint.",
+      "target": "src/flask/wrappers.py::blueprint",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5096,
+      "file_tokens": 2112,
+      "reduction": -1.412878787878788
+    },
+    {
+      "query": "Find the most appropriate error stream for the application. If a request",
+      "target": "src/flask/logging.py::wsgi_errors_stream",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1935,
+      "file_tokens": 554,
+      "reduction": -2.4927797833935017
+    },
+    {
+      "query": "The maximum number of bytes that will be read during this request. If",
+      "target": "src/flask/wrappers.py::max_content_length",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2252,
+      "file_tokens": 2112,
+      "reduction": -0.0662878787878789
+    },
+    {
+      "query": "Create a CLI runner for testing CLI commands.",
+      "target": "src/flask/app.py::test_cli_runner",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 530,
+      "file_tokens": 13737,
+      "reduction": 0.9614180679915556
+    },
+    {
+      "query": "Create a new context with the same data objects as this context. See",
+      "target": "src/flask/ctx.py::copy",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2773,
+      "file_tokens": 4062,
+      "reduction": 0.31733136386016736
+    },
+    {
+      "query": "Generate a URL to the given endpoint with the given values.",
+      "target": "src/flask/helpers.py::url_for",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 381,
+      "file_tokens": 5692,
+      "reduction": 0.9330639494026705
+    },
+    {
+      "query": "A context manager that records and silences an error raised within it.",
+      "target": "src/flask/helpers.py::_CollectErrors",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 625,
+      "file_tokens": 5692,
+      "reduction": 0.890196767392832
+    },
+    {
+      "query": "Run an interactive Python shell in the context of a given",
+      "target": "src/flask/cli.py::shell_command",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 909,
+      "file_tokens": 8450,
+      "reduction": 0.8924260355029586
+    },
+    {
+      "query": "The Jinja environment used to load templates.",
+      "target": "src/flask/sansio/app.py::jinja_env",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 659,
+      "file_tokens": 8695,
+      "reduction": 0.9242093156986774
+    },
+    {
+      "query": "Returns True if the session cookie should be httponly.  This",
+      "target": "src/flask/sessions.py::get_cookie_httponly",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 382,
+      "file_tokens": 3287,
+      "reduction": 0.8837846060237299
+    },
+    {
+      "query": "Create a redirect response object.",
+      "target": "src/flask/helpers.py::redirect",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 697,
+      "file_tokens": 5692,
+      "reduction": 0.8775474349964862
+    },
+    {
+      "query": "Open a resource file relative to :attr:`root_path` for reading.",
+      "target": "src/flask/app.py::open_resource",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 748,
+      "file_tokens": 13737,
+      "reduction": 0.945548518599403
+    },
+    {
+      "query": "Automatic options can be disabled by the view class attribute.",
+      "target": "tests/test_views.py::test_view_provide_automatic_options_attr_disable",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 312,
+      "file_tokens": 1647,
+      "reduction": 0.8105646630236794
+    },
+    {
+      "query": "Updates the values in the config from a Python file.  This function",
+      "target": "src/flask/config.py::from_pyfile",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 3208,
+      "file_tokens": 2834,
+      "reduction": -0.13196894848271
+    },
+    {
+      "query": "Create a redirect response object.",
+      "target": "src/flask/sansio/app.py::redirect",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 697,
+      "file_tokens": 8695,
+      "reduction": 0.9198389879240944
+    },
+    {
+      "query": "The basic interface you have to implement in order to replace the",
+      "target": "src/flask/sessions.py::SessionInterface",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2546,
+      "file_tokens": 3287,
+      "reduction": 0.22543352601156075
+    },
+    {
+      "query": "Decorate a function to register it as a custom Jinja test. The name",
+      "target": "src/flask/sansio/blueprints.py::app_template_test",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 582,
+      "file_tokens": 5767,
+      "reduction": 0.8990809779781516
+    },
+    {
+      "query": "Check if there is a handler in the logging chain that will handle the",
+      "target": "src/flask/logging.py::has_level_handler",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 532,
+      "file_tokens": 554,
+      "reduction": 0.03971119133574008
+    },
+    {
+      "query": "Intercept routing exceptions and possibly do something else.",
+      "target": "src/flask/app.py::raise_routing_exception",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 738,
+      "file_tokens": 13737,
+      "reduction": 0.9462764795806945
+    },
+    {
+      "query": "Makes an attribute forward to the config",
+      "target": "src/flask/config.py::ConfigAttribute",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2902,
+      "file_tokens": 2834,
+      "reduction": -0.023994354269583518
+    },
+    {
+      "query": "Return ``'Strict'`` or ``'Lax'`` if the cookie should use the",
+      "target": "src/flask/sessions.py::get_cookie_samesite",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 330,
+      "file_tokens": 3287,
+      "reduction": 0.8996045025859446
+    },
+    {
+      "query": "Loads the Flask app (if not yet loaded) and returns it.  Calling",
+      "target": "src/flask/cli.py::load_app",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 13471,
+      "file_tokens": 8450,
+      "reduction": -0.5942011834319527
+    },
+    {
+      "query": "Serialize data as JSON to a string.",
+      "target": "src/flask/json/provider.py::dumps",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 476,
+      "file_tokens": 1803,
+      "reduction": 0.7359955629506378
+    },
+    {
+      "query": "Register a function to be called when the request context is",
+      "target": "src/flask/sansio/scaffold.py::teardown_request",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2252,
+      "file_tokens": 6645,
+      "reduction": 0.6610985703536494
+    },
+    {
+      "query": "Returns True if the cookie should be secure.  This currently",
+      "target": "src/flask/sessions.py::get_cookie_secure",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 427,
+      "file_tokens": 3287,
+      "reduction": 0.8700943109218132
+    },
+    {
+      "query": "Returns a dictionary containing a subset of configuration options",
+      "target": "src/flask/config.py::get_namespace",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2862,
+      "file_tokens": 2834,
+      "reduction": -0.009880028228651971
+    },
+    {
+      "query": "Tries to locate the instance path if it was not provided to the",
+      "target": "src/flask/sansio/app.py::auto_find_instance_path",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 568,
+      "file_tokens": 8695,
+      "reduction": 0.9346751006325474
+    },
+    {
+      "query": "Returns the path for which the cookie should be valid.  The",
+      "target": "src/flask/sessions.py::get_cookie_path",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 313,
+      "file_tokens": 3287,
+      "reduction": 0.9047763918466687
+    },
+    {
+      "query": "The actual WSGI application. This is not implemented in",
+      "target": "src/flask/app.py::wsgi_app",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 585,
+      "file_tokens": 13737,
+      "reduction": 0.9574142825944529
+    },
+    {
+      "query": "Decorate a view function to register it for the given",
+      "target": "src/flask/sansio/scaffold.py::endpoint",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1570,
+      "file_tokens": 6645,
+      "reduction": 0.763732129420617
+    },
+    {
+      "query": "An :class:`~werkzeug.test.EnvironBuilder`, that takes defaults from the",
+      "target": "src/flask/testing.py::EnvironBuilder",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 811,
+      "file_tokens": 2265,
+      "reduction": 0.6419426048565122
+    },
+    {
+      "query": "Like :meth:`errorhandler`, but for every request, not only those handled by",
+      "target": "src/flask/sansio/blueprints.py::app_errorhandler",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 2141,
+      "file_tokens": 5767,
+      "reduction": 0.6287497832495231
+    },
+    {
+      "query": "Render a template by name with the given context.",
+      "target": "src/flask/templating.py::render_template",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 475,
+      "file_tokens": 1633,
+      "reduction": 0.7091243110838947
+    },
+    {
+      "query": "Show all registered routes with endpoints and methods.",
+      "target": "src/flask/cli.py::routes_command",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 972,
+      "file_tokens": 8450,
+      "reduction": 0.8849704142011834
+    },
+    {
+      "query": "Shortcut for :meth:`route` with ``methods=[\"GET\"]``.",
+      "target": "src/flask/sansio/scaffold.py::get",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 401,
+      "file_tokens": 6645,
+      "reduction": 0.9396538750940557
+    },
+    {
+      "query": "Find the path that contains the package or module.",
+      "target": "src/flask/sansio/scaffold.py::_find_package_path",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 751,
+      "file_tokens": 6645,
+      "reduction": 0.8869826937547027
+    },
+    {
+      "query": "Render a template by name with the given context as a stream.",
+      "target": "src/flask/templating.py::stream_template",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 425,
+      "file_tokens": 1633,
+      "reduction": 0.7397428046540111
+    },
+    {
+      "query": "Register a :class:`~flask.Blueprint` on this blueprint. Keyword",
+      "target": "src/flask/sansio/blueprints.py::register_blueprint",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 17845,
+      "file_tokens": 5767,
+      "reduction": -2.0943298075255767
+    },
+    {
+      "query": "The request object associated with this context. Accessed through",
+      "target": "src/flask/ctx.py::request",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1963,
+      "file_tokens": 4062,
+      "reduction": 0.516740521910389
+    },
+    {
+      "query": "Common behavior shared between :class:`~flask.Flask` and",
+      "target": "src/flask/sansio/scaffold.py::Scaffold",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 15497,
+      "file_tokens": 6645,
+      "reduction": -1.3321294206170053
+    },
+    {
+      "query": "Default template context processor.  Replaces the ``request`` and ``g``",
+      "target": "src/flask/templating.py::_default_template_ctx_processor",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1907,
+      "file_tokens": 1633,
+      "reduction": -0.16778934476423757
+    },
+    {
+      "query": "Helper object to deal with Flask applications.  This is usually not",
+      "target": "src/flask/cli.py::ScriptInfo",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 13061,
+      "file_tokens": 8450,
+      "reduction": -0.5456804733727811
+    },
+    {
+      "query": "Create a fake site-packages.",
+      "target": "tests/conftest.py::site_packages",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 312,
+      "file_tokens": 598,
+      "reduction": 0.4782608695652174
+    },
+    {
+      "query": "Register a URL value preprocessor function for all view",
+      "target": "src/flask/sansio/scaffold.py::url_value_preprocessor",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1436,
+      "file_tokens": 6645,
+      "reduction": 0.7838976674191122
+    },
+    {
+      "query": "If a Blueprint's CLI group is empty, do not register it.",
+      "target": "tests/test_cli.py::test_cli_empty",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 313,
+      "file_tokens": 4905,
+      "reduction": 0.9361875637104995
+    },
+    {
+      "query": "Returns ``True`` if autoescaping should be active for the given",
+      "target": "src/flask/sansio/app.py::select_jinja_autoescape",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 13274,
+      "file_tokens": 8695,
+      "reduction": -0.5266244968372629
+    },
+    {
+      "query": "Register a function to use as a custom Jinja global.",
+      "target": "src/flask/sansio/app.py::add_template_global",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 633,
+      "file_tokens": 8695,
+      "reduction": 0.9271995399654974
+    },
+    {
+      "query": "Update a post if the current user is the author.",
+      "target": "examples/tutorial/flaskr/blog.py::update",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 513,
+      "file_tokens": 774,
+      "reduction": 0.33720930232558144
+    },
+    {
+      "query": "A :class:`~click.testing.CliRunner` for testing a Flask app's",
+      "target": "src/flask/testing.py::FlaskCliRunner",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 13356,
+      "file_tokens": 2265,
+      "reduction": -4.896688741721854
+    },
+    {
+      "query": "The maximum number of fields that may be present in a",
+      "target": "src/flask/wrappers.py::max_form_parts",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 744,
+      "file_tokens": 2112,
+      "reduction": 0.6477272727272727
+    },
+    {
+      "query": "Load \"dotenv\" files to set environment variables. A given path takes",
+      "target": "src/flask/cli.py::load_dotenv",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 749,
+      "file_tokens": 8450,
+      "reduction": 0.9113609467455621
+    },
+    {
+      "query": "Find the root path of a package, or the path that contains a",
+      "target": "src/flask/helpers.py::get_root_path",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 890,
+      "file_tokens": 5692,
+      "reduction": 0.8436401967673928
+    },
+    {
+      "query": "A test client for the app.",
+      "target": "examples/tutorial/tests/conftest.py::client",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 8830,
+      "file_tokens": 338,
+      "reduction": -25.124260355029588
+    },
+    {
+      "query": "The view function used to serve files from",
+      "target": "src/flask/app.py::send_static_file",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 1856,
+      "file_tokens": 13737,
+      "reduction": 0.8648904418723157
+    },
+    {
+      "query": "A standard set of JSON operations for an application. Subclasses",
+      "target": "src/flask/json/provider.py::JSONProvider",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 13196,
+      "file_tokens": 1803,
+      "reduction": -6.318912922906267
+    },
+    {
+      "query": "Convert a value to a tagged representation if necessary.",
+      "target": "src/flask/json/tag.py::tag",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 652,
+      "file_tokens": 2213,
+      "reduction": 0.7053773158608224
+    },
+    {
+      "query": "Handles an HTTP exception.  By default this will invoke the",
+      "target": "src/flask/app.py::handle_http_exception",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 774,
+      "file_tokens": 13737,
+      "reduction": 0.9436558200480454
+    },
+    {
+      "query": "Dispatches the request and on top of that performs request",
+      "target": "src/flask/app.py::full_dispatch_request",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 2003,
+      "file_tokens": 13737,
+      "reduction": 0.854189415447332
+    },
+    {
+      "query": "Delete a post.",
+      "target": "examples/tutorial/flaskr/blog.py::delete",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 236,
+      "file_tokens": 774,
+      "reduction": 0.6950904392764858
+    },
+    {
+      "query": "Internal helper that returns the default endpoint for a given",
+      "target": "src/flask/sansio/scaffold.py::_endpoint_from_view_func",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 308,
+      "file_tokens": 6645,
+      "reduction": 0.9536493604213695
+    },
+    {
+      "query": "Serialize the given arguments as JSON, and return a",
+      "target": "src/flask/json/provider.py::response",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 13170,
+      "file_tokens": 1803,
+      "reduction": -6.304492512479201
+    }
+  ],
+  "commit": "d73fa1cdcbd8b1465c151db8924ba58b1dd14e35"
+}

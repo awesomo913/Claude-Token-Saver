@@ -65,6 +65,19 @@ def test_search_prefers_full_name_over_single_word_match() -> None:
     assert results[0][1].name == "get_environ_proxies"
 
 
+def test_search_matches_any_naming_style() -> None:
+    from claude_backend.search import smart_search
+    from claude_backend.types import CodeBlock
+
+    names = ["load_config", "loadConfig", "LoadConfig", "save_file"]
+    blocks = [CodeBlock(name=n, kind="function", source=f"def {n}(): ...",
+                        start_line=1, end_line=5, file_path=f"pkg/{n}.py") for n in names]
+
+    found = {b.name for _, b in smart_search(blocks, "load config", max_results=3)}
+
+    assert found == {"load_config", "loadConfig", "LoadConfig"}
+
+
 def test_search_command_finds_block(project: Path, capsys: pytest.CaptureFixture[str]) -> None:
     code = main(["search", str(project), "multiply", "--source"])
 
@@ -107,6 +120,16 @@ def test_javascript_functions_are_indexed(project: Path, capsys: pytest.CaptureF
     assert main(["search", str(project), js_names[0]]) == 0
 
     assert "sample.js" in capsys.readouterr().out
+
+
+def test_typescript_functions_are_indexed(project: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    (project / "util.ts").write_text(
+        "export function formatPrice(cents: number): string {\n"
+        "  return `$${(cents / 100).toFixed(2)}`;\n}\n", encoding="utf-8")
+
+    assert main(["search", str(project), "format price"]) == 0
+
+    assert "util.ts" in capsys.readouterr().out
 
 
 def test_scan_dry_run_writes_nothing(project: Path) -> None:

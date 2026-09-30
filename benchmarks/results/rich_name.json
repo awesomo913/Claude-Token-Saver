@@ -1,0 +1,916 @@
+{
+  "project": "rich",
+  "blocks_indexed": 2096,
+  "queries": 100,
+  "mode": "name",
+  "typos": false,
+  "seed": 0,
+  "tokenizer": "tiktoken cl100k_base (approximates Claude)",
+  "hit_at_1": 0.71,
+  "hit_at_3": 0.86,
+  "mean_reduction": 0.3415470706163952,
+  "median_reduction": 0.8735599611267745,
+  "rows": [
+    {
+      "query": "test render simple",
+      "target": "tests/test_text.py::test_render_simple",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 346,
+      "file_tokens": 8790,
+      "reduction": 0.9606370875995449
+    },
+    {
+      "query": "get background style",
+      "target": "rich/syntax.py::get_background_style",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5811,
+      "file_tokens": 7522,
+      "reduction": 0.22746609944163787
+    },
+    {
+      "query": "test rich print",
+      "target": "tests/test_rich_print.py::test_rich_print",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 376,
+      "file_tokens": 480,
+      "reduction": 0.21666666666666667
+    },
+    {
+      "query": "test write styled no foreground color",
+      "target": "tests/test_win32_console.py::test_write_styled_no_foreground_color",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 260,
+      "file_tokens": 3358,
+      "reduction": 0.9225729600952948
+    },
+    {
+      "query": "from ansi",
+      "target": "rich/text.py::from_ansi",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 469,
+      "file_tokens": 10431,
+      "reduction": 0.9550378678937782
+    },
+    {
+      "query": "rich measure",
+      "target": "rich/bar.py::__rich_measure__",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 241,
+      "file_tokens": 791,
+      "reduction": 0.6953223767383059
+    },
+    {
+      "query": "track thread",
+      "target": "rich/progress.py::_TrackThread",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1331,
+      "file_tokens": 13162,
+      "reduction": 0.8988755508281416
+    },
+    {
+      "query": "test align no pad",
+      "target": "tests/test_align.py::test_align_no_pad",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1830,
+      "file_tokens": 1187,
+      "reduction": -0.5417017691659647
+    },
+    {
+      "query": "from param",
+      "target": "rich/_win32_console.py::from_param",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 363,
+      "file_tokens": 5127,
+      "reduction": 0.9291983616149795
+    },
+    {
+      "query": "padding",
+      "target": "rich/table.py::padding",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1048,
+      "file_tokens": 8409,
+      "reduction": 0.8753716256391961
+    },
+    {
+      "query": "test spinner markup",
+      "target": "tests/test_spinner.py::test_spinner_markup",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 897,
+      "file_tokens": 428,
+      "reduction": -1.0957943925233646
+    },
+    {
+      "query": "test pad right",
+      "target": "tests/test_text.py::test_pad_right",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 266,
+      "file_tokens": 8790,
+      "reduction": 0.9697383390216154
+    },
+    {
+      "query": "open",
+      "target": "rich/progress.py::open",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1746,
+      "file_tokens": 13162,
+      "reduction": 0.8673453882388695
+    },
+    {
+      "query": "ratio distribute",
+      "target": "rich/_ratio.py::ratio_distribute",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 669,
+      "file_tokens": 1239,
+      "reduction": 0.4600484261501211
+    },
+    {
+      "query": "stop",
+      "target": "rich/status.py::stop",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 338,
+      "file_tokens": 969,
+      "reduction": 0.651186790505676
+    },
+    {
+      "query": "test reset height",
+      "target": "tests/test_console.py::test_reset_height",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 631,
+      "file_tokens": 10838,
+      "reduction": 0.9417789260011072
+    },
+    {
+      "query": "test erase end of line",
+      "target": "tests/test_win32_console.py::test_erase_end_of_line",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 359,
+      "file_tokens": 3358,
+      "reduction": 0.8930911256700417
+    },
+    {
+      "query": "leave style",
+      "target": "rich/markdown.py::leave_style",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 6086,
+      "file_tokens": 5564,
+      "reduction": -0.09381739755571528
+    },
+    {
+      "query": "replace link ids",
+      "target": "tests/render.py::replace_link_ids",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 155,
+      "file_tokens": 163,
+      "reduction": 0.049079754601227044
+    },
+    {
+      "query": "init",
+      "target": "rich/emoji.py::__init__",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 301,
+      "file_tokens": 575,
+      "reduction": 0.47652173913043483
+    },
+    {
+      "query": "render",
+      "target": "rich/progress.py::render",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 677,
+      "file_tokens": 13162,
+      "reduction": 0.9485640480170187
+    },
+    {
+      "query": "replace",
+      "target": "rich/emoji.py::replace",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 317,
+      "file_tokens": 575,
+      "reduction": 0.44869565217391305
+    },
+    {
+      "query": "rich repr",
+      "target": "tests/test_repr.py::__rich_repr__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 106,
+      "file_tokens": 1046,
+      "reduction": 0.8986615678776291
+    },
+    {
+      "query": "end capture",
+      "target": "rich/console.py::end_capture",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 379,
+      "file_tokens": 21052,
+      "reduction": 0.9819969599087972
+    },
+    {
+      "query": "test inspect integer with methods python38 and python39",
+      "target": "tests/test_inspect.py::test_inspect_integer_with_methods_python38_and_python39",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 2199,
+      "file_tokens": 4737,
+      "reduction": 0.5357821405953135
+    },
+    {
+      "query": "test python render simple indent guides",
+      "target": "tests/test_syntax.py::test_python_render_simple_indent_guides",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 3676,
+      "file_tokens": 22429,
+      "reduction": 0.8361050425788042
+    },
+    {
+      "query": "check length",
+      "target": "rich/pretty.py::check_length",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 289,
+      "file_tokens": 7641,
+      "reduction": 0.9621777254286088
+    },
+    {
+      "query": "test non printable",
+      "target": "tests/test_cells.py::test_non_printable",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 243,
+      "file_tokens": 2499,
+      "reduction": 0.9027611044417767
+    },
+    {
+      "query": "bar",
+      "target": "tests/test_pretty.py::Bar",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 708,
+      "file_tokens": 5630,
+      "reduction": 0.8742451154529307
+    },
+    {
+      "query": "test render table",
+      "target": "tests/test_table.py::test_render_table",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 9852,
+      "file_tokens": 6387,
+      "reduction": -0.5425082198215125
+    },
+    {
+      "query": "test render",
+      "target": "tests/test_emoji.py::test_render",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 618,
+      "file_tokens": 259,
+      "reduction": -1.3861003861003862
+    },
+    {
+      "query": "test control cursor move to",
+      "target": "tests/test_windows_renderer.py::test_control_cursor_move_to",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 308,
+      "file_tokens": 915,
+      "reduction": 0.6633879781420765
+    },
+    {
+      "query": "repr highlighter",
+      "target": "rich/highlighter.py::ReprHighlighter",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1008,
+      "file_tokens": 3469,
+      "reduction": 0.7094263476506197
+    },
+    {
+      "query": "progress bar",
+      "target": "rich/progress_bar.py::ProgressBar",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 6856,
+      "file_tokens": 1827,
+      "reduction": -2.752599890530925
+    },
+    {
+      "query": "options",
+      "target": "rich/console.py::options",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1243,
+      "file_tokens": 21052,
+      "reduction": 0.9409557286718602
+    },
+    {
+      "query": "test open",
+      "target": "tests/test_progress.py::test_open",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1046,
+      "file_tokens": 8887,
+      "reduction": 0.8822999887476088
+    },
+    {
+      "query": "update dimensions",
+      "target": "rich/console.py::update_dimensions",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 272,
+      "file_tokens": 21052,
+      "reduction": 0.9870796123883716
+    },
+    {
+      "query": "test set title",
+      "target": "tests/test_win32_console.py::test_set_title",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 191,
+      "file_tokens": 3358,
+      "reduction": 0.9431209053007743
+    },
+    {
+      "query": "test get style at offset",
+      "target": "tests/test_text.py::test_get_style_at_offset",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 5984,
+      "file_tokens": 8790,
+      "reduction": 0.319226393629124
+    },
+    {
+      "query": "test reference cycle container",
+      "target": "tests/test_pretty.py::test_reference_cycle_container",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 343,
+      "file_tokens": 5630,
+      "reduction": 0.9390763765541741
+    },
+    {
+      "query": "auto rich repr",
+      "target": "rich/repr.py::auto_rich_repr",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 947,
+      "file_tokens": 983,
+      "reduction": 0.03662258392675488
+    },
+    {
+      "query": "call",
+      "target": "rich/_log_render.py::__call__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 442,
+      "file_tokens": 700,
+      "reduction": 0.36857142857142855
+    },
+    {
+      "query": "test input password",
+      "target": "tests/test_console.py::test_input_password",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 467,
+      "file_tokens": 10838,
+      "reduction": 0.9569108691640524
+    },
+    {
+      "query": "width",
+      "target": "rich/console.py::width",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 172,
+      "file_tokens": 21052,
+      "reduction": 0.9918297548926468
+    },
+    {
+      "query": "rich measure",
+      "target": "rich/spinner.py::__rich_measure__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 241,
+      "file_tokens": 959,
+      "reduction": 0.748696558915537
+    },
+    {
+      "query": "pad",
+      "target": "rich/text.py::pad",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 398,
+      "file_tokens": 10431,
+      "reduction": 0.9618445019652957
+    },
+    {
+      "query": "float prompt",
+      "target": "rich/prompt.py::FloatPrompt",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1918,
+      "file_tokens": 2625,
+      "reduction": 0.2693333333333333
+    },
+    {
+      "query": "test highlight json string only",
+      "target": "tests/test_highlighter.py::test_highlight_json_string_only",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 953,
+      "file_tokens": 4463,
+      "reduction": 0.7864665023526776
+    },
+    {
+      "query": "test restore cursor",
+      "target": "tests/test_live_render.py::test_restore_cursor",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 252,
+      "file_tokens": 355,
+      "reduction": 0.2901408450704225
+    },
+    {
+      "query": "on child close",
+      "target": "rich/markdown.py::on_child_close",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 193,
+      "file_tokens": 5564,
+      "reduction": 0.965312724658519
+    },
+    {
+      "query": "test log",
+      "target": "tests/test_console.py::test_log",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1216,
+      "file_tokens": 10838,
+      "reduction": 0.8878021775235283
+    },
+    {
+      "query": "iter text",
+      "target": "rich/text.py::iter_text",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 9683,
+      "file_tokens": 10431,
+      "reduction": 0.07170932796472052
+    },
+    {
+      "query": "test no exception",
+      "target": "tests/test_traceback.py::test_no_exception",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 206,
+      "file_tokens": 2588,
+      "reduction": 0.9204018547140649
+    },
+    {
+      "query": "test get top",
+      "target": "tests/test_box.py::test_get_top",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 163,
+      "file_tokens": 795,
+      "reduction": 0.7949685534591195
+    },
+    {
+      "query": "read context",
+      "target": "rich/progress.py::_ReadContext",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 318,
+      "file_tokens": 13162,
+      "reduction": 0.975839538064124
+    },
+    {
+      "query": "console dimensions",
+      "target": "rich/console.py::ConsoleDimensions",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 16792,
+      "file_tokens": 21052,
+      "reduction": 0.20235607068212047
+    },
+    {
+      "query": "test ansi theme",
+      "target": "tests/test_syntax.py::test_ansi_theme",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 670,
+      "file_tokens": 22429,
+      "reduction": 0.9701279593383566
+    },
+    {
+      "query": "test print text multiple",
+      "target": "tests/test_console.py::test_print_text_multiple",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 9614,
+      "file_tokens": 10838,
+      "reduction": 0.1129359660453958
+    },
+    {
+      "query": "download",
+      "target": "examples/downloader.py::download",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 581,
+      "file_tokens": 537,
+      "reduction": -0.08193668528864051
+    },
+    {
+      "query": "enter",
+      "target": "rich/console.py::__enter__",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 66,
+      "file_tokens": 21052,
+      "reduction": 0.9968649059471785
+    },
+    {
+      "query": "test finished",
+      "target": "tests/test_progress.py::test_finished",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 124,
+      "file_tokens": 8887,
+      "reduction": 0.9860470349949364
+    },
+    {
+      "query": "test wrap long word preceeded by word of full line length",
+      "target": "tests/test_text.py::test_wrap_long_word_preceeded_by_word_of_full_line_length",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 623,
+      "file_tokens": 8790,
+      "reduction": 0.9291240045506257
+    },
+    {
+      "query": "cell",
+      "target": "rich/table.py::_Cell",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 219,
+      "file_tokens": 8409,
+      "reduction": 0.9739564752051374
+    },
+    {
+      "query": "d2",
+      "target": "tests/test_pretty.py::D2",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 20,
+      "file_tokens": 5630,
+      "reduction": 0.9964476021314387
+    },
+    {
+      "query": "test stylize before",
+      "target": "tests/test_text.py::test_stylize_before",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 360,
+      "file_tokens": 8790,
+      "reduction": 0.9590443686006827
+    },
+    {
+      "query": "get time",
+      "target": "tests/test_spinner.py::get_time",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 186,
+      "file_tokens": 428,
+      "reduction": 0.5654205607476636
+    },
+    {
+      "query": "render",
+      "target": "tests/test_panel.py::render",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 677,
+      "file_tokens": 1834,
+      "reduction": 0.6308615049073064
+    },
+    {
+      "query": "not callable",
+      "target": "tests/test_inspect.py::NotCallable",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 184,
+      "file_tokens": 4737,
+      "reduction": 0.9611568503272113
+    },
+    {
+      "query": "syntax wrapping suite",
+      "target": "benchmarks/benchmarks.py::SyntaxWrappingSuite",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5054,
+      "file_tokens": 1590,
+      "reduction": -2.178616352201258
+    },
+    {
+      "query": "test highlight json no indent",
+      "target": "tests/test_highlighter.py::test_highlight_json_no_indent",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1080,
+      "file_tokens": 4463,
+      "reduction": 0.7580103069684069
+    },
+    {
+      "query": "hide cursor",
+      "target": "rich/_win32_console.py::hide_cursor",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 220,
+      "file_tokens": 5127,
+      "reduction": 0.9570899161302906
+    },
+    {
+      "query": "test console width",
+      "target": "tests/test_text.py::test_console_width",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 16881,
+      "file_tokens": 8790,
+      "reduction": -0.9204778156996587
+    },
+    {
+      "query": "test print exception locals",
+      "target": "tests/test_traceback.py::test_print_exception_locals",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 477,
+      "file_tokens": 2588,
+      "reduction": 0.8156877897990726
+    },
+    {
+      "query": "rich measure",
+      "target": "rich/rule.py::__rich_measure__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 241,
+      "file_tokens": 1048,
+      "reduction": 0.7700381679389313
+    },
+    {
+      "query": "get braces for defaultdict",
+      "target": "rich/pretty.py::_get_braces_for_defaultdict",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 465,
+      "file_tokens": 7641,
+      "reduction": 0.939144091087554
+    },
+    {
+      "query": "test open text mode",
+      "target": "tests/test_progress.py::test_open_text_mode",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 9634,
+      "file_tokens": 8887,
+      "reduction": -0.08405536176437489
+    },
+    {
+      "query": "region",
+      "target": "rich/region.py::Region",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 293,
+      "file_tokens": 42,
+      "reduction": -5.976190476190476
+    },
+    {
+      "query": "example",
+      "target": "tests/test_pretty.py::Example",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 55,
+      "file_tokens": 5630,
+      "reduction": 0.9902309058614565
+    },
+    {
+      "query": "test traceback console theme applies",
+      "target": "tests/test_traceback.py::test_traceback_console_theme_applies",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 22029,
+      "file_tokens": 2588,
+      "reduction": -7.511978361669243
+    },
+    {
+      "query": "console options",
+      "target": "rich/console.py::ConsoleOptions",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 17795,
+      "file_tokens": 21052,
+      "reduction": 0.15471214136424094
+    },
+    {
+      "query": "table element",
+      "target": "rich/markdown.py::TableElement",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 6845,
+      "file_tokens": 5564,
+      "reduction": -0.23023005032350818
+    },
+    {
+      "query": "test export svg specified unique id",
+      "target": "tests/test_console.py::test_export_svg_specified_unique_id",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 253,
+      "file_tokens": 10838,
+      "reduction": 0.9766562096327736
+    },
+    {
+      "query": "render",
+      "target": "rich/markup.py::render",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 677,
+      "file_tokens": 1766,
+      "reduction": 0.616647791619479
+    },
+    {
+      "query": "rich console",
+      "target": "rich/panel.py::__rich_console__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 16806,
+      "file_tokens": 2268,
+      "reduction": -6.41005291005291
+    },
+    {
+      "query": "test get style for token",
+      "target": "tests/test_syntax.py::test_get_style_for_token",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 346,
+      "file_tokens": 22429,
+      "reduction": 0.9845735431807036
+    },
+    {
+      "query": "file proxy",
+      "target": "rich/file_proxy.py::FileProxy",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 462,
+      "file_tokens": 397,
+      "reduction": -0.16372795969773302
+    },
+    {
+      "query": "test get number styles",
+      "target": "tests/test_syntax.py::test_get_number_styles",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 363,
+      "file_tokens": 22429,
+      "reduction": 0.9838155958803335
+    },
+    {
+      "query": "test kitty terminal",
+      "target": "tests/test_console.py::test_kitty_terminal",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 266,
+      "file_tokens": 10838,
+      "reduction": 0.9754567263332719
+    },
+    {
+      "query": "iter syntax lines",
+      "target": "rich/traceback.py::_iter_syntax_lines",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 5853,
+      "file_tokens": 7344,
+      "reduction": 0.2030228758169934
+    },
+    {
+      "query": "exit buffer",
+      "target": "rich/console.py::_exit_buffer",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 104,
+      "file_tokens": 21052,
+      "reduction": 0.9950598517955539
+    },
+    {
+      "query": "init",
+      "target": "rich/console.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 301,
+      "file_tokens": 21052,
+      "reduction": 0.9857020710621318
+    },
+    {
+      "query": "get input",
+      "target": "rich/prompt.py::get_input",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 451,
+      "file_tokens": 2625,
+      "reduction": 0.8281904761904761
+    },
+    {
+      "query": "test recursive exception",
+      "target": "tests/test_traceback.py::test_recursive_exception",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 329,
+      "file_tokens": 2588,
+      "reduction": 0.8728748068006182
+    },
+    {
+      "query": "test align top",
+      "target": "tests/test_align.py::test_align_top",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1751,
+      "file_tokens": 1187,
+      "reduction": -0.4751474304970513
+    },
+    {
+      "query": "erase line",
+      "target": "rich/_win32_console.py::erase_line",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 215,
+      "file_tokens": 5127,
+      "reduction": 0.9580651453091477
+    },
+    {
+      "query": "render str",
+      "target": "rich/console.py::render_str",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 1163,
+      "file_tokens": 21052,
+      "reduction": 0.9447558426752802
+    },
+    {
+      "query": "exit",
+      "target": "rich/progress.py::__exit__",
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "snippet_tokens": 142,
+      "file_tokens": 13162,
+      "reduction": 0.9892113660537912
+    },
+    {
+      "query": "test print json with default ensure ascii",
+      "target": "tests/test_console.py::test_print_json_with_default_ensure_ascii",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "snippet_tokens": 1187,
+      "file_tokens": 10838,
+      "reduction": 0.8904779479608784
+    },
+    {
+      "query": "init",
+      "target": "rich/progress.py::__init__",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 301,
+      "file_tokens": 13162,
+      "reduction": 0.9771311350858533
+    },
+    {
+      "query": "foo",
+      "target": "tests/test_pretty.py::Foo",
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "snippet_tokens": 232,
+      "file_tokens": 5630,
+      "reduction": 0.9587921847246892
+    }
+  ],
+  "commit": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f"
+}
