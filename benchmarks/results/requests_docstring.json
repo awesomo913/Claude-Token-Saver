@@ -8,8 +8,8 @@
   "tokenizer": "tiktoken cl100k_base (approximates Claude)",
   "hit_at_1": 0.46,
   "hit_at_3": 0.7,
-  "mean_reduction": -0.11511643085924153,
-  "median_reduction": 0.8028672704627295,
+  "mean_reduction": -0.1151,
+  "median_reduction": 0.8029,
   "rows": [
     {
       "query": "Verify that the fragment portion of a URI isn't sent to the server.",
@@ -18,7 +18,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1018,
       "file_tokens": 3732,
-      "reduction": 0.7272240085744909
+      "reduction": 0.7272
     },
     {
       "query": "Ensure headers containing leading whitespace raise",
@@ -27,7 +27,7 @@
       "hit_at_3": true,
       "snippet_tokens": 289,
       "file_tokens": 25274,
-      "reduction": 0.9885653240484292
+      "reduction": 0.9886
     },
     {
       "query": "Sends a POST request.",
@@ -36,7 +36,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1701,
       "file_tokens": 1837,
-      "reduction": 0.07403375068045726
+      "reduction": 0.074
     },
     {
       "query": "Send a given PreparedRequest.",
@@ -45,7 +45,7 @@
       "hit_at_3": true,
       "snippet_tokens": 3709,
       "file_tokens": 7336,
-      "reduction": 0.49441112322791714
+      "reduction": 0.4944
     },
     {
       "query": "Tests for function should_bypass_proxies to check if proxy",
@@ -54,7 +54,7 @@
       "hit_at_3": false,
       "snippet_tokens": 784,
       "file_tokens": 7943,
-      "reduction": 0.9012967392672794
+      "reduction": 0.9013
     },
     {
       "query": "warnings are emitted with requests.get",
@@ -63,7 +63,7 @@
       "hit_at_3": false,
       "snippet_tokens": 424,
       "file_tokens": 25274,
-      "reduction": 0.9832238664239931
+      "reduction": 0.9832
     },
     {
       "query": "Stream decodes an iterator.",
@@ -72,7 +72,7 @@
       "hit_at_3": true,
       "snippet_tokens": 347,
       "file_tokens": 8618,
-      "reduction": 0.9597354374564864
+      "reduction": 0.9597
     },
     {
       "query": "the server thread exits even if an exception exits the context manager",
@@ -81,7 +81,7 @@
       "hit_at_3": true,
       "snippet_tokens": 941,
       "file_tokens": 1118,
-      "reduction": 0.1583184257602862
+      "reduction": 0.1583
     },
     {
       "query": "Remove proxy related environment variables for every test.",
@@ -90,7 +90,7 @@
       "hit_at_3": true,
       "snippet_tokens": 891,
       "file_tokens": 428,
-      "reduction": -1.0817757009345796
+      "reduction": -1.0818
     },
     {
       "query": "Raises :class:`HTTPError`, if one occurred.",
@@ -99,7 +99,7 @@
       "hit_at_3": true,
       "snippet_tokens": 317,
       "file_tokens": 9114,
-      "reduction": 0.9652183454026773
+      "reduction": 0.9652
     },
     {
       "query": "Sends a PUT request. Returns :class:`Response` object.",
@@ -108,7 +108,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1058,
       "file_tokens": 7336,
-      "reduction": 0.8557797164667393
+      "reduction": 0.8558
     },
     {
       "query": "Produce an appropriate Cookie header string to be sent with `request`, or None.",
@@ -117,7 +117,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1592,
       "file_tokens": 4906,
-      "reduction": 0.6754993885038728
+      "reduction": 0.6755
     },
     {
       "query": "Initialize RequestException with `request` and `response` objects.",
@@ -126,7 +126,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 937,
-      "reduction": -1.5997865528281752
+      "reduction": -1.5998
     },
     {
       "query": "Tests for function should_bypass_proxies to check if proxy",
@@ -135,7 +135,7 @@
       "hit_at_3": false,
       "snippet_tokens": 784,
       "file_tokens": 7943,
-      "reduction": 0.9012967392672794
+      "reduction": 0.9013
     },
     {
       "query": "Ensure we correctly throw an InvalidHeader error if multiple",
@@ -144,7 +144,7 @@
       "hit_at_3": false,
       "snippet_tokens": 119,
       "file_tokens": 3732,
-      "reduction": 0.9681136120042872
+      "reduction": 0.9681
     },
     {
       "query": "Returns a Basic Auth string.",
@@ -153,7 +153,7 @@
       "hit_at_3": true,
       "snippet_tokens": 711,
       "file_tokens": 2846,
-      "reduction": 0.7501756851721715
+      "reduction": 0.7502
     },
     {
       "query": "Un-escape any percent-escape sequences in a URI that are unreserved",
@@ -162,7 +162,7 @@
       "hit_at_3": true,
       "snippet_tokens": 469,
       "file_tokens": 8618,
-      "reduction": 0.9455790206544442
+      "reduction": 0.9456
     },
     {
       "query": "Do not send headers in Session.headers with None values.",
@@ -171,7 +171,7 @@
       "hit_at_3": true,
       "snippet_tokens": 4411,
       "file_tokens": 25274,
-      "reduction": 0.8254728179156445
+      "reduction": 0.8255
     },
     {
       "query": "Unlike a normal CookieJar, this class is pickleable.",
@@ -180,7 +180,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2494,
       "file_tokens": 4906,
-      "reduction": 0.49164288626172037
+      "reduction": 0.4916
     },
     {
       "query": "Setting parameters for nonstandard schemes is allowed if those schemes",
@@ -189,7 +189,7 @@
       "hit_at_3": true,
       "snippet_tokens": 345,
       "file_tokens": 25274,
-      "reduction": 0.9863496082931076
+      "reduction": 0.9863
     },
     {
       "query": "Registers a connection adapter to a prefix.",
@@ -198,7 +198,7 @@
       "hit_at_3": false,
       "snippet_tokens": 5309,
       "file_tokens": 7336,
-      "reduction": 0.2763086150490731
+      "reduction": 0.2763
     },
     {
       "query": "Subtype asserting a PreparedRequest has been fully prepared before calling.",
@@ -207,7 +207,7 @@
       "hit_at_3": false,
       "snippet_tokens": 3012,
       "file_tokens": 1466,
-      "reduction": -1.0545702592087314
+      "reduction": -1.0546
     },
     {
       "query": "Ensure that we handle partially consumed file like objects.",
@@ -216,7 +216,7 @@
       "hit_at_3": true,
       "snippet_tokens": 219,
       "file_tokens": 7943,
-      "reduction": 0.9724285534432834
+      "reduction": 0.9724
     },
     {
       "query": "Returns encodings from given HTTP Header Dict.",
@@ -225,7 +225,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1116,
       "file_tokens": 8618,
-      "reduction": 0.8705035971223022
+      "reduction": 0.8705
     },
     {
       "query": "Check that you can set None as a valid timeout value.",
@@ -234,7 +234,7 @@
       "hit_at_3": true,
       "snippet_tokens": 353,
       "file_tokens": 25274,
-      "reduction": 0.9860330774709187
+      "reduction": 0.986
     },
     {
       "query": "There are two cookies that meet the criteria specified in the cookie jar.",
@@ -243,7 +243,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2568,
       "file_tokens": 4906,
-      "reduction": 0.4765593151243376
+      "reduction": 0.4766
     },
     {
       "query": "A user-created :class:`Request <Request>` object.",
@@ -252,7 +252,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2436,
       "file_tokens": 9114,
-      "reduction": 0.7327188940092166
+      "reduction": 0.7327
     },
     {
       "query": "Base class that all auth implementations derive from",
@@ -261,7 +261,7 @@
       "hit_at_3": true,
       "snippet_tokens": 221,
       "file_tokens": 2846,
-      "reduction": 0.9223471539002108
+      "reduction": 0.9223
     },
     {
       "query": "Older versions of IDNA don't provide a __version__ attribute, verify",
@@ -270,7 +270,7 @@
       "hit_at_3": true,
       "snippet_tokens": 499,
       "file_tokens": 196,
-      "reduction": -1.545918367346939
+      "reduction": -1.5459
     },
     {
       "query": "Sends an OPTIONS request.",
@@ -279,7 +279,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1612,
       "file_tokens": 1837,
-      "reduction": 0.12248230811105065
+      "reduction": 0.1225
     },
     {
       "query": "multiple requests can be served",
@@ -288,7 +288,7 @@
       "hit_at_3": true,
       "snippet_tokens": 3212,
       "file_tokens": 1118,
-      "reduction": -1.8729874776386404
+      "reduction": -1.873
     },
     {
       "query": "Ensure stream wrappers that don't implement __iter__ directly are still detected.",
@@ -297,7 +297,7 @@
       "hit_at_3": true,
       "snippet_tokens": 187,
       "file_tokens": 25274,
-      "reduction": 0.9926010920313365
+      "reduction": 0.9926
     },
     {
       "query": "Return True, if the host should be bypassed.",
@@ -306,7 +306,7 @@
       "hit_at_3": false,
       "snippet_tokens": 776,
       "file_tokens": 8618,
-      "reduction": 0.9099559062427477
+      "reduction": 0.91
     },
     {
       "query": "Build the body for a multipart/form-data request.",
@@ -315,7 +315,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 9114,
-      "reduction": 0.7327188940092166
+      "reduction": 0.7327
     },
     {
       "query": "When being redirected we may want to strip authentication from the",
@@ -324,7 +324,7 @@
       "hit_at_3": true,
       "snippet_tokens": 400,
       "file_tokens": 7336,
-      "reduction": 0.945474372955289
+      "reduction": 0.9455
     },
     {
       "query": "Replace nonexistent paths that look like they refer to a member of a zip",
@@ -333,7 +333,7 @@
       "hit_at_3": true,
       "snippet_tokens": 495,
       "file_tokens": 8618,
-      "reduction": 0.942562079368763
+      "reduction": 0.9426
     },
     {
       "query": "the text_response_server sends the given text",
@@ -342,7 +342,7 @@
       "hit_at_3": true,
       "snippet_tokens": 441,
       "file_tokens": 1118,
-      "reduction": 0.6055456171735242
+      "reduction": 0.6055
     },
     {
       "query": "Prepares the given HTTP URL.",
@@ -351,7 +351,7 @@
       "hit_at_3": false,
       "snippet_tokens": 5888,
       "file_tokens": 9114,
-      "reduction": 0.3539609392143954
+      "reduction": 0.354
     },
     {
       "query": "Tests set_environ will set environ values and will restore the environ.",
@@ -360,7 +360,7 @@
       "hit_at_3": true,
       "snippet_tokens": 384,
       "file_tokens": 7943,
-      "reduction": 0.9516555457635654
+      "reduction": 0.9517
     },
     {
       "query": "The fully mutable :class:`PreparedRequest <PreparedRequest>` object,",
@@ -369,7 +369,7 @@
       "hit_at_3": true,
       "snippet_tokens": 3762,
       "file_tokens": 9114,
-      "reduction": 0.587228439763002
+      "reduction": 0.5872
     },
     {
       "query": "Iterate over slices of a string.",
@@ -378,7 +378,7 @@
       "hit_at_3": true,
       "snippet_tokens": 432,
       "file_tokens": 8618,
-      "reduction": 0.949872360176375
+      "reduction": 0.9499
     },
     {
       "query": "Set the environment variable 'env_name' to 'value'",
@@ -387,7 +387,7 @@
       "hit_at_3": true,
       "snippet_tokens": 488,
       "file_tokens": 8618,
-      "reduction": 0.943374332791831
+      "reduction": 0.9434
     },
     {
       "query": "Dict-like items() that returns a list of name-value tuples from the",
@@ -396,7 +396,7 @@
       "hit_at_3": true,
       "snippet_tokens": 368,
       "file_tokens": 4906,
-      "reduction": 0.9249898083978801
+      "reduction": 0.925
     },
     {
       "query": "Returns the Requests tuple auth for a given url from netrc.",
@@ -405,7 +405,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1203,
       "file_tokens": 8618,
-      "reduction": 0.8604084474356
+      "reduction": 0.8604
     },
     {
       "query": "When being redirected we may want to change the method of the request",
@@ -414,7 +414,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 7336,
-      "reduction": 0.66793893129771
+      "reduction": 0.6679
     },
     {
       "query": "Determines appropriate setting for a given request, taking into account",
@@ -423,7 +423,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 7336,
-      "reduction": 0.66793893129771
+      "reduction": 0.6679
     },
     {
       "query": "Check the environment and merge it with some settings.",
@@ -432,7 +432,7 @@
       "hit_at_3": true,
       "snippet_tokens": 673,
       "file_tokens": 7336,
-      "reduction": 0.9082606324972737
+      "reduction": 0.9083
     },
     {
       "query": "Return a copy of this RequestsCookieJar.",
@@ -441,7 +441,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2505,
       "file_tokens": 4906,
-      "reduction": 0.48940073379535265
+      "reduction": 0.4894
     },
     {
       "query": "Sends PreparedRequest object. Returns Response object.",
@@ -450,7 +450,7 @@
       "hit_at_3": false,
       "snippet_tokens": 7235,
       "file_tokens": 5953,
-      "reduction": -0.21535360322526453
+      "reduction": -0.2154
     },
     {
       "query": "Ensure b'test' formats as the byte string \"test\" rather",
@@ -459,7 +459,7 @@
       "hit_at_3": true,
       "snippet_tokens": 391,
       "file_tokens": 25274,
-      "reduction": 0.9845295560655218
+      "reduction": 0.9845
     },
     {
       "query": "Returns an internal sequence dictionary update.",
@@ -468,7 +468,7 @@
       "hit_at_3": true,
       "snippet_tokens": 513,
       "file_tokens": 8618,
-      "reduction": 0.9404734277094453
+      "reduction": 0.9405
     },
     {
       "query": "Cleans up adapter specific items.",
@@ -477,7 +477,7 @@
       "hit_at_3": false,
       "snippet_tokens": 4982,
       "file_tokens": 5953,
-      "reduction": 0.16311103645220892
+      "reduction": 0.1631
     },
     {
       "query": "Sends a DELETE request.",
@@ -486,7 +486,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1612,
       "file_tokens": 1837,
-      "reduction": 0.12248230811105065
+      "reduction": 0.1225
     },
     {
       "query": "See also https://github.com/psf/requests/issues/6643.",
@@ -495,7 +495,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5697,
       "file_tokens": 84,
-      "reduction": -66.82142857142857
+      "reduction": -66.8214
     },
     {
       "query": "True if this Response one of the permanent versions of redirect.",
@@ -504,7 +504,7 @@
       "hit_at_3": true,
       "snippet_tokens": 4048,
       "file_tokens": 9114,
-      "reduction": 0.5558481457098969
+      "reduction": 0.5558
     },
     {
       "query": "kwargs for request(), options(), head(), delete().",
@@ -513,7 +513,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1612,
       "file_tokens": 1466,
-      "reduction": -0.09959072305593453
+      "reduction": -0.0996
     },
     {
       "query": "Tests for morsel_to_cookie when morsel contains max-age.",
@@ -522,7 +522,7 @@
       "hit_at_3": true,
       "snippet_tokens": 651,
       "file_tokens": 25274,
-      "reduction": 0.9742423043443855
+      "reduction": 0.9742
     },
     {
       "query": "Given a url with authentication components, extract them into a tuple of",
@@ -531,7 +531,7 @@
       "hit_at_3": true,
       "snippet_tokens": 923,
       "file_tokens": 8618,
-      "reduction": 0.8928985843583198
+      "reduction": 0.8929
     },
     {
       "query": "This function allows you to check if an IP belongs to a network subnet",
@@ -540,7 +540,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1008,
       "file_tokens": 8618,
-      "reduction": 0.8830355070782084
+      "reduction": 0.883
     },
     {
       "query": "The Base Transport Adapter",
@@ -549,7 +549,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5267,
       "file_tokens": 5953,
-      "reduction": 0.11523601545439277
+      "reduction": 0.1152
     },
     {
       "query": "__setitem__ should behave case-insensitively.",
@@ -558,7 +558,7 @@
       "hit_at_3": false,
       "snippet_tokens": 764,
       "file_tokens": 25274,
-      "reduction": 0.9697713064809685
+      "reduction": 0.9698
     },
     {
       "query": "Sends a OPTIONS request. Returns :class:`Response` object.",
@@ -567,7 +567,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1612,
       "file_tokens": 7336,
-      "reduction": 0.7802617230098146
+      "reduction": 0.7803
     },
     {
       "query": "Properly register a hook.",
@@ -576,7 +576,7 @@
       "hit_at_3": true,
       "snippet_tokens": 153,
       "file_tokens": 9114,
-      "reduction": 0.9832126398946676
+      "reduction": 0.9832
     },
     {
       "query": "Requests uses this method internally to get cookie values.",
@@ -585,7 +585,7 @@
       "hit_at_3": false,
       "snippet_tokens": 328,
       "file_tokens": 4906,
-      "reduction": 0.9331430900937627
+      "reduction": 0.9331
     },
     {
       "query": "the server closes when leaving the context manager",
@@ -594,7 +594,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1501,
       "file_tokens": 1118,
-      "reduction": -0.34257602862254033
+      "reduction": -0.3426
     },
     {
       "query": "Encode parameters in a piece of data.",
@@ -603,7 +603,7 @@
       "hit_at_3": true,
       "snippet_tokens": 613,
       "file_tokens": 9114,
-      "reduction": 0.9327408382707922
+      "reduction": 0.9327
     },
     {
       "query": "a biggest timeout can be specified",
@@ -612,7 +612,7 @@
       "hit_at_3": true,
       "snippet_tokens": 875,
       "file_tokens": 1118,
-      "reduction": 0.21735241502683367
+      "reduction": 0.2174
     },
     {
       "query": "Constructs and sends a :class:`Request <Request>`.",
@@ -621,7 +621,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2436,
       "file_tokens": 1837,
-      "reduction": -0.3260751224823082
+      "reduction": -0.3261
     },
     {
       "query": "Dict-like keys() that returns a list of names of cookies from the",
@@ -630,7 +630,7 @@
       "hit_at_3": true,
       "snippet_tokens": 457,
       "file_tokens": 4906,
-      "reduction": 0.9068487566245413
+      "reduction": 0.9068
     },
     {
       "query": "Take an object and test to see if it can be represented as a",
@@ -639,7 +639,7 @@
       "hit_at_3": false,
       "snippet_tokens": 579,
       "file_tokens": 8618,
-      "reduction": 0.9328150382919471
+      "reduction": 0.9328
     },
     {
       "query": "Takes as an argument an optional domain and path and returns a plain",
@@ -648,7 +648,7 @@
       "hit_at_3": false,
       "snippet_tokens": 417,
       "file_tokens": 4906,
-      "reduction": 0.9150020383204239
+      "reduction": 0.915
     },
     {
       "query": "Updates this jar with cookies from another CookieJar or dict-like",
@@ -657,7 +657,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2623,
       "file_tokens": 4906,
-      "reduction": 0.465348552792499
+      "reduction": 0.4653
     },
     {
       "query": "Unsets a cookie by name, by default over all domains and paths.",
@@ -666,7 +666,7 @@
       "hit_at_3": true,
       "snippet_tokens": 679,
       "file_tokens": 4906,
-      "reduction": 0.861598043212393
+      "reduction": 0.8616
     },
     {
       "query": "Like iteritems(), but with all lowercase keys.",
@@ -675,7 +675,7 @@
       "hit_at_3": true,
       "snippet_tokens": 175,
       "file_tokens": 1025,
-      "reduction": 0.8292682926829268
+      "reduction": 0.8293
     },
     {
       "query": "Properly merges both requests and session hooks.",
@@ -684,7 +684,7 @@
       "hit_at_3": true,
       "snippet_tokens": 4435,
       "file_tokens": 7336,
-      "reduction": 0.3954471101417666
+      "reduction": 0.3954
     },
     {
       "query": "Ensure prepare_headers regex isn't flagging valid header contents.",
@@ -693,7 +693,7 @@
       "hit_at_3": true,
       "snippet_tokens": 258,
       "file_tokens": 25274,
-      "reduction": 0.9897918809844108
+      "reduction": 0.9898
     },
     {
       "query": "Ensure that objects without any length methods default to 0",
@@ -702,7 +702,7 @@
       "hit_at_3": true,
       "snippet_tokens": 230,
       "file_tokens": 7943,
-      "reduction": 0.9710436862646356
+      "reduction": 0.971
     },
     {
       "query": "The :class:`Response <Response>` object, which contains a",
@@ -711,7 +711,7 @@
       "hit_at_3": true,
       "snippet_tokens": 4062,
       "file_tokens": 9114,
-      "reduction": 0.554312047399605
+      "reduction": 0.5543
     },
     {
       "query": "Sends a PATCH request. Returns :class:`Response` object.",
@@ -720,7 +720,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1686,
       "file_tokens": 7336,
-      "reduction": 0.770174482006543
+      "reduction": 0.7702
     },
     {
       "query": "Sends a GET request. Returns :class:`Response` object.",
@@ -729,7 +729,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1657,
       "file_tokens": 7336,
-      "reduction": 0.7741275899672846
+      "reduction": 0.7741
     },
     {
       "query": "Attaches HTTP Proxy Authentication to a given Request object.",
@@ -738,7 +738,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1576,
       "file_tokens": 2846,
-      "reduction": 0.4462403373155306
+      "reduction": 0.4462
     },
     {
       "query": "Pretty-print the bug information as JSON.",
@@ -747,7 +747,7 @@
       "hit_at_3": true,
       "snippet_tokens": 472,
       "file_tokens": 911,
-      "reduction": 0.4818880351262349
+      "reduction": 0.4819
     },
     {
       "query": "Ensure that a byte stream with size > 0 will not set both a Content-Length",
@@ -756,7 +756,7 @@
       "hit_at_3": true,
       "snippet_tokens": 356,
       "file_tokens": 25274,
-      "reduction": 0.9859143784125979
+      "reduction": 0.9859
     },
     {
       "query": "The __reduce__ method called when pickling the object must",
@@ -765,7 +765,7 @@
       "hit_at_3": true,
       "snippet_tokens": 361,
       "file_tokens": 937,
-      "reduction": 0.6147278548559232
+      "reduction": 0.6147
     },
     {
       "query": "Verify we only append previous fragment if one doesn't exist on new",
@@ -774,7 +774,7 @@
       "hit_at_3": true,
       "snippet_tokens": 895,
       "file_tokens": 3732,
-      "reduction": 0.760182207931404
+      "reduction": 0.7602
     },
     {
       "query": "Find supported character detection libraries.",
@@ -783,7 +783,7 @@
       "hit_at_3": true,
       "snippet_tokens": 549,
       "file_tokens": 601,
-      "reduction": 0.08652246256239604
+      "reduction": 0.0865
     },
     {
       "query": "Ensure that a header containing return character sequences raise an",
@@ -792,7 +792,7 @@
       "hit_at_3": true,
       "snippet_tokens": 409,
       "file_tokens": 25274,
-      "reduction": 0.9838173617155971
+      "reduction": 0.9838
     },
     {
       "query": "Tests resolve_redirect doesn't fail when merging cookies",
@@ -801,7 +801,7 @@
       "hit_at_3": true,
       "snippet_tokens": 676,
       "file_tokens": 25274,
-      "reduction": 0.9732531455250455
+      "reduction": 0.9733
     },
     {
       "query": "Dictionary lookup object.",
@@ -810,7 +810,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1222,
       "file_tokens": 1025,
-      "reduction": -0.19219512195121946
+      "reduction": -0.1922
     },
     {
       "query": "Ensure that requests with a generator body stream using",
@@ -819,7 +819,7 @@
       "hit_at_3": false,
       "snippet_tokens": 984,
       "file_tokens": 25274,
-      "reduction": 0.9610667088707763
+      "reduction": 0.9611
     },
     {
       "query": "can check the requests content",
@@ -828,7 +828,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1522,
       "file_tokens": 1118,
-      "reduction": -0.36135957066189617
+      "reduction": -0.3614
     },
     {
       "query": "Check if obj supports read, including __getattr__ based proxies.",
@@ -837,7 +837,7 @@
       "hit_at_3": true,
       "snippet_tokens": 882,
       "file_tokens": 1466,
-      "reduction": 0.3983628922237381
+      "reduction": 0.3984
     },
     {
       "query": "Returns a key/value dictionary from a CookieJar.",
@@ -846,7 +846,7 @@
       "hit_at_3": true,
       "snippet_tokens": 473,
       "file_tokens": 8618,
-      "reduction": 0.9451148758412625
+      "reduction": 0.9451
     },
     {
       "query": "Construct the JSONDecodeError instance first with all",
@@ -855,7 +855,7 @@
       "hit_at_3": false,
       "snippet_tokens": 388,
       "file_tokens": 937,
-      "reduction": 0.5859124866595518
+      "reduction": 0.5859
     },
     {
       "query": "Test `close` call for non-urllib3-like raw objects.",
@@ -864,7 +864,7 @@
       "hit_at_3": false,
       "snippet_tokens": 174,
       "file_tokens": 25274,
-      "reduction": 0.9931154546173934
+      "reduction": 0.9931
     },
     {
       "query": "can safely send generators",
@@ -873,7 +873,7 @@
       "hit_at_3": false,
       "snippet_tokens": 853,
       "file_tokens": 3732,
-      "reduction": 0.7714362272240085
+      "reduction": 0.7714
     },
     {
       "query": "Returns encodings from given content string.",
@@ -882,7 +882,7 @@
       "hit_at_3": true,
       "snippet_tokens": 524,
       "file_tokens": 8618,
-      "reduction": 0.9391970294731956
+      "reduction": 0.9392
     },
     {
       "query": "Returns True if :attr:`status_code` is less than 400.",
@@ -891,7 +891,7 @@
       "hit_at_3": true,
       "snippet_tokens": 293,
       "file_tokens": 9114,
-      "reduction": 0.967851656791749
+      "reduction": 0.9679
     },
     {
       "query": "Verify we're actually setting idna version when it should be available.",
@@ -900,7 +900,7 @@
       "hit_at_3": true,
       "snippet_tokens": 408,
       "file_tokens": 196,
-      "reduction": -1.0816326530612246
+      "reduction": -1.0816
     },
     {
       "query": "Parse lists as described by RFC 2068 Section 2.",
@@ -909,7 +909,7 @@
       "hit_at_3": true,
       "snippet_tokens": 606,
       "file_tokens": 8618,
-      "reduction": 0.9296820608029706
+      "reduction": 0.9297
     }
   ],
   "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60"

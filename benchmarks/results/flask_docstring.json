@@ -8,8 +8,8 @@
   "tokenizer": "tiktoken cl100k_base (approximates Claude)",
   "hit_at_1": 0.35,
   "hit_at_3": 0.63,
-  "mean_reduction": -0.15207893637347022,
-  "median_reduction": 0.7267261584194491,
+  "mean_reduction": -0.1517,
+  "median_reduction": 0.7267,
   "rows": [
     {
       "query": "Serialize data as JSON.",
@@ -18,7 +18,7 @@
       "hit_at_3": false,
       "snippet_tokens": 13744,
       "file_tokens": 1388,
-      "reduction": -8.902017291066283
+      "reduction": -8.902
     },
     {
       "query": "Register a function to use as a custom Jinja filter.",
@@ -27,7 +27,7 @@
       "hit_at_3": false,
       "snippet_tokens": 633,
       "file_tokens": 8695,
-      "reduction": 0.9271995399654974
+      "reduction": 0.9272
     },
     {
       "query": "The flask object implements a WSGI application and acts as the central",
@@ -36,7 +36,7 @@
       "hit_at_3": true,
       "snippet_tokens": 15497,
       "file_tokens": 13737,
-      "reduction": -0.12812113270728687
+      "reduction": -0.1281
     },
     {
       "query": "The default session interface that stores sessions in signed cookies",
@@ -45,7 +45,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2533,
       "file_tokens": 3287,
-      "reduction": 0.22938850015211443
+      "reduction": 0.2294
     },
     {
       "query": "Shortcut for :meth:`route` with ``methods=[\"DELETE\"]``.",
@@ -54,7 +54,7 @@
       "hit_at_3": true,
       "snippet_tokens": 398,
       "file_tokens": 6645,
-      "reduction": 0.9401053423626787
+      "reduction": 0.9401
     },
     {
       "query": "Like :meth:`url_defaults`, but for every request, not only those handled by",
@@ -63,7 +63,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1936,
       "file_tokens": 5767,
-      "reduction": 0.6642968614530952
+      "reduction": 0.6643
     },
     {
       "query": "Create the object to assign to :attr:`aborter`. That object",
@@ -72,7 +72,7 @@
       "hit_at_3": false,
       "snippet_tokens": 540,
       "file_tokens": 8695,
-      "reduction": 0.9378953421506613
+      "reduction": 0.9379
     },
     {
       "query": "Works like a regular Werkzeug test client, with additional behavior for",
@@ -81,7 +81,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1457,
       "file_tokens": 2265,
-      "reduction": 0.35673289183222956
+      "reduction": 0.3567
     },
     {
       "query": "Like :meth:`teardown_request`, but after every request, not only those",
@@ -90,7 +90,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2013,
       "file_tokens": 5767,
-      "reduction": 0.6509450320790706
+      "reduction": 0.6509
     },
     {
       "query": "Base class for defining type tags for :class:`TaggedJSONSerializer`.",
@@ -99,7 +99,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1188,
       "file_tokens": 2213,
-      "reduction": 0.4631721644826028
+      "reduction": 0.4632
     },
     {
       "query": "Wrap a response generator function so that it runs inside the current",
@@ -108,7 +108,7 @@
       "hit_at_3": false,
       "snippet_tokens": 732,
       "file_tokens": 5692,
-      "reduction": 0.8713984539704849
+      "reduction": 0.8714
     },
     {
       "query": "Shortcut for :meth:`route` with ``methods=[\"QUERY\"]``.",
@@ -117,7 +117,7 @@
       "hit_at_3": true,
       "snippet_tokens": 704,
       "file_tokens": 6645,
-      "reduction": 0.8940556809631302
+      "reduction": 0.8941
     },
     {
       "query": "Run a local development server.",
@@ -126,7 +126,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1318,
       "file_tokens": 8450,
-      "reduction": 0.8440236686390532
+      "reduction": 0.844
     },
     {
       "query": "Used by session backends to determine if a ``Set-Cookie`` header",
@@ -135,7 +135,7 @@
       "hit_at_3": true,
       "snippet_tokens": 446,
       "file_tokens": 3287,
-      "reduction": 0.8643139641010039
+      "reduction": 0.8643
     },
     {
       "query": "Test jsonify of lists and args unpacking.",
@@ -144,7 +144,7 @@
       "hit_at_3": true,
       "snippet_tokens": 626,
       "file_tokens": 2357,
-      "reduction": 0.7344081459482392
+      "reduction": 0.7344
     },
     {
       "query": "Called right before the application context is popped. Called by",
@@ -153,7 +153,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2529,
       "file_tokens": 13737,
-      "reduction": 0.8158986678314042
+      "reduction": 0.8159
     },
     {
       "query": "Base class for sessions based on signed cookies.",
@@ -162,7 +162,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2675,
       "file_tokens": 3287,
-      "reduction": 0.18618801338606628
+      "reduction": 0.1862
     },
     {
       "query": "Register a function to handle errors by code or exception class.",
@@ -171,7 +171,7 @@
       "hit_at_3": false,
       "snippet_tokens": 700,
       "file_tokens": 6645,
-      "reduction": 0.8946576373212942
+      "reduction": 0.8947
     },
     {
       "query": "This works exactly like the method of the same name on a regular",
@@ -180,7 +180,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2749,
       "file_tokens": 8450,
-      "reduction": 0.6746745562130178
+      "reduction": 0.6747
     },
     {
       "query": "When used in combination with a ``with`` statement this opens a",
@@ -189,7 +189,7 @@
       "hit_at_3": false,
       "snippet_tokens": 549,
       "file_tokens": 2265,
-      "reduction": 0.7576158940397351
+      "reduction": 0.7576
     },
     {
       "query": "Create an :class:`.AppContext` with request information representing",
@@ -198,7 +198,7 @@
       "hit_at_3": false,
       "snippet_tokens": 3940,
       "file_tokens": 13737,
-      "reduction": 0.7131833733711873
+      "reduction": 0.7132
     },
     {
       "query": "Does the request dispatching.  Matches the URL and returns the",
@@ -207,7 +207,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2065,
       "file_tokens": 13737,
-      "reduction": 0.8496760573633253
+      "reduction": 0.8497
     },
     {
       "query": "The endpoint that matched the request URL.",
@@ -216,7 +216,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1894,
       "file_tokens": 2112,
-      "reduction": 0.10321969696969702
+      "reduction": 0.1032
     },
     {
       "query": "Register a function to use as a custom Jinja global.",
@@ -225,7 +225,7 @@
       "hit_at_3": false,
       "snippet_tokens": 633,
       "file_tokens": 5767,
-      "reduction": 0.8902375585226288
+      "reduction": 0.8902
     },
     {
       "query": "Create an :class:`.AppContext` with request information created from",
@@ -234,7 +234,7 @@
       "hit_at_3": true,
       "snippet_tokens": 4322,
       "file_tokens": 13737,
-      "reduction": 0.6853752638858557
+      "reduction": 0.6854
     },
     {
       "query": "Deserialize data as JSON from a string or bytes.",
@@ -243,7 +243,7 @@
       "hit_at_3": false,
       "snippet_tokens": 909,
       "file_tokens": 1803,
-      "reduction": 0.49584026622296173
+      "reduction": 0.4958
     },
     {
       "query": "Return a registered error handler for an exception in this order:",
@@ -252,7 +252,7 @@
       "hit_at_3": false,
       "snippet_tokens": 700,
       "file_tokens": 8695,
-      "reduction": 0.9194939620471535
+      "reduction": 0.9195
     },
     {
       "query": "Dispatches request methods to the corresponding instance methods.",
@@ -261,7 +261,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2190,
       "file_tokens": 1585,
-      "reduction": -0.3817034700315458
+      "reduction": -0.3817
     },
     {
       "query": "Raised in places where we want some better error reporting for",
@@ -270,7 +270,7 @@
       "hit_at_3": true,
       "snippet_tokens": 388,
       "file_tokens": 1381,
-      "reduction": 0.719044170890659
+      "reduction": 0.719
     },
     {
       "query": "If request.endpoint (or other URL matching behavior) is needed",
@@ -279,7 +279,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1894,
       "file_tokens": 158,
-      "reduction": -10.987341772151899
+      "reduction": -10.9873
     },
     {
       "query": "Called by :meth:`.url_for` if a",
@@ -288,7 +288,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1719,
       "file_tokens": 8695,
-      "reduction": 0.8023001725129385
+      "reduction": 0.8023
     },
     {
       "query": "Register a function to run before each request.",
@@ -297,7 +297,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2026,
       "file_tokens": 6645,
-      "reduction": 0.6951091045899171
+      "reduction": 0.6951
     },
     {
       "query": "This reflects the ``'_permanent'`` key in the dict.",
@@ -306,7 +306,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2496,
       "file_tokens": 3287,
-      "reduction": 0.24064496501369026
+      "reduction": 0.2406
     },
     {
       "query": "Creates a test client for this application.  For information",
@@ -315,7 +315,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1148,
       "file_tokens": 13737,
-      "reduction": 0.916430079347747
+      "reduction": 0.9164
     },
     {
       "query": "Create a new post for the current user.",
@@ -324,7 +324,7 @@
       "hit_at_3": true,
       "snippet_tokens": 248,
       "file_tokens": 774,
-      "reduction": 0.6795865633074936
+      "reduction": 0.6796
     },
     {
       "query": "Called after the request is dispatched and the response is finalized,",
@@ -333,7 +333,7 @@
       "hit_at_3": false,
       "snippet_tokens": 793,
       "file_tokens": 13737,
-      "reduction": 0.9422726941835917
+      "reduction": 0.9423
     },
     {
       "query": "A standard Python :class:`~logging.Logger` for the app, with",
@@ -342,7 +342,7 @@
       "hit_at_3": true,
       "snippet_tokens": 8690,
       "file_tokens": 8695,
-      "reduction": 0.0005750431282346424
+      "reduction": 0.0006
     },
     {
       "query": "View decorator that redirects anonymous users to the login page.",
@@ -351,7 +351,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1383,
       "file_tokens": 679,
-      "reduction": -1.0368188512518408
+      "reduction": -1.0368
     },
     {
       "query": "Find the prefix that a package is installed under, and the path",
@@ -360,7 +360,7 @@
       "hit_at_3": true,
       "snippet_tokens": 751,
       "file_tokens": 6645,
-      "reduction": 0.8869826937547027
+      "reduction": 0.887
     },
     {
       "query": "The registered name of the current blueprint.",
@@ -369,7 +369,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5096,
       "file_tokens": 2112,
-      "reduction": -1.412878787878788
+      "reduction": -1.4129
     },
     {
       "query": "Find the most appropriate error stream for the application. If a request",
@@ -378,7 +378,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1935,
       "file_tokens": 554,
-      "reduction": -2.4927797833935017
+      "reduction": -2.4928
     },
     {
       "query": "The maximum number of bytes that will be read during this request. If",
@@ -387,7 +387,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2252,
       "file_tokens": 2112,
-      "reduction": -0.0662878787878789
+      "reduction": -0.0663
     },
     {
       "query": "Create a CLI runner for testing CLI commands.",
@@ -396,7 +396,7 @@
       "hit_at_3": true,
       "snippet_tokens": 530,
       "file_tokens": 13737,
-      "reduction": 0.9614180679915556
+      "reduction": 0.9614
     },
     {
       "query": "Create a new context with the same data objects as this context. See",
@@ -405,7 +405,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2773,
       "file_tokens": 4062,
-      "reduction": 0.31733136386016736
+      "reduction": 0.3173
     },
     {
       "query": "Generate a URL to the given endpoint with the given values.",
@@ -414,7 +414,7 @@
       "hit_at_3": false,
       "snippet_tokens": 381,
       "file_tokens": 5692,
-      "reduction": 0.9330639494026705
+      "reduction": 0.9331
     },
     {
       "query": "A context manager that records and silences an error raised within it.",
@@ -423,7 +423,7 @@
       "hit_at_3": false,
       "snippet_tokens": 625,
       "file_tokens": 5692,
-      "reduction": 0.890196767392832
+      "reduction": 0.8902
     },
     {
       "query": "Run an interactive Python shell in the context of a given",
@@ -432,7 +432,7 @@
       "hit_at_3": true,
       "snippet_tokens": 909,
       "file_tokens": 8450,
-      "reduction": 0.8924260355029586
+      "reduction": 0.8924
     },
     {
       "query": "The Jinja environment used to load templates.",
@@ -441,7 +441,7 @@
       "hit_at_3": false,
       "snippet_tokens": 659,
       "file_tokens": 8695,
-      "reduction": 0.9242093156986774
+      "reduction": 0.9242
     },
     {
       "query": "Returns True if the session cookie should be httponly.  This",
@@ -450,7 +450,7 @@
       "hit_at_3": true,
       "snippet_tokens": 382,
       "file_tokens": 3287,
-      "reduction": 0.8837846060237299
+      "reduction": 0.8838
     },
     {
       "query": "Create a redirect response object.",
@@ -459,7 +459,7 @@
       "hit_at_3": true,
       "snippet_tokens": 697,
       "file_tokens": 5692,
-      "reduction": 0.8775474349964862
+      "reduction": 0.8775
     },
     {
       "query": "Open a resource file relative to :attr:`root_path` for reading.",
@@ -468,7 +468,7 @@
       "hit_at_3": true,
       "snippet_tokens": 748,
       "file_tokens": 13737,
-      "reduction": 0.945548518599403
+      "reduction": 0.9455
     },
     {
       "query": "Automatic options can be disabled by the view class attribute.",
@@ -477,7 +477,7 @@
       "hit_at_3": true,
       "snippet_tokens": 312,
       "file_tokens": 1647,
-      "reduction": 0.8105646630236794
+      "reduction": 0.8106
     },
     {
       "query": "Updates the values in the config from a Python file.  This function",
@@ -486,7 +486,7 @@
       "hit_at_3": true,
       "snippet_tokens": 3208,
       "file_tokens": 2834,
-      "reduction": -0.13196894848271
+      "reduction": -0.132
     },
     {
       "query": "Create a redirect response object.",
@@ -495,7 +495,7 @@
       "hit_at_3": true,
       "snippet_tokens": 697,
       "file_tokens": 8695,
-      "reduction": 0.9198389879240944
+      "reduction": 0.9198
     },
     {
       "query": "The basic interface you have to implement in order to replace the",
@@ -504,7 +504,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2546,
       "file_tokens": 3287,
-      "reduction": 0.22543352601156075
+      "reduction": 0.2254
     },
     {
       "query": "Decorate a function to register it as a custom Jinja test. The name",
@@ -513,7 +513,7 @@
       "hit_at_3": false,
       "snippet_tokens": 582,
       "file_tokens": 5767,
-      "reduction": 0.8990809779781516
+      "reduction": 0.8991
     },
     {
       "query": "Check if there is a handler in the logging chain that will handle the",
@@ -522,7 +522,7 @@
       "hit_at_3": true,
       "snippet_tokens": 532,
       "file_tokens": 554,
-      "reduction": 0.03971119133574008
+      "reduction": 0.0397
     },
     {
       "query": "Intercept routing exceptions and possibly do something else.",
@@ -531,7 +531,7 @@
       "hit_at_3": true,
       "snippet_tokens": 738,
       "file_tokens": 13737,
-      "reduction": 0.9462764795806945
+      "reduction": 0.9463
     },
     {
       "query": "Makes an attribute forward to the config",
@@ -540,7 +540,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2902,
       "file_tokens": 2834,
-      "reduction": -0.023994354269583518
+      "reduction": -0.024
     },
     {
       "query": "Return ``'Strict'`` or ``'Lax'`` if the cookie should use the",
@@ -549,7 +549,7 @@
       "hit_at_3": true,
       "snippet_tokens": 330,
       "file_tokens": 3287,
-      "reduction": 0.8996045025859446
+      "reduction": 0.8996
     },
     {
       "query": "Loads the Flask app (if not yet loaded) and returns it.  Calling",
@@ -558,7 +558,7 @@
       "hit_at_3": true,
       "snippet_tokens": 13471,
       "file_tokens": 8450,
-      "reduction": -0.5942011834319527
+      "reduction": -0.5942
     },
     {
       "query": "Serialize data as JSON to a string.",
@@ -567,7 +567,7 @@
       "hit_at_3": false,
       "snippet_tokens": 476,
       "file_tokens": 1803,
-      "reduction": 0.7359955629506378
+      "reduction": 0.736
     },
     {
       "query": "Register a function to be called when the request context is",
@@ -576,7 +576,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2252,
       "file_tokens": 6645,
-      "reduction": 0.6610985703536494
+      "reduction": 0.6611
     },
     {
       "query": "Returns True if the cookie should be secure.  This currently",
@@ -585,7 +585,7 @@
       "hit_at_3": true,
       "snippet_tokens": 427,
       "file_tokens": 3287,
-      "reduction": 0.8700943109218132
+      "reduction": 0.8701
     },
     {
       "query": "Returns a dictionary containing a subset of configuration options",
@@ -594,7 +594,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2862,
       "file_tokens": 2834,
-      "reduction": -0.009880028228651971
+      "reduction": -0.0099
     },
     {
       "query": "Tries to locate the instance path if it was not provided to the",
@@ -603,7 +603,7 @@
       "hit_at_3": true,
       "snippet_tokens": 568,
       "file_tokens": 8695,
-      "reduction": 0.9346751006325474
+      "reduction": 0.9347
     },
     {
       "query": "Returns the path for which the cookie should be valid.  The",
@@ -612,7 +612,7 @@
       "hit_at_3": true,
       "snippet_tokens": 313,
       "file_tokens": 3287,
-      "reduction": 0.9047763918466687
+      "reduction": 0.9048
     },
     {
       "query": "The actual WSGI application. This is not implemented in",
@@ -621,7 +621,7 @@
       "hit_at_3": true,
       "snippet_tokens": 585,
       "file_tokens": 13737,
-      "reduction": 0.9574142825944529
+      "reduction": 0.9574
     },
     {
       "query": "Decorate a view function to register it for the given",
@@ -630,7 +630,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1570,
       "file_tokens": 6645,
-      "reduction": 0.763732129420617
+      "reduction": 0.7637
     },
     {
       "query": "An :class:`~werkzeug.test.EnvironBuilder`, that takes defaults from the",
@@ -639,7 +639,7 @@
       "hit_at_3": true,
       "snippet_tokens": 811,
       "file_tokens": 2265,
-      "reduction": 0.6419426048565122
+      "reduction": 0.6419
     },
     {
       "query": "Like :meth:`errorhandler`, but for every request, not only those handled by",
@@ -648,7 +648,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2141,
       "file_tokens": 5767,
-      "reduction": 0.6287497832495231
+      "reduction": 0.6287
     },
     {
       "query": "Render a template by name with the given context.",
@@ -657,7 +657,7 @@
       "hit_at_3": true,
       "snippet_tokens": 475,
       "file_tokens": 1633,
-      "reduction": 0.7091243110838947
+      "reduction": 0.7091
     },
     {
       "query": "Show all registered routes with endpoints and methods.",
@@ -666,7 +666,7 @@
       "hit_at_3": true,
       "snippet_tokens": 972,
       "file_tokens": 8450,
-      "reduction": 0.8849704142011834
+      "reduction": 0.885
     },
     {
       "query": "Shortcut for :meth:`route` with ``methods=[\"GET\"]``.",
@@ -675,7 +675,7 @@
       "hit_at_3": true,
       "snippet_tokens": 401,
       "file_tokens": 6645,
-      "reduction": 0.9396538750940557
+      "reduction": 0.9397
     },
     {
       "query": "Find the path that contains the package or module.",
@@ -684,7 +684,7 @@
       "hit_at_3": true,
       "snippet_tokens": 751,
       "file_tokens": 6645,
-      "reduction": 0.8869826937547027
+      "reduction": 0.887
     },
     {
       "query": "Render a template by name with the given context as a stream.",
@@ -693,7 +693,7 @@
       "hit_at_3": true,
       "snippet_tokens": 425,
       "file_tokens": 1633,
-      "reduction": 0.7397428046540111
+      "reduction": 0.7397
     },
     {
       "query": "Register a :class:`~flask.Blueprint` on this blueprint. Keyword",
@@ -702,7 +702,7 @@
       "hit_at_3": false,
       "snippet_tokens": 17845,
       "file_tokens": 5767,
-      "reduction": -2.0943298075255767
+      "reduction": -2.0943
     },
     {
       "query": "The request object associated with this context. Accessed through",
@@ -711,7 +711,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1963,
       "file_tokens": 4062,
-      "reduction": 0.516740521910389
+      "reduction": 0.5167
     },
     {
       "query": "Common behavior shared between :class:`~flask.Flask` and",
@@ -720,7 +720,7 @@
       "hit_at_3": false,
       "snippet_tokens": 15497,
       "file_tokens": 6645,
-      "reduction": -1.3321294206170053
+      "reduction": -1.3321
     },
     {
       "query": "Default template context processor.  Replaces the ``request`` and ``g``",
@@ -729,7 +729,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1907,
       "file_tokens": 1633,
-      "reduction": -0.16778934476423757
+      "reduction": -0.1678
     },
     {
       "query": "Helper object to deal with Flask applications.  This is usually not",
@@ -738,7 +738,7 @@
       "hit_at_3": false,
       "snippet_tokens": 13061,
       "file_tokens": 8450,
-      "reduction": -0.5456804733727811
+      "reduction": -0.5457
     },
     {
       "query": "Create a fake site-packages.",
@@ -747,7 +747,7 @@
       "hit_at_3": true,
       "snippet_tokens": 312,
       "file_tokens": 598,
-      "reduction": 0.4782608695652174
+      "reduction": 0.4783
     },
     {
       "query": "Register a URL value preprocessor function for all view",
@@ -756,7 +756,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1436,
       "file_tokens": 6645,
-      "reduction": 0.7838976674191122
+      "reduction": 0.7839
     },
     {
       "query": "If a Blueprint's CLI group is empty, do not register it.",
@@ -765,7 +765,7 @@
       "hit_at_3": true,
       "snippet_tokens": 313,
       "file_tokens": 4905,
-      "reduction": 0.9361875637104995
+      "reduction": 0.9362
     },
     {
       "query": "Returns ``True`` if autoescaping should be active for the given",
@@ -774,7 +774,7 @@
       "hit_at_3": false,
       "snippet_tokens": 13274,
       "file_tokens": 8695,
-      "reduction": -0.5266244968372629
+      "reduction": -0.5266
     },
     {
       "query": "Register a function to use as a custom Jinja global.",
@@ -783,16 +783,16 @@
       "hit_at_3": false,
       "snippet_tokens": 633,
       "file_tokens": 8695,
-      "reduction": 0.9271995399654974
+      "reduction": 0.9272
     },
     {
       "query": "Update a post if the current user is the author.",
       "target": "examples/tutorial/flaskr/blog.py::update",
       "hit_at_1": true,
       "hit_at_3": true,
-      "snippet_tokens": 513,
+      "snippet_tokens": 481,
       "file_tokens": 774,
-      "reduction": 0.33720930232558144
+      "reduction": 0.3786
     },
     {
       "query": "A :class:`~click.testing.CliRunner` for testing a Flask app's",
@@ -801,7 +801,7 @@
       "hit_at_3": true,
       "snippet_tokens": 13356,
       "file_tokens": 2265,
-      "reduction": -4.896688741721854
+      "reduction": -4.8967
     },
     {
       "query": "The maximum number of fields that may be present in a",
@@ -810,7 +810,7 @@
       "hit_at_3": true,
       "snippet_tokens": 744,
       "file_tokens": 2112,
-      "reduction": 0.6477272727272727
+      "reduction": 0.6477
     },
     {
       "query": "Load \"dotenv\" files to set environment variables. A given path takes",
@@ -819,7 +819,7 @@
       "hit_at_3": true,
       "snippet_tokens": 749,
       "file_tokens": 8450,
-      "reduction": 0.9113609467455621
+      "reduction": 0.9114
     },
     {
       "query": "Find the root path of a package, or the path that contains a",
@@ -828,7 +828,7 @@
       "hit_at_3": true,
       "snippet_tokens": 890,
       "file_tokens": 5692,
-      "reduction": 0.8436401967673928
+      "reduction": 0.8436
     },
     {
       "query": "A test client for the app.",
@@ -837,7 +837,7 @@
       "hit_at_3": true,
       "snippet_tokens": 8830,
       "file_tokens": 338,
-      "reduction": -25.124260355029588
+      "reduction": -25.1243
     },
     {
       "query": "The view function used to serve files from",
@@ -846,7 +846,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1856,
       "file_tokens": 13737,
-      "reduction": 0.8648904418723157
+      "reduction": 0.8649
     },
     {
       "query": "A standard set of JSON operations for an application. Subclasses",
@@ -855,7 +855,7 @@
       "hit_at_3": false,
       "snippet_tokens": 13196,
       "file_tokens": 1803,
-      "reduction": -6.318912922906267
+      "reduction": -6.3189
     },
     {
       "query": "Convert a value to a tagged representation if necessary.",
@@ -864,7 +864,7 @@
       "hit_at_3": false,
       "snippet_tokens": 652,
       "file_tokens": 2213,
-      "reduction": 0.7053773158608224
+      "reduction": 0.7054
     },
     {
       "query": "Handles an HTTP exception.  By default this will invoke the",
@@ -873,7 +873,7 @@
       "hit_at_3": true,
       "snippet_tokens": 774,
       "file_tokens": 13737,
-      "reduction": 0.9436558200480454
+      "reduction": 0.9437
     },
     {
       "query": "Dispatches the request and on top of that performs request",
@@ -882,7 +882,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2003,
       "file_tokens": 13737,
-      "reduction": 0.854189415447332
+      "reduction": 0.8542
     },
     {
       "query": "Delete a post.",
@@ -891,7 +891,7 @@
       "hit_at_3": true,
       "snippet_tokens": 236,
       "file_tokens": 774,
-      "reduction": 0.6950904392764858
+      "reduction": 0.6951
     },
     {
       "query": "Internal helper that returns the default endpoint for a given",
@@ -900,7 +900,7 @@
       "hit_at_3": true,
       "snippet_tokens": 308,
       "file_tokens": 6645,
-      "reduction": 0.9536493604213695
+      "reduction": 0.9536
     },
     {
       "query": "Serialize the given arguments as JSON, and return a",
@@ -909,7 +909,7 @@
       "hit_at_3": false,
       "snippet_tokens": 13170,
       "file_tokens": 1803,
-      "reduction": -6.304492512479201
+      "reduction": -6.3045
     }
   ],
   "commit": "d73fa1cdcbd8b1465c151db8924ba58b1dd14e35"

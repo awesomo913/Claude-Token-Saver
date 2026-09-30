@@ -8,8 +8,8 @@
   "tokenizer": "tiktoken cl100k_base (approximates Claude)",
   "hit_at_1": 0.36,
   "hit_at_3": 0.66,
-  "mean_reduction": -0.27810923536704407,
-  "median_reduction": 0.5020948000680403,
+  "mean_reduction": -0.2781,
+  "median_reduction": 0.5021,
   "rows": [
     {
       "query": "A prompt that returns a str.",
@@ -18,7 +18,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1928,
       "file_tokens": 2625,
-      "reduction": 0.2655238095238095
+      "reduction": 0.2655
     },
     {
       "query": "Split a sequence of segments in to a list of lines and a boolean to indicate if there was a new line.",
@@ -27,7 +27,7 @@
       "hit_at_3": true,
       "snippet_tokens": 748,
       "file_tokens": 5365,
-      "reduction": 0.8605778191985088
+      "reduction": 0.8606
     },
     {
       "query": "Adjust a string by cropping or padding with spaces such that it fits within the given number of cells.",
@@ -36,7 +36,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1376,
       "file_tokens": 2903,
-      "reduction": 0.5260075783672064
+      "reduction": 0.526
     },
     {
       "query": "Factory to create markdown element,",
@@ -45,7 +45,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1880,
       "file_tokens": 5564,
-      "reduction": 0.6621135873472321
+      "reduction": 0.6621
     },
     {
       "query": "Get the current number of rows.",
@@ -54,7 +54,7 @@
       "hit_at_3": false,
       "snippet_tokens": 436,
       "file_tokens": 8409,
-      "reduction": 0.9481507908193603
+      "reduction": 0.9482
     },
     {
       "query": "Get a syntax theme instance.",
@@ -63,7 +63,7 @@
       "hit_at_3": false,
       "snippet_tokens": 5457,
       "file_tokens": 7522,
-      "reduction": 0.2745280510502526
+      "reduction": 0.2745
     },
     {
       "query": "A console renderable to draw a horizontal rule (line).",
@@ -72,7 +72,7 @@
       "hit_at_3": true,
       "snippet_tokens": 17803,
       "file_tokens": 1048,
-      "reduction": -15.987595419847327
+      "reduction": -15.9876
     },
     {
       "query": "Checks if an object is most likely a namedtuple. It is possible",
@@ -81,7 +81,7 @@
       "hit_at_3": true,
       "snippet_tokens": 235,
       "file_tokens": 7641,
-      "reduction": 0.9692448632377961
+      "reduction": 0.9692
     },
     {
       "query": "A range to highlight in a Syntax object.",
@@ -90,7 +90,7 @@
       "hit_at_3": true,
       "snippet_tokens": 4954,
       "file_tokens": 7522,
-      "reduction": 0.3413985642116458
+      "reduction": 0.3414
     },
     {
       "query": "Get the default columns used for a new Progress instance:",
@@ -99,7 +99,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6106,
       "file_tokens": 13162,
-      "reduction": 0.5360887403130223
+      "reduction": 0.5361
     },
     {
       "query": "Extract traceback information.",
@@ -108,7 +108,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6640,
       "file_tokens": 7344,
-      "reduction": 0.0958605664488017
+      "reduction": 0.0959
     },
     {
       "query": "Render the sub_layouts.",
@@ -117,7 +117,7 @@
       "hit_at_3": true,
       "snippet_tokens": 666,
       "file_tokens": 3031,
-      "reduction": 0.7802705377763115
+      "reduction": 0.7803
     },
     {
       "query": "A console renderable to draw a table.",
@@ -126,7 +126,7 @@
       "hit_at_3": true,
       "snippet_tokens": 23335,
       "file_tokens": 8409,
-      "reduction": -1.7750029730051136
+      "reduction": -1.775
     },
     {
       "query": "Print to the console.",
@@ -135,7 +135,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16963,
       "file_tokens": 21052,
-      "reduction": 0.19423332699981
+      "reduction": 0.1942
     },
     {
       "query": "Make padding instance to render an indent.",
@@ -144,7 +144,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1303,
       "file_tokens": 1117,
-      "reduction": -0.1665174574753805
+      "reduction": -0.1665
     },
     {
       "query": "Pretty prints JSON. Output will be valid JSON.",
@@ -153,7 +153,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2138,
       "file_tokens": 21052,
-      "reduction": 0.8984419532585978
+      "reduction": 0.8984
     },
     {
       "query": "Get a thread local buffer.",
@@ -162,7 +162,7 @@
       "hit_at_3": false,
       "snippet_tokens": 512,
       "file_tokens": 21052,
-      "reduction": 0.9756792703781113
+      "reduction": 0.9757
     },
     {
       "query": "Set the colour attributes for all text written after this function is called.",
@@ -171,7 +171,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9864,
       "file_tokens": 5127,
-      "reduction": -0.9239321240491516
+      "reduction": -0.9239
     },
     {
       "query": "An item in a list.",
@@ -180,7 +180,7 @@
       "hit_at_3": true,
       "snippet_tokens": 868,
       "file_tokens": 5564,
-      "reduction": 0.8439971243709561
+      "reduction": 0.844
     },
     {
       "query": "Create a Text object from a string containing ANSI escape codes.",
@@ -189,7 +189,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9966,
       "file_tokens": 10431,
-      "reduction": 0.04457865976416453
+      "reduction": 0.0446
     },
     {
       "query": "When the box style is one with a custom header edge, it should be substituted for",
@@ -198,7 +198,7 @@
       "hit_at_3": true,
       "snippet_tokens": 7358,
       "file_tokens": 6387,
-      "reduction": -0.15202755597307038
+      "reduction": -0.152
     },
     {
       "query": "Iterate and generate a tuple with a flag for first value.",
@@ -207,7 +207,7 @@
       "hit_at_3": true,
       "snippet_tokens": 384,
       "file_tokens": 282,
-      "reduction": -0.36170212765957444
+      "reduction": -0.3617
     },
     {
       "query": "Check if the buffer may be rendered. Render it if it can (e.g. Console.quiet is False)",
@@ -216,7 +216,7 @@
       "hit_at_3": true,
       "snippet_tokens": 17260,
       "file_tokens": 21052,
-      "reduction": 0.18012540376211283
+      "reduction": 0.1801
     },
     {
       "query": "Render the node to a pretty repr.",
@@ -225,7 +225,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1381,
       "file_tokens": 7641,
-      "reduction": 0.819264494176155
+      "reduction": 0.8193
     },
     {
       "query": "Leave buffer context, and render content if required.",
@@ -234,7 +234,7 @@
       "hit_at_3": false,
       "snippet_tokens": 687,
       "file_tokens": 21052,
-      "reduction": 0.9673665209956299
+      "reduction": 0.9674
     },
     {
       "query": "A context manager that enables an alternative screen. See :meth:`~rich.console.Console.screen` for usage.",
@@ -243,7 +243,7 @@
       "hit_at_3": true,
       "snippet_tokens": 17188,
       "file_tokens": 21052,
-      "reduction": 0.18354550636519096
+      "reduction": 0.1835
     },
     {
       "query": "Regression test for https://github.com/Textualize/rich/issues/3115",
@@ -252,7 +252,7 @@
       "hit_at_3": false,
       "snippet_tokens": 270,
       "file_tokens": 5168,
-      "reduction": 0.9477554179566563
+      "reduction": 0.9478
     },
     {
       "query": "Renders completed filesize.",
@@ -261,7 +261,7 @@
       "hit_at_3": false,
       "snippet_tokens": 459,
       "file_tokens": 13162,
-      "reduction": 0.9651268804133111
+      "reduction": 0.9651
     },
     {
       "query": "Pop last style and discard.",
@@ -270,7 +270,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5872,
       "file_tokens": 6231,
-      "reduction": 0.057615150056170794
+      "reduction": 0.0576
     },
     {
       "query": "Align text to a given width.",
@@ -279,7 +279,7 @@
       "hit_at_3": true,
       "snippet_tokens": 11236,
       "file_tokens": 10431,
-      "reduction": -0.07717380883903746
+      "reduction": -0.0772
     },
     {
       "query": "Clear the Live instance. Used by the Live context manager (no need to call directly).",
@@ -288,7 +288,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2275,
       "file_tokens": 21052,
-      "reduction": 0.8919342580277408
+      "reduction": 0.8919
     },
     {
       "query": "Check if the task has finished.",
@@ -297,7 +297,7 @@
       "hit_at_3": true,
       "snippet_tokens": 975,
       "file_tokens": 13162,
-      "reduction": 0.9259231119890594
+      "reduction": 0.9259
     },
     {
       "query": "A simple renderable containing a number of lines of segments. May be used as an intermediate",
@@ -306,7 +306,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1236,
       "file_tokens": 5365,
-      "reduction": 0.7696178937558248
+      "reduction": 0.7696
     },
     {
       "query": "Iterate over attr fields and values.",
@@ -315,7 +315,7 @@
       "hit_at_3": true,
       "snippet_tokens": 323,
       "file_tokens": 7641,
-      "reduction": 0.9577280460672687
+      "reduction": 0.9577
     },
     {
       "query": "Get top of stack.",
@@ -324,7 +324,7 @@
       "hit_at_3": false,
       "snippet_tokens": 512,
       "file_tokens": 89,
-      "reduction": -4.752808988764045
+      "reduction": -4.7528
     },
     {
       "query": "Show the cursor",
@@ -333,7 +333,7 @@
       "hit_at_3": false,
       "snippet_tokens": 130,
       "file_tokens": 5127,
-      "reduction": 0.9746440413497172
+      "reduction": 0.9746
     },
     {
       "query": "A renderable to divide a fixed height in to rows or columns.",
@@ -342,7 +342,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1445,
       "file_tokens": 3031,
-      "reduction": 0.5232596502804354
+      "reduction": 0.5233
     },
     {
       "query": "Render the text as Segments.",
@@ -351,7 +351,7 @@
       "hit_at_3": false,
       "snippet_tokens": 9872,
       "file_tokens": 10431,
-      "reduction": 0.05359025980251175
+      "reduction": 0.0536
     },
     {
       "query": "Regression test for https://github.com/Textualize/rich/issues/3838",
@@ -360,7 +360,7 @@
       "hit_at_3": false,
       "snippet_tokens": 270,
       "file_tokens": 8790,
-      "reduction": 0.9692832764505119
+      "reduction": 0.9693
     },
     {
       "query": "A terminal style.",
@@ -369,7 +369,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6250,
       "file_tokens": 6231,
-      "reduction": -0.003049269780131647
+      "reduction": -0.003
     },
     {
       "query": "Get extra width from padding.",
@@ -378,7 +378,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1140,
       "file_tokens": 8409,
-      "reduction": 0.864430966821263
+      "reduction": 0.8644
     },
     {
       "query": "Current style which is the product of all styles on the stack.",
@@ -387,7 +387,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5830,
       "file_tokens": 5564,
-      "reduction": -0.0478073328540618
+      "reduction": -0.0478
     },
     {
       "query": "Convert components into floats between 0 and 1.",
@@ -396,7 +396,7 @@
       "hit_at_3": true,
       "snippet_tokens": 418,
       "file_tokens": 284,
-      "reduction": -0.471830985915493
+      "reduction": -0.4718
     },
     {
       "query": "Highlight words with a style.",
@@ -405,7 +405,7 @@
       "hit_at_3": false,
       "snippet_tokens": 5872,
       "file_tokens": 10431,
-      "reduction": 0.4370626018598408
+      "reduction": 0.4371
     },
     {
       "query": "An abstract base class for Rich renderables.",
@@ -414,7 +414,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2470,
       "file_tokens": 198,
-      "reduction": -11.474747474747474
+      "reduction": -11.4747
     },
     {
       "query": "Set a new file object.",
@@ -423,7 +423,7 @@
       "hit_at_3": true,
       "snippet_tokens": 386,
       "file_tokens": 21052,
-      "reduction": 0.981664449933498
+      "reduction": 0.9817
     },
     {
       "query": "Check if an object may be rendered by Rich.",
@@ -432,7 +432,7 @@
       "hit_at_3": false,
       "snippet_tokens": 4273,
       "file_tokens": 312,
-      "reduction": -12.695512820512821
+      "reduction": -12.6955
     },
     {
       "query": "Test height is reset when rendering complex renderables.",
@@ -441,7 +441,7 @@
       "hit_at_3": true,
       "snippet_tokens": 631,
       "file_tokens": 10838,
-      "reduction": 0.9417789260011072
+      "reduction": 0.9418
     },
     {
       "query": "Converts a WindowsCoordinates into a wintypes _COORD structure.",
@@ -450,7 +450,7 @@
       "hit_at_3": false,
       "snippet_tokens": 439,
       "file_tokens": 5127,
-      "reduction": 0.9143748780963527
+      "reduction": 0.9144
     },
     {
       "query": "Copy data from a url to a local file.",
@@ -459,7 +459,7 @@
       "hit_at_3": true,
       "snippet_tokens": 249,
       "file_tokens": 537,
-      "reduction": 0.5363128491620112
+      "reduction": 0.5363
     },
     {
       "query": "Push an item on to the stack (append in stack nomenclature).",
@@ -468,7 +468,7 @@
       "hit_at_3": true,
       "snippet_tokens": 164,
       "file_tokens": 89,
-      "reduction": -0.8426966292134832
+      "reduction": -0.8427
     },
     {
       "query": "Adds a custom style on a part of the code, that will be applied to the syntax display when it's rendered.",
@@ -477,7 +477,7 @@
       "hit_at_3": false,
       "snippet_tokens": 10851,
       "file_tokens": 7522,
-      "reduction": -0.4425684658335549
+      "reduction": -0.4426
     },
     {
       "query": "Renders file size downloaded and total, e.g. '0.5/2.3 GB'.",
@@ -486,7 +486,7 @@
       "hit_at_3": false,
       "snippet_tokens": 209,
       "file_tokens": 13162,
-      "reduction": 0.9841209542622702
+      "reduction": 0.9841
     },
     {
       "query": "A horizontal rule to divide sections.",
@@ -495,7 +495,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1159,
       "file_tokens": 5564,
-      "reduction": 0.7916966211358735
+      "reduction": 0.7917
     },
     {
       "query": "A column containing text.",
@@ -504,7 +504,7 @@
       "hit_at_3": true,
       "snippet_tokens": 10774,
       "file_tokens": 13162,
-      "reduction": 0.1814313934052576
+      "reduction": 0.1814
     },
     {
       "query": "Display renderables in neat columns.",
@@ -513,7 +513,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1661,
       "file_tokens": 1495,
-      "reduction": -0.11103678929765892
+      "reduction": -0.111
     },
     {
       "query": "Highlight a str or Text instance.",
@@ -522,7 +522,7 @@
       "hit_at_3": false,
       "snippet_tokens": 9577,
       "file_tokens": 3469,
-      "reduction": -1.7607379648313635
+      "reduction": -1.7607
     },
     {
       "query": "Word wrap the text.",
@@ -531,7 +531,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9982,
       "file_tokens": 10431,
-      "reduction": 0.04304477039593524
+      "reduction": 0.043
     },
     {
       "query": "Start live rendering display.",
@@ -540,7 +540,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2383,
       "file_tokens": 3095,
-      "reduction": 0.23004846526655898
+      "reduction": 0.23
     },
     {
       "query": "Render log for display.",
@@ -549,7 +549,7 @@
       "hit_at_3": true,
       "snippet_tokens": 894,
       "file_tokens": 2733,
-      "reduction": 0.672886937431394
+      "reduction": 0.6729
     },
     {
       "query": "Update lines of the screen at a given offset.",
@@ -558,7 +558,7 @@
       "hit_at_3": true,
       "snippet_tokens": 509,
       "file_tokens": 21052,
-      "reduction": 0.9758217746532396
+      "reduction": 0.9758
     },
     {
       "query": "Apply event handlers (used by Textual project).",
@@ -567,7 +567,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5419,
       "file_tokens": 10431,
-      "reduction": 0.4804908445978334
+      "reduction": 0.4805
     },
     {
       "query": "Create a blank style with meta information.",
@@ -576,7 +576,7 @@
       "hit_at_3": false,
       "snippet_tokens": 5885,
       "file_tokens": 6231,
-      "reduction": 0.055528807575028094
+      "reduction": 0.0555
     },
     {
       "query": "Called with a list of objects to render.",
@@ -585,7 +585,7 @@
       "hit_at_3": false,
       "snippet_tokens": 894,
       "file_tokens": 21052,
-      "reduction": 0.9575337260117803
+      "reduction": 0.9575
     },
     {
       "query": "A high level console interface.",
@@ -594,7 +594,7 @@
       "hit_at_3": true,
       "snippet_tokens": 16764,
       "file_tokens": 21052,
-      "reduction": 0.20368611058331754
+      "reduction": 0.2037
     },
     {
       "query": "A utility class to handle a context for both a reader and a progress.",
@@ -603,7 +603,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6832,
       "file_tokens": 13162,
-      "reduction": 0.4809299498556451
+      "reduction": 0.4809
     },
     {
       "query": "Get a table with no lines, headers, or footer.",
@@ -612,7 +612,7 @@
       "hit_at_3": false,
       "snippet_tokens": 6952,
       "file_tokens": 8409,
-      "reduction": 0.17326673801878945
+      "reduction": 0.1733
     },
     {
       "query": "Get a color (if any) for the given token.",
@@ -621,7 +621,7 @@
       "hit_at_3": true,
       "snippet_tokens": 483,
       "file_tokens": 7522,
-      "reduction": 0.9357883541611274
+      "reduction": 0.9358
     },
     {
       "query": "Remove theme from top of stack, restoring previous theme.",
@@ -630,7 +630,7 @@
       "hit_at_3": true,
       "snippet_tokens": 577,
       "file_tokens": 21052,
-      "reduction": 0.9725916777503325
+      "reduction": 0.9726
     },
     {
       "query": "A node in a repr tree. May be atomic or a container.",
@@ -639,7 +639,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2329,
       "file_tokens": 7641,
-      "reduction": 0.6951969637482005
+      "reduction": 0.6952
     },
     {
       "query": "Set new length of the text, clipping or padding is required.",
@@ -648,7 +648,7 @@
       "hit_at_3": true,
       "snippet_tokens": 10517,
       "file_tokens": 10431,
-      "reduction": -0.008244655354232577
+      "reduction": -0.0082
     },
     {
       "query": "An alternative constructor that sets expand=False.",
@@ -657,7 +657,7 @@
       "hit_at_3": false,
       "snippet_tokens": 306,
       "file_tokens": 2268,
-      "reduction": 0.8650793650793651
+      "reduction": 0.8651
     },
     {
       "query": "Display a status and spinner.",
@@ -666,7 +666,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1767,
       "file_tokens": 21052,
-      "reduction": 0.9160649819494585
+      "reduction": 0.9161
     },
     {
       "query": "Highlight text with a regular expression, where group names are",
@@ -675,7 +675,7 @@
       "hit_at_3": false,
       "snippet_tokens": 9577,
       "file_tokens": 10431,
-      "reduction": 0.08187134502923976
+      "reduction": 0.0819
     },
     {
       "query": "Renders completed count/total, e.g. '  10/1000'.",
@@ -684,7 +684,7 @@
       "hit_at_3": true,
       "snippet_tokens": 297,
       "file_tokens": 13162,
-      "reduction": 0.9774350402674366
+      "reduction": 0.9774
     },
     {
       "query": "Apply a style to the text, or a portion of the text.",
@@ -693,7 +693,7 @@
       "hit_at_3": false,
       "snippet_tokens": 15376,
       "file_tokens": 10431,
-      "reduction": -0.4740676828683732
+      "reduction": -0.4741
     },
     {
       "query": "Split a layout region in to columns.",
@@ -702,7 +702,7 @@
       "hit_at_3": false,
       "snippet_tokens": 3514,
       "file_tokens": 3031,
-      "reduction": -0.15935334872979223
+      "reduction": -0.1594
     },
     {
       "query": "Iterate and generate a tuple with a flag for last value.",
@@ -711,7 +711,7 @@
       "hit_at_3": true,
       "snippet_tokens": 393,
       "file_tokens": 282,
-      "reduction": -0.3936170212765957
+      "reduction": -0.3936
     },
     {
       "query": "Test newlines are preserved.",
@@ -720,7 +720,7 @@
       "hit_at_3": true,
       "snippet_tokens": 430,
       "file_tokens": 1317,
-      "reduction": 0.6735003796507213
+      "reduction": 0.6735
     },
     {
       "query": "Extract locals from an iterator of key pairs.",
@@ -729,7 +729,7 @@
       "hit_at_3": true,
       "snippet_tokens": 882,
       "file_tokens": 7344,
-      "reduction": 0.8799019607843137
+      "reduction": 0.8799
     },
     {
       "query": "A palette of available colors.",
@@ -738,7 +738,7 @@
       "hit_at_3": true,
       "snippet_tokens": 615,
       "file_tokens": 784,
-      "reduction": 0.21556122448979587
+      "reduction": 0.2156
     },
     {
       "query": "Create an 'null' style, equivalent to Style(), but more performant.",
@@ -747,7 +747,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5967,
       "file_tokens": 6231,
-      "reduction": 0.04236880115551278
+      "reduction": 0.0424
     },
     {
       "query": "Non printable characters should report a width of 0.",
@@ -756,7 +756,7 @@
       "hit_at_3": true,
       "snippet_tokens": 131,
       "file_tokens": 2499,
-      "reduction": 0.947579031612645
+      "reduction": 0.9476
     },
     {
       "query": "Returns the MRO of an object's class as full qualified names, or of the object itself if it's a class.",
@@ -765,7 +765,7 @@
       "hit_at_3": true,
       "snippet_tokens": 327,
       "file_tokens": 2155,
-      "reduction": 0.8482598607888632
+      "reduction": 0.8483
     },
     {
       "query": "Check that invalid versions load the latest unicode data.",
@@ -774,7 +774,7 @@
       "hit_at_3": true,
       "snippet_tokens": 741,
       "file_tokens": 614,
-      "reduction": -0.20684039087947892
+      "reduction": -0.2068
     },
     {
       "query": "A thread to periodically update progress.",
@@ -783,7 +783,7 @@
       "hit_at_3": false,
       "snippet_tokens": 4792,
       "file_tokens": 13162,
-      "reduction": 0.6359215924631515
+      "reduction": 0.6359
     },
     {
       "query": "Load a theme from a text mode file.",
@@ -792,7 +792,7 @@
       "hit_at_3": true,
       "snippet_tokens": 10164,
       "file_tokens": 849,
-      "reduction": -10.97173144876325
+      "reduction": -10.9717
     },
     {
       "query": "A code block with syntax highlighting.",
@@ -801,7 +801,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5264,
       "file_tokens": 5564,
-      "reduction": 0.053918044572250134
+      "reduction": 0.0539
     },
     {
       "query": "A console renderable that draws a border around its contents.",
@@ -810,7 +810,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16876,
       "file_tokens": 2268,
-      "reduction": -6.440917107583775
+      "reduction": -6.4409
     },
     {
       "query": "Get proxied file.",
@@ -819,7 +819,7 @@
       "hit_at_3": false,
       "snippet_tokens": 156,
       "file_tokens": 397,
-      "reduction": 0.6070528967254408
+      "reduction": 0.6071
     },
     {
       "query": "Highlights the text typically produced from ``__repr__`` methods.",
@@ -828,7 +828,7 @@
       "hit_at_3": true,
       "snippet_tokens": 10544,
       "file_tokens": 3469,
-      "reduction": -2.0394926491784378
+      "reduction": -2.0395
     },
     {
       "query": "A highlighter object that doesn't highlight.",
@@ -837,7 +837,7 @@
       "hit_at_3": false,
       "snippet_tokens": 295,
       "file_tokens": 3469,
-      "reduction": 0.9149610838858461
+      "reduction": 0.915
     },
     {
       "query": "Contains unicode data required to measure the cell widths of glyphs.",
@@ -846,7 +846,7 @@
       "hit_at_3": true,
       "snippet_tokens": 399,
       "file_tokens": 2903,
-      "reduction": 0.8625559765759558
+      "reduction": 0.8626
     },
     {
       "query": "print the elapsed time. (only used in debugging)",
@@ -855,7 +855,7 @@
       "hit_at_3": false,
       "snippet_tokens": 326,
       "file_tokens": 105,
-      "reduction": -2.104761904761905
+      "reduction": -2.1048
     },
     {
       "query": "Regression test for https://github.com/Textualize/rich/issues/2745",
@@ -864,7 +864,7 @@
       "hit_at_3": true,
       "snippet_tokens": 498,
       "file_tokens": 1834,
-      "reduction": 0.7284623773173391
+      "reduction": 0.7285
     },
     {
       "query": "Syntax theme to use standard colors.",
@@ -873,7 +873,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5606,
       "file_tokens": 7522,
-      "reduction": 0.254719489497474
+      "reduction": 0.2547
     },
     {
       "query": "A renderable to generate new line(s)",
@@ -882,7 +882,7 @@
       "hit_at_3": false,
       "snippet_tokens": 223,
       "file_tokens": 21052,
-      "reduction": 0.9894071822154664
+      "reduction": 0.9894
     },
     {
       "query": "Update the screen.",
@@ -891,7 +891,7 @@
       "hit_at_3": true,
       "snippet_tokens": 597,
       "file_tokens": 21052,
-      "reduction": 0.9716416492494775
+      "reduction": 0.9716
     },
     {
       "query": "Measure a renderable. Returns a :class:`~rich.measure.Measurement` object which contains",
@@ -900,7 +900,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1157,
       "file_tokens": 21052,
-      "reduction": 0.9450408512255367
+      "reduction": 0.945
     },
     {
       "query": "Displays a prompt and waits for input from the user. The prompt may contain color / style.",
@@ -909,7 +909,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6097,
       "file_tokens": 21052,
-      "reduction": 0.7103838115143455
+      "reduction": 0.7104
     }
   ],
   "commit": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f"

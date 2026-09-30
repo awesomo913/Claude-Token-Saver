@@ -8,8 +8,8 @@
   "tokenizer": "tiktoken cl100k_base (approximates Claude)",
   "hit_at_1": 0.45,
   "hit_at_3": 0.64,
-  "mean_reduction": 0.6949230906286915,
-  "median_reduction": 0.9648268024916169,
+  "mean_reduction": 0.6949,
+  "median_reduction": 0.9648,
   "rows": [
     {
       "query": "test form encoded post query multvialued element",
@@ -18,7 +18,7 @@
       "hit_at_3": true,
       "snippet_tokens": 432,
       "file_tokens": 25274,
-      "reduction": 0.9829073356018042
+      "reduction": 0.9829
     },
     {
       "query": "test prepared request is picklebale",
@@ -27,7 +27,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 25274,
-      "reduction": 0.9036163646435071
+      "reduction": 0.9036
     },
     {
       "query": "hanlde 401",
@@ -36,7 +36,7 @@
       "hit_at_3": true,
       "snippet_tokens": 917,
       "file_tokens": 2846,
-      "reduction": 0.6777933942375263
+      "reduction": 0.6778
     },
     {
       "query": "test idna with version attrbiute",
@@ -45,7 +45,7 @@
       "hit_at_3": true,
       "snippet_tokens": 207,
       "file_tokens": 196,
-      "reduction": -0.05612244897959173
+      "reduction": -0.0561
     },
     {
       "query": "bulid raw",
@@ -54,7 +54,7 @@
       "hit_at_3": true,
       "snippet_tokens": 953,
       "file_tokens": 25274,
-      "reduction": 0.9622932658067579
+      "reduction": 0.9623
     },
     {
       "query": "test contians",
@@ -63,7 +63,7 @@
       "hit_at_3": false,
       "snippet_tokens": 786,
       "file_tokens": 25274,
-      "reduction": 0.9689008467199494
+      "reduction": 0.9689
     },
     {
       "query": "test cokoie as dict keeps items",
@@ -72,7 +72,7 @@
       "hit_at_3": true,
       "snippet_tokens": 359,
       "file_tokens": 25274,
-      "reduction": 0.9857956793542771
+      "reduction": 0.9858
     },
     {
       "query": "test no body conetnt length",
@@ -81,7 +81,7 @@
       "hit_at_3": true,
       "snippet_tokens": 294,
       "file_tokens": 25274,
-      "reduction": 0.9883674922845612
+      "reduction": 0.9884
     },
     {
       "query": "test stream with auth does not set tarnsfer encoding header",
@@ -90,7 +90,7 @@
       "hit_at_3": true,
       "snippet_tokens": 356,
       "file_tokens": 25274,
-      "reduction": 0.9859143784125979
+      "reduction": 0.9859
     },
     {
       "query": "test proxy authorziation preserved on request",
@@ -99,7 +99,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1603,
       "file_tokens": 25274,
-      "reduction": 0.9365751365039171
+      "reduction": 0.9366
     },
     {
       "query": "test content encoding deteciton",
@@ -108,7 +108,7 @@
       "hit_at_3": true,
       "snippet_tokens": 606,
       "file_tokens": 7943,
-      "reduction": 0.9237064081581267
+      "reduction": 0.9237
     },
     {
       "query": "is ipv4 address",
@@ -117,7 +117,7 @@
       "hit_at_3": true,
       "snippet_tokens": 192,
       "file_tokens": 8618,
-      "reduction": 0.9777210489672777
+      "reduction": 0.9777
     },
     {
       "query": "test read timeuot",
@@ -126,7 +126,7 @@
       "hit_at_3": true,
       "snippet_tokens": 273,
       "file_tokens": 25274,
-      "reduction": 0.9891983856928068
+      "reduction": 0.9892
     },
     {
       "query": "is permaennt redirect",
@@ -135,7 +135,7 @@
       "hit_at_3": true,
       "snippet_tokens": 201,
       "file_tokens": 9114,
-      "reduction": 0.9779460171165241
+      "reduction": 0.9779
     },
     {
       "query": "resopnse handler",
@@ -144,7 +144,7 @@
       "hit_at_3": false,
       "snippet_tokens": 860,
       "file_tokens": 3732,
-      "reduction": 0.7695605573419078
+      "reduction": 0.7696
     },
     {
       "query": "nxet",
@@ -162,7 +162,7 @@
       "hit_at_3": false,
       "snippet_tokens": 5653,
       "file_tokens": 937,
-      "reduction": -5.033084311632871
+      "reduction": -5.0331
     },
     {
       "query": "test super len with no mtaches",
@@ -171,7 +171,7 @@
       "hit_at_3": true,
       "snippet_tokens": 161,
       "file_tokens": 7943,
-      "reduction": 0.9797305803852449
+      "reduction": 0.9797
     },
     {
       "query": "preapre url",
@@ -180,7 +180,7 @@
       "hit_at_3": false,
       "snippet_tokens": 306,
       "file_tokens": 428,
-      "reduction": 0.2850467289719626
+      "reduction": 0.285
     },
     {
       "query": "bad flie obj",
@@ -189,7 +189,7 @@
       "hit_at_3": true,
       "snippet_tokens": 137,
       "file_tokens": 25274,
-      "reduction": 0.9945794096700166
+      "reduction": 0.9946
     },
     {
       "query": "test should bypass prxoies no proxy",
@@ -198,7 +198,7 @@
       "hit_at_3": true,
       "snippet_tokens": 716,
       "file_tokens": 7943,
-      "reduction": 0.909857736371648
+      "reduction": 0.9099
     },
     {
       "query": "iter liens",
@@ -207,7 +207,7 @@
       "hit_at_3": true,
       "snippet_tokens": 345,
       "file_tokens": 9114,
-      "reduction": 0.9621461487820935
+      "reduction": 0.9621
     },
     {
       "query": "test bniary put",
@@ -216,7 +216,7 @@
       "hit_at_3": true,
       "snippet_tokens": 359,
       "file_tokens": 25274,
-      "reduction": 0.9857956793542771
+      "reduction": 0.9858
     },
     {
       "query": "reudce",
@@ -243,7 +243,7 @@
       "hit_at_3": true,
       "snippet_tokens": 370,
       "file_tokens": 25274,
-      "reduction": 0.9853604494737676
+      "reduction": 0.9854
     },
     {
       "query": "test porxy auth",
@@ -252,7 +252,7 @@
       "hit_at_3": true,
       "snippet_tokens": 295,
       "file_tokens": 25274,
-      "reduction": 0.9883279259317876
+      "reduction": 0.9883
     },
     {
       "query": "test geatttr default",
@@ -261,7 +261,7 @@
       "hit_at_3": true,
       "snippet_tokens": 209,
       "file_tokens": 611,
-      "reduction": 0.6579378068739771
+      "reduction": 0.6579
     },
     {
       "query": "ifno",
@@ -279,7 +279,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5022,
       "file_tokens": 25274,
-      "reduction": 0.8012977763709741
+      "reduction": 0.8013
     },
     {
       "query": "test header remove is case inesnsitive",
@@ -288,7 +288,7 @@
       "hit_at_3": true,
       "snippet_tokens": 353,
       "file_tokens": 25274,
-      "reduction": 0.9860330774709187
+      "reduction": 0.986
     },
     {
       "query": "test http 307 allow rdeirect post",
@@ -297,7 +297,7 @@
       "hit_at_3": true,
       "snippet_tokens": 391,
       "file_tokens": 25274,
-      "reduction": 0.9845295560655218
+      "reduction": 0.9845
     },
     {
       "query": "test super len hnadles files raising weird errors in tell",
@@ -306,7 +306,7 @@
       "hit_at_3": true,
       "snippet_tokens": 227,
       "file_tokens": 7943,
-      "reduction": 0.9714213773133576
+      "reduction": 0.9714
     },
     {
       "query": "dict from cookieajr",
@@ -315,7 +315,7 @@
       "hit_at_3": true,
       "snippet_tokens": 313,
       "file_tokens": 8618,
-      "reduction": 0.963680668368531
+      "reduction": 0.9637
     },
     {
       "query": "test lwoer items",
@@ -324,7 +324,7 @@
       "hit_at_3": false,
       "snippet_tokens": 245,
       "file_tokens": 611,
-      "reduction": 0.5990180032733224
+      "reduction": 0.599
     },
     {
       "query": "cretae socket and bind",
@@ -333,7 +333,7 @@
       "hit_at_3": true,
       "snippet_tokens": 822,
       "file_tokens": 1062,
-      "reduction": 0.22598870056497178
+      "reduction": 0.226
     },
     {
       "query": "test can send ojbects with files",
@@ -342,7 +342,7 @@
       "hit_at_3": true,
       "snippet_tokens": 426,
       "file_tokens": 25274,
-      "reduction": 0.9831447337184458
+      "reduction": 0.9831
     },
     {
       "query": "test different conncetion pool for tls settings verify true",
@@ -351,7 +351,7 @@
       "hit_at_3": true,
       "snippet_tokens": 785,
       "file_tokens": 25274,
-      "reduction": 0.9689404130727229
+      "reduction": 0.9689
     },
     {
       "query": "test hooks",
@@ -360,7 +360,7 @@
       "hit_at_3": true,
       "snippet_tokens": 221,
       "file_tokens": 102,
-      "reduction": -1.1666666666666665
+      "reduction": -1.1667
     },
     {
       "query": "iint",
@@ -378,7 +378,7 @@
       "hit_at_3": true,
       "snippet_tokens": 682,
       "file_tokens": 611,
-      "reduction": -0.1162029459901801
+      "reduction": -0.1162
     },
     {
       "query": "get cnonection",
@@ -387,7 +387,7 @@
       "hit_at_3": false,
       "snippet_tokens": 424,
       "file_tokens": 5953,
-      "reduction": 0.9287754073576349
+      "reduction": 0.9288
     },
     {
       "query": "request excepiton",
@@ -396,7 +396,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 937,
-      "reduction": -1.5997865528281752
+      "reduction": -1.5998
     },
     {
       "query": "test perpared from session",
@@ -405,7 +405,7 @@
       "hit_at_3": false,
       "snippet_tokens": 4382,
       "file_tokens": 25274,
-      "reduction": 0.826620242146079
+      "reduction": 0.8266
     },
     {
       "query": "urllib3 request context",
@@ -414,7 +414,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1822,
       "file_tokens": 5953,
-      "reduction": 0.6939358306736099
+      "reduction": 0.6939
     },
     {
       "query": "test super len tell ioreror",
@@ -423,7 +423,7 @@
       "hit_at_3": true,
       "snippet_tokens": 227,
       "file_tokens": 7943,
-      "reduction": 0.9714213773133576
+      "reduction": 0.9714
     },
     {
       "query": "test perserve key case",
@@ -432,7 +432,7 @@
       "hit_at_3": true,
       "snippet_tokens": 349,
       "file_tokens": 25274,
-      "reduction": 0.9861913428820132
+      "reduction": 0.9862
     },
     {
       "query": "test cookie quote wrapepd",
@@ -441,7 +441,7 @@
       "hit_at_3": true,
       "snippet_tokens": 444,
       "file_tokens": 25274,
-      "reduction": 0.982432539368521
+      "reduction": 0.9824
     },
     {
       "query": "base reuqest kwargs",
@@ -450,7 +450,7 @@
       "hit_at_3": true,
       "snippet_tokens": 888,
       "file_tokens": 1466,
-      "reduction": 0.39427012278308327
+      "reduction": 0.3943
     },
     {
       "query": "test header and body removal on rdeirect",
@@ -459,7 +459,7 @@
       "hit_at_3": true,
       "snippet_tokens": 359,
       "file_tokens": 25274,
-      "reduction": 0.9857956793542771
+      "reduction": 0.9858
     },
     {
       "query": "get flul url",
@@ -468,7 +468,7 @@
       "hit_at_3": false,
       "snippet_tokens": 424,
       "file_tokens": 4906,
-      "reduction": 0.9135752140236445
+      "reduction": 0.9136
     },
     {
       "query": "getattr",
@@ -477,7 +477,7 @@
       "hit_at_3": true,
       "snippet_tokens": 132,
       "file_tokens": 1025,
-      "reduction": 0.871219512195122
+      "reduction": 0.8712
     },
     {
       "query": "test request recovrey",
@@ -486,7 +486,7 @@
       "hit_at_3": false,
       "snippet_tokens": 2436,
       "file_tokens": 1118,
-      "reduction": -1.178890876565295
+      "reduction": -1.1789
     },
     {
       "query": "get evniron proxies",
@@ -495,7 +495,7 @@
       "hit_at_3": false,
       "snippet_tokens": 424,
       "file_tokens": 8618,
-      "reduction": 0.9508006498027385
+      "reduction": 0.9508
     },
     {
       "query": "supoprts read",
@@ -504,7 +504,7 @@
       "hit_at_3": false,
       "snippet_tokens": 119,
       "file_tokens": 1466,
-      "reduction": 0.9188267394270123
+      "reduction": 0.9188
     },
     {
       "query": "iter cnotent",
@@ -513,7 +513,7 @@
       "hit_at_3": false,
       "snippet_tokens": 164,
       "file_tokens": 9114,
-      "reduction": 0.9820057055080097
+      "reduction": 0.982
     },
     {
       "query": "seek",
@@ -522,7 +522,7 @@
       "hit_at_3": true,
       "snippet_tokens": 80,
       "file_tokens": 25274,
-      "reduction": 0.9968346917781119
+      "reduction": 0.9968
     },
     {
       "query": "test auth is rteained for redirect on host",
@@ -531,7 +531,7 @@
       "hit_at_3": true,
       "snippet_tokens": 512,
       "file_tokens": 25274,
-      "reduction": 0.9797420273799161
+      "reduction": 0.9797
     },
     {
       "query": "cpoy",
@@ -558,7 +558,7 @@
       "hit_at_3": true,
       "snippet_tokens": 207,
       "file_tokens": 25274,
-      "reduction": 0.9918097649758645
+      "reduction": 0.9918
     },
     {
       "query": "iint",
@@ -576,7 +576,7 @@
       "hit_at_3": false,
       "snippet_tokens": 164,
       "file_tokens": 25274,
-      "reduction": 0.9935111181451294
+      "reduction": 0.9935
     },
     {
       "query": "ptah url",
@@ -585,7 +585,7 @@
       "hit_at_3": true,
       "snippet_tokens": 378,
       "file_tokens": 9114,
-      "reduction": 0.9585253456221198
+      "reduction": 0.9585
     },
     {
       "query": "test basic biulding",
@@ -594,7 +594,7 @@
       "hit_at_3": false,
       "snippet_tokens": 284,
       "file_tokens": 25274,
-      "reduction": 0.9887631558122972
+      "reduction": 0.9888
     },
     {
       "query": "test dleitem",
@@ -603,7 +603,7 @@
       "hit_at_3": false,
       "snippet_tokens": 321,
       "file_tokens": 611,
-      "reduction": 0.4746317512274959
+      "reduction": 0.4746
     },
     {
       "query": "test data arguemnt accepts tuples",
@@ -612,7 +612,7 @@
       "hit_at_3": true,
       "snippet_tokens": 342,
       "file_tokens": 25274,
-      "reduction": 0.9864683073514283
+      "reduction": 0.9865
     },
     {
       "query": "prpeare url",
@@ -621,7 +621,7 @@
       "hit_at_3": false,
       "snippet_tokens": 306,
       "file_tokens": 9114,
-      "reduction": 0.9664252797893351
+      "reduction": 0.9664
     },
     {
       "query": "test case insenistive dict",
@@ -630,7 +630,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2265,
       "file_tokens": 611,
-      "reduction": -2.707037643207856
+      "reduction": -2.707
     },
     {
       "query": "test cookie remvoed on expire",
@@ -639,7 +639,7 @@
       "hit_at_3": true,
       "snippet_tokens": 622,
       "file_tokens": 25274,
-      "reduction": 0.97538972857482
+      "reduction": 0.9754
     },
     {
       "query": "respnose handler",
@@ -648,7 +648,7 @@
       "hit_at_3": false,
       "snippet_tokens": 860,
       "file_tokens": 25274,
-      "reduction": 0.9659729366147028
+      "reduction": 0.966
     },
     {
       "query": "unuqote header value",
@@ -657,7 +657,7 @@
       "hit_at_3": true,
       "snippet_tokens": 537,
       "file_tokens": 8618,
-      "reduction": 0.9376885588303551
+      "reduction": 0.9377
     },
     {
       "query": "test add dict to cookieajr",
@@ -666,7 +666,7 @@
       "hit_at_3": true,
       "snippet_tokens": 446,
       "file_tokens": 7943,
-      "reduction": 0.943849930756641
+      "reduction": 0.9438
     },
     {
       "query": "test unquote unresevred",
@@ -675,7 +675,7 @@
       "hit_at_3": true,
       "snippet_tokens": 354,
       "file_tokens": 7943,
-      "reduction": 0.9554324562507869
+      "reduction": 0.9554
     },
     {
       "query": "reidrect session",
@@ -684,7 +684,7 @@
       "hit_at_3": false,
       "snippet_tokens": 6534,
       "file_tokens": 25274,
-      "reduction": 0.7414734509772889
+      "reduction": 0.7415
     },
     {
       "query": "test atuoset header values are native",
@@ -693,7 +693,7 @@
       "hit_at_3": true,
       "snippet_tokens": 198,
       "file_tokens": 25274,
-      "reduction": 0.9921658621508269
+      "reduction": 0.9922
     },
     {
       "query": "test super len correctly calculaets len of partially read file",
@@ -702,7 +702,7 @@
       "hit_at_3": true,
       "snippet_tokens": 227,
       "file_tokens": 7943,
-      "reduction": 0.9714213773133576
+      "reduction": 0.9714
     },
     {
       "query": "text repsonse handler",
@@ -711,7 +711,7 @@
       "hit_at_3": false,
       "snippet_tokens": 386,
       "file_tokens": 1062,
-      "reduction": 0.6365348399246704
+      "reduction": 0.6365
     },
     {
       "query": "test http 307 allow reidrect post with seekable",
@@ -720,7 +720,7 @@
       "hit_at_3": true,
       "snippet_tokens": 391,
       "file_tokens": 25274,
-      "reduction": 0.9845295560655218
+      "reduction": 0.9845
     },
     {
       "query": "tset to key val list",
@@ -729,7 +729,7 @@
       "hit_at_3": true,
       "snippet_tokens": 548,
       "file_tokens": 7943,
-      "reduction": 0.9310084351000881
+      "reduction": 0.931
     },
     {
       "query": "is prepaerd",
@@ -738,7 +738,7 @@
       "hit_at_3": true,
       "snippet_tokens": 201,
       "file_tokens": 1466,
-      "reduction": 0.8628922237380627
+      "reduction": 0.8629
     },
     {
       "query": "test proxy env vars override default",
@@ -747,7 +747,7 @@
       "hit_at_3": true,
       "snippet_tokens": 547,
       "file_tokens": 25274,
-      "reduction": 0.9783572050328401
+      "reduction": 0.9784
     },
     {
       "query": "case inesnsitive dict",
@@ -756,7 +756,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2265,
       "file_tokens": 1025,
-      "reduction": -1.2097560975609758
+      "reduction": -1.2098
     },
     {
       "query": "eq",
@@ -765,7 +765,7 @@
       "hit_at_3": true,
       "snippet_tokens": 124,
       "file_tokens": 1025,
-      "reduction": 0.8790243902439024
+      "reduction": 0.879
     },
     {
       "query": "setietm",
@@ -774,7 +774,7 @@
       "hit_at_3": false,
       "snippet_tokens": 388,
       "file_tokens": 1025,
-      "reduction": 0.6214634146341463
+      "reduction": 0.6215
     },
     {
       "query": "iint",
@@ -792,7 +792,7 @@
       "hit_at_3": false,
       "snippet_tokens": 716,
       "file_tokens": 7943,
-      "reduction": 0.909857736371648
+      "reduction": 0.9099
     },
     {
       "query": "test empty stream with auth does not set contnet length header",
@@ -801,7 +801,7 @@
       "hit_at_3": true,
       "snippet_tokens": 356,
       "file_tokens": 25274,
-      "reduction": 0.9859143784125979
+      "reduction": 0.9859
     },
     {
       "query": "get",
@@ -810,7 +810,7 @@
       "hit_at_3": true,
       "snippet_tokens": 424,
       "file_tokens": 4906,
-      "reduction": 0.9135752140236445
+      "reduction": 0.9136
     },
     {
       "query": "getsatte",
@@ -819,7 +819,7 @@
       "hit_at_3": false,
       "snippet_tokens": 924,
       "file_tokens": 4906,
-      "reduction": 0.8116591928251121
+      "reduction": 0.8117
     },
     {
       "query": "preapre hooks",
@@ -828,7 +828,7 @@
       "hit_at_3": true,
       "snippet_tokens": 367,
       "file_tokens": 9114,
-      "reduction": 0.9597322800087777
+      "reduction": 0.9597
     },
     {
       "query": "josn",
@@ -846,7 +846,7 @@
       "hit_at_3": false,
       "snippet_tokens": 279,
       "file_tokens": 2846,
-      "reduction": 0.9019676739283204
+      "reduction": 0.902
     },
     {
       "query": "test io straems",
@@ -855,7 +855,7 @@
       "hit_at_3": true,
       "snippet_tokens": 471,
       "file_tokens": 7943,
-      "reduction": 0.9407025053506232
+      "reduction": 0.9407
     },
     {
       "query": "test should bypass prxoies",
@@ -864,7 +864,7 @@
       "hit_at_3": true,
       "snippet_tokens": 850,
       "file_tokens": 7943,
-      "reduction": 0.8929875361953922
+      "reduction": 0.893
     },
     {
       "query": "test uincode method name",
@@ -873,7 +873,7 @@
       "hit_at_3": true,
       "snippet_tokens": 304,
       "file_tokens": 25274,
-      "reduction": 0.9879718287568252
+      "reduction": 0.988
     },
     {
       "query": "test steram",
@@ -882,7 +882,7 @@
       "hit_at_3": false,
       "snippet_tokens": 280,
       "file_tokens": 25274,
-      "reduction": 0.9889214212233917
+      "reduction": 0.9889
     },
     {
       "query": "mlutiple content length response handler",
@@ -891,7 +891,7 @@
       "hit_at_3": true,
       "snippet_tokens": 3868,
       "file_tokens": 3732,
-      "reduction": -0.03644158628081451
+      "reduction": -0.0364
     },
     {
       "query": "test different conenction pool for tls settings verify bundle expired cert",
@@ -900,7 +900,7 @@
       "hit_at_3": true,
       "snippet_tokens": 785,
       "file_tokens": 25274,
-      "reduction": 0.9689404130727229
+      "reduction": 0.9689
     },
     {
       "query": "proxy bypsas",
@@ -909,7 +909,7 @@
       "hit_at_3": true,
       "snippet_tokens": 421,
       "file_tokens": 8618,
-      "reduction": 0.9511487584126247
+      "reduction": 0.9511
     }
   ],
   "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60"

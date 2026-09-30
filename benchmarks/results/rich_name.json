@@ -8,8 +8,8 @@
   "tokenizer": "tiktoken cl100k_base (approximates Claude)",
   "hit_at_1": 0.71,
   "hit_at_3": 0.86,
-  "mean_reduction": 0.3415470706163952,
-  "median_reduction": 0.8735599611267745,
+  "mean_reduction": 0.3415,
+  "median_reduction": 0.8736,
   "rows": [
     {
       "query": "test render simple",
@@ -18,7 +18,7 @@
       "hit_at_3": true,
       "snippet_tokens": 346,
       "file_tokens": 8790,
-      "reduction": 0.9606370875995449
+      "reduction": 0.9606
     },
     {
       "query": "get background style",
@@ -27,7 +27,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5811,
       "file_tokens": 7522,
-      "reduction": 0.22746609944163787
+      "reduction": 0.2275
     },
     {
       "query": "test rich print",
@@ -36,7 +36,7 @@
       "hit_at_3": true,
       "snippet_tokens": 376,
       "file_tokens": 480,
-      "reduction": 0.21666666666666667
+      "reduction": 0.2167
     },
     {
       "query": "test write styled no foreground color",
@@ -45,7 +45,7 @@
       "hit_at_3": true,
       "snippet_tokens": 260,
       "file_tokens": 3358,
-      "reduction": 0.9225729600952948
+      "reduction": 0.9226
     },
     {
       "query": "from ansi",
@@ -54,7 +54,7 @@
       "hit_at_3": true,
       "snippet_tokens": 469,
       "file_tokens": 10431,
-      "reduction": 0.9550378678937782
+      "reduction": 0.955
     },
     {
       "query": "rich measure",
@@ -63,7 +63,7 @@
       "hit_at_3": true,
       "snippet_tokens": 241,
       "file_tokens": 791,
-      "reduction": 0.6953223767383059
+      "reduction": 0.6953
     },
     {
       "query": "track thread",
@@ -72,7 +72,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1331,
       "file_tokens": 13162,
-      "reduction": 0.8988755508281416
+      "reduction": 0.8989
     },
     {
       "query": "test align no pad",
@@ -81,7 +81,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1830,
       "file_tokens": 1187,
-      "reduction": -0.5417017691659647
+      "reduction": -0.5417
     },
     {
       "query": "from param",
@@ -90,7 +90,7 @@
       "hit_at_3": true,
       "snippet_tokens": 363,
       "file_tokens": 5127,
-      "reduction": 0.9291983616149795
+      "reduction": 0.9292
     },
     {
       "query": "padding",
@@ -99,7 +99,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1048,
       "file_tokens": 8409,
-      "reduction": 0.8753716256391961
+      "reduction": 0.8754
     },
     {
       "query": "test spinner markup",
@@ -108,7 +108,7 @@
       "hit_at_3": true,
       "snippet_tokens": 897,
       "file_tokens": 428,
-      "reduction": -1.0957943925233646
+      "reduction": -1.0958
     },
     {
       "query": "test pad right",
@@ -117,7 +117,7 @@
       "hit_at_3": true,
       "snippet_tokens": 266,
       "file_tokens": 8790,
-      "reduction": 0.9697383390216154
+      "reduction": 0.9697
     },
     {
       "query": "open",
@@ -126,7 +126,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1746,
       "file_tokens": 13162,
-      "reduction": 0.8673453882388695
+      "reduction": 0.8673
     },
     {
       "query": "ratio distribute",
@@ -135,7 +135,7 @@
       "hit_at_3": true,
       "snippet_tokens": 669,
       "file_tokens": 1239,
-      "reduction": 0.4600484261501211
+      "reduction": 0.46
     },
     {
       "query": "stop",
@@ -144,7 +144,7 @@
       "hit_at_3": true,
       "snippet_tokens": 338,
       "file_tokens": 969,
-      "reduction": 0.651186790505676
+      "reduction": 0.6512
     },
     {
       "query": "test reset height",
@@ -153,7 +153,7 @@
       "hit_at_3": true,
       "snippet_tokens": 631,
       "file_tokens": 10838,
-      "reduction": 0.9417789260011072
+      "reduction": 0.9418
     },
     {
       "query": "test erase end of line",
@@ -162,7 +162,7 @@
       "hit_at_3": true,
       "snippet_tokens": 359,
       "file_tokens": 3358,
-      "reduction": 0.8930911256700417
+      "reduction": 0.8931
     },
     {
       "query": "leave style",
@@ -171,7 +171,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6086,
       "file_tokens": 5564,
-      "reduction": -0.09381739755571528
+      "reduction": -0.0938
     },
     {
       "query": "replace link ids",
@@ -180,7 +180,7 @@
       "hit_at_3": true,
       "snippet_tokens": 155,
       "file_tokens": 163,
-      "reduction": 0.049079754601227044
+      "reduction": 0.0491
     },
     {
       "query": "init",
@@ -189,7 +189,7 @@
       "hit_at_3": true,
       "snippet_tokens": 301,
       "file_tokens": 575,
-      "reduction": 0.47652173913043483
+      "reduction": 0.4765
     },
     {
       "query": "render",
@@ -198,7 +198,7 @@
       "hit_at_3": false,
       "snippet_tokens": 677,
       "file_tokens": 13162,
-      "reduction": 0.9485640480170187
+      "reduction": 0.9486
     },
     {
       "query": "replace",
@@ -207,7 +207,7 @@
       "hit_at_3": true,
       "snippet_tokens": 317,
       "file_tokens": 575,
-      "reduction": 0.44869565217391305
+      "reduction": 0.4487
     },
     {
       "query": "rich repr",
@@ -216,7 +216,7 @@
       "hit_at_3": false,
       "snippet_tokens": 106,
       "file_tokens": 1046,
-      "reduction": 0.8986615678776291
+      "reduction": 0.8987
     },
     {
       "query": "end capture",
@@ -225,7 +225,7 @@
       "hit_at_3": true,
       "snippet_tokens": 379,
       "file_tokens": 21052,
-      "reduction": 0.9819969599087972
+      "reduction": 0.982
     },
     {
       "query": "test inspect integer with methods python38 and python39",
@@ -234,7 +234,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2199,
       "file_tokens": 4737,
-      "reduction": 0.5357821405953135
+      "reduction": 0.5358
     },
     {
       "query": "test python render simple indent guides",
@@ -243,7 +243,7 @@
       "hit_at_3": true,
       "snippet_tokens": 3676,
       "file_tokens": 22429,
-      "reduction": 0.8361050425788042
+      "reduction": 0.8361
     },
     {
       "query": "check length",
@@ -252,7 +252,7 @@
       "hit_at_3": true,
       "snippet_tokens": 289,
       "file_tokens": 7641,
-      "reduction": 0.9621777254286088
+      "reduction": 0.9622
     },
     {
       "query": "test non printable",
@@ -261,7 +261,7 @@
       "hit_at_3": true,
       "snippet_tokens": 243,
       "file_tokens": 2499,
-      "reduction": 0.9027611044417767
+      "reduction": 0.9028
     },
     {
       "query": "bar",
@@ -270,7 +270,7 @@
       "hit_at_3": false,
       "snippet_tokens": 708,
       "file_tokens": 5630,
-      "reduction": 0.8742451154529307
+      "reduction": 0.8742
     },
     {
       "query": "test render table",
@@ -279,7 +279,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9852,
       "file_tokens": 6387,
-      "reduction": -0.5425082198215125
+      "reduction": -0.5425
     },
     {
       "query": "test render",
@@ -288,7 +288,7 @@
       "hit_at_3": false,
       "snippet_tokens": 618,
       "file_tokens": 259,
-      "reduction": -1.3861003861003862
+      "reduction": -1.3861
     },
     {
       "query": "test control cursor move to",
@@ -297,7 +297,7 @@
       "hit_at_3": true,
       "snippet_tokens": 308,
       "file_tokens": 915,
-      "reduction": 0.6633879781420765
+      "reduction": 0.6634
     },
     {
       "query": "repr highlighter",
@@ -306,7 +306,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1008,
       "file_tokens": 3469,
-      "reduction": 0.7094263476506197
+      "reduction": 0.7094
     },
     {
       "query": "progress bar",
@@ -315,7 +315,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6856,
       "file_tokens": 1827,
-      "reduction": -2.752599890530925
+      "reduction": -2.7526
     },
     {
       "query": "options",
@@ -324,7 +324,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1243,
       "file_tokens": 21052,
-      "reduction": 0.9409557286718602
+      "reduction": 0.941
     },
     {
       "query": "test open",
@@ -333,7 +333,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1046,
       "file_tokens": 8887,
-      "reduction": 0.8822999887476088
+      "reduction": 0.8823
     },
     {
       "query": "update dimensions",
@@ -342,7 +342,7 @@
       "hit_at_3": true,
       "snippet_tokens": 272,
       "file_tokens": 21052,
-      "reduction": 0.9870796123883716
+      "reduction": 0.9871
     },
     {
       "query": "test set title",
@@ -351,7 +351,7 @@
       "hit_at_3": true,
       "snippet_tokens": 191,
       "file_tokens": 3358,
-      "reduction": 0.9431209053007743
+      "reduction": 0.9431
     },
     {
       "query": "test get style at offset",
@@ -360,7 +360,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5984,
       "file_tokens": 8790,
-      "reduction": 0.319226393629124
+      "reduction": 0.3192
     },
     {
       "query": "test reference cycle container",
@@ -369,7 +369,7 @@
       "hit_at_3": true,
       "snippet_tokens": 343,
       "file_tokens": 5630,
-      "reduction": 0.9390763765541741
+      "reduction": 0.9391
     },
     {
       "query": "auto rich repr",
@@ -378,7 +378,7 @@
       "hit_at_3": true,
       "snippet_tokens": 947,
       "file_tokens": 983,
-      "reduction": 0.03662258392675488
+      "reduction": 0.0366
     },
     {
       "query": "call",
@@ -387,7 +387,7 @@
       "hit_at_3": false,
       "snippet_tokens": 442,
       "file_tokens": 700,
-      "reduction": 0.36857142857142855
+      "reduction": 0.3686
     },
     {
       "query": "test input password",
@@ -396,7 +396,7 @@
       "hit_at_3": true,
       "snippet_tokens": 467,
       "file_tokens": 10838,
-      "reduction": 0.9569108691640524
+      "reduction": 0.9569
     },
     {
       "query": "width",
@@ -405,7 +405,7 @@
       "hit_at_3": true,
       "snippet_tokens": 172,
       "file_tokens": 21052,
-      "reduction": 0.9918297548926468
+      "reduction": 0.9918
     },
     {
       "query": "rich measure",
@@ -414,7 +414,7 @@
       "hit_at_3": false,
       "snippet_tokens": 241,
       "file_tokens": 959,
-      "reduction": 0.748696558915537
+      "reduction": 0.7487
     },
     {
       "query": "pad",
@@ -423,7 +423,7 @@
       "hit_at_3": true,
       "snippet_tokens": 398,
       "file_tokens": 10431,
-      "reduction": 0.9618445019652957
+      "reduction": 0.9618
     },
     {
       "query": "float prompt",
@@ -432,7 +432,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1918,
       "file_tokens": 2625,
-      "reduction": 0.2693333333333333
+      "reduction": 0.2693
     },
     {
       "query": "test highlight json string only",
@@ -441,7 +441,7 @@
       "hit_at_3": true,
       "snippet_tokens": 953,
       "file_tokens": 4463,
-      "reduction": 0.7864665023526776
+      "reduction": 0.7865
     },
     {
       "query": "test restore cursor",
@@ -450,7 +450,7 @@
       "hit_at_3": true,
       "snippet_tokens": 252,
       "file_tokens": 355,
-      "reduction": 0.2901408450704225
+      "reduction": 0.2901
     },
     {
       "query": "on child close",
@@ -459,7 +459,7 @@
       "hit_at_3": true,
       "snippet_tokens": 193,
       "file_tokens": 5564,
-      "reduction": 0.965312724658519
+      "reduction": 0.9653
     },
     {
       "query": "test log",
@@ -468,7 +468,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1216,
       "file_tokens": 10838,
-      "reduction": 0.8878021775235283
+      "reduction": 0.8878
     },
     {
       "query": "iter text",
@@ -477,7 +477,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9683,
       "file_tokens": 10431,
-      "reduction": 0.07170932796472052
+      "reduction": 0.0717
     },
     {
       "query": "test no exception",
@@ -486,7 +486,7 @@
       "hit_at_3": true,
       "snippet_tokens": 206,
       "file_tokens": 2588,
-      "reduction": 0.9204018547140649
+      "reduction": 0.9204
     },
     {
       "query": "test get top",
@@ -495,7 +495,7 @@
       "hit_at_3": true,
       "snippet_tokens": 163,
       "file_tokens": 795,
-      "reduction": 0.7949685534591195
+      "reduction": 0.795
     },
     {
       "query": "read context",
@@ -504,7 +504,7 @@
       "hit_at_3": true,
       "snippet_tokens": 318,
       "file_tokens": 13162,
-      "reduction": 0.975839538064124
+      "reduction": 0.9758
     },
     {
       "query": "console dimensions",
@@ -513,7 +513,7 @@
       "hit_at_3": true,
       "snippet_tokens": 16792,
       "file_tokens": 21052,
-      "reduction": 0.20235607068212047
+      "reduction": 0.2024
     },
     {
       "query": "test ansi theme",
@@ -522,7 +522,7 @@
       "hit_at_3": true,
       "snippet_tokens": 670,
       "file_tokens": 22429,
-      "reduction": 0.9701279593383566
+      "reduction": 0.9701
     },
     {
       "query": "test print text multiple",
@@ -531,7 +531,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9614,
       "file_tokens": 10838,
-      "reduction": 0.1129359660453958
+      "reduction": 0.1129
     },
     {
       "query": "download",
@@ -540,7 +540,7 @@
       "hit_at_3": true,
       "snippet_tokens": 581,
       "file_tokens": 537,
-      "reduction": -0.08193668528864051
+      "reduction": -0.0819
     },
     {
       "query": "enter",
@@ -549,7 +549,7 @@
       "hit_at_3": true,
       "snippet_tokens": 66,
       "file_tokens": 21052,
-      "reduction": 0.9968649059471785
+      "reduction": 0.9969
     },
     {
       "query": "test finished",
@@ -558,7 +558,7 @@
       "hit_at_3": true,
       "snippet_tokens": 124,
       "file_tokens": 8887,
-      "reduction": 0.9860470349949364
+      "reduction": 0.986
     },
     {
       "query": "test wrap long word preceeded by word of full line length",
@@ -567,7 +567,7 @@
       "hit_at_3": true,
       "snippet_tokens": 623,
       "file_tokens": 8790,
-      "reduction": 0.9291240045506257
+      "reduction": 0.9291
     },
     {
       "query": "cell",
@@ -576,7 +576,7 @@
       "hit_at_3": true,
       "snippet_tokens": 219,
       "file_tokens": 8409,
-      "reduction": 0.9739564752051374
+      "reduction": 0.974
     },
     {
       "query": "d2",
@@ -585,7 +585,7 @@
       "hit_at_3": true,
       "snippet_tokens": 20,
       "file_tokens": 5630,
-      "reduction": 0.9964476021314387
+      "reduction": 0.9964
     },
     {
       "query": "test stylize before",
@@ -594,7 +594,7 @@
       "hit_at_3": true,
       "snippet_tokens": 360,
       "file_tokens": 8790,
-      "reduction": 0.9590443686006827
+      "reduction": 0.959
     },
     {
       "query": "get time",
@@ -603,7 +603,7 @@
       "hit_at_3": false,
       "snippet_tokens": 186,
       "file_tokens": 428,
-      "reduction": 0.5654205607476636
+      "reduction": 0.5654
     },
     {
       "query": "render",
@@ -612,7 +612,7 @@
       "hit_at_3": false,
       "snippet_tokens": 677,
       "file_tokens": 1834,
-      "reduction": 0.6308615049073064
+      "reduction": 0.6309
     },
     {
       "query": "not callable",
@@ -621,7 +621,7 @@
       "hit_at_3": true,
       "snippet_tokens": 184,
       "file_tokens": 4737,
-      "reduction": 0.9611568503272113
+      "reduction": 0.9612
     },
     {
       "query": "syntax wrapping suite",
@@ -630,7 +630,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5054,
       "file_tokens": 1590,
-      "reduction": -2.178616352201258
+      "reduction": -2.1786
     },
     {
       "query": "test highlight json no indent",
@@ -639,7 +639,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1080,
       "file_tokens": 4463,
-      "reduction": 0.7580103069684069
+      "reduction": 0.758
     },
     {
       "query": "hide cursor",
@@ -648,7 +648,7 @@
       "hit_at_3": true,
       "snippet_tokens": 220,
       "file_tokens": 5127,
-      "reduction": 0.9570899161302906
+      "reduction": 0.9571
     },
     {
       "query": "test console width",
@@ -657,7 +657,7 @@
       "hit_at_3": true,
       "snippet_tokens": 16881,
       "file_tokens": 8790,
-      "reduction": -0.9204778156996587
+      "reduction": -0.9205
     },
     {
       "query": "test print exception locals",
@@ -666,7 +666,7 @@
       "hit_at_3": true,
       "snippet_tokens": 477,
       "file_tokens": 2588,
-      "reduction": 0.8156877897990726
+      "reduction": 0.8157
     },
     {
       "query": "rich measure",
@@ -675,7 +675,7 @@
       "hit_at_3": false,
       "snippet_tokens": 241,
       "file_tokens": 1048,
-      "reduction": 0.7700381679389313
+      "reduction": 0.77
     },
     {
       "query": "get braces for defaultdict",
@@ -684,7 +684,7 @@
       "hit_at_3": true,
       "snippet_tokens": 465,
       "file_tokens": 7641,
-      "reduction": 0.939144091087554
+      "reduction": 0.9391
     },
     {
       "query": "test open text mode",
@@ -693,7 +693,7 @@
       "hit_at_3": true,
       "snippet_tokens": 9634,
       "file_tokens": 8887,
-      "reduction": -0.08405536176437489
+      "reduction": -0.0841
     },
     {
       "query": "region",
@@ -702,7 +702,7 @@
       "hit_at_3": true,
       "snippet_tokens": 293,
       "file_tokens": 42,
-      "reduction": -5.976190476190476
+      "reduction": -5.9762
     },
     {
       "query": "example",
@@ -711,7 +711,7 @@
       "hit_at_3": true,
       "snippet_tokens": 55,
       "file_tokens": 5630,
-      "reduction": 0.9902309058614565
+      "reduction": 0.9902
     },
     {
       "query": "test traceback console theme applies",
@@ -720,7 +720,7 @@
       "hit_at_3": true,
       "snippet_tokens": 22029,
       "file_tokens": 2588,
-      "reduction": -7.511978361669243
+      "reduction": -7.512
     },
     {
       "query": "console options",
@@ -729,7 +729,7 @@
       "hit_at_3": true,
       "snippet_tokens": 17795,
       "file_tokens": 21052,
-      "reduction": 0.15471214136424094
+      "reduction": 0.1547
     },
     {
       "query": "table element",
@@ -738,7 +738,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6845,
       "file_tokens": 5564,
-      "reduction": -0.23023005032350818
+      "reduction": -0.2302
     },
     {
       "query": "test export svg specified unique id",
@@ -747,7 +747,7 @@
       "hit_at_3": true,
       "snippet_tokens": 253,
       "file_tokens": 10838,
-      "reduction": 0.9766562096327736
+      "reduction": 0.9767
     },
     {
       "query": "render",
@@ -756,7 +756,7 @@
       "hit_at_3": false,
       "snippet_tokens": 677,
       "file_tokens": 1766,
-      "reduction": 0.616647791619479
+      "reduction": 0.6166
     },
     {
       "query": "rich console",
@@ -765,7 +765,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16806,
       "file_tokens": 2268,
-      "reduction": -6.41005291005291
+      "reduction": -6.4101
     },
     {
       "query": "test get style for token",
@@ -774,7 +774,7 @@
       "hit_at_3": true,
       "snippet_tokens": 346,
       "file_tokens": 22429,
-      "reduction": 0.9845735431807036
+      "reduction": 0.9846
     },
     {
       "query": "file proxy",
@@ -783,7 +783,7 @@
       "hit_at_3": true,
       "snippet_tokens": 462,
       "file_tokens": 397,
-      "reduction": -0.16372795969773302
+      "reduction": -0.1637
     },
     {
       "query": "test get number styles",
@@ -792,7 +792,7 @@
       "hit_at_3": true,
       "snippet_tokens": 363,
       "file_tokens": 22429,
-      "reduction": 0.9838155958803335
+      "reduction": 0.9838
     },
     {
       "query": "test kitty terminal",
@@ -801,7 +801,7 @@
       "hit_at_3": true,
       "snippet_tokens": 266,
       "file_tokens": 10838,
-      "reduction": 0.9754567263332719
+      "reduction": 0.9755
     },
     {
       "query": "iter syntax lines",
@@ -810,7 +810,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5853,
       "file_tokens": 7344,
-      "reduction": 0.2030228758169934
+      "reduction": 0.203
     },
     {
       "query": "exit buffer",
@@ -819,7 +819,7 @@
       "hit_at_3": true,
       "snippet_tokens": 104,
       "file_tokens": 21052,
-      "reduction": 0.9950598517955539
+      "reduction": 0.9951
     },
     {
       "query": "init",
@@ -828,7 +828,7 @@
       "hit_at_3": false,
       "snippet_tokens": 301,
       "file_tokens": 21052,
-      "reduction": 0.9857020710621318
+      "reduction": 0.9857
     },
     {
       "query": "get input",
@@ -837,7 +837,7 @@
       "hit_at_3": true,
       "snippet_tokens": 451,
       "file_tokens": 2625,
-      "reduction": 0.8281904761904761
+      "reduction": 0.8282
     },
     {
       "query": "test recursive exception",
@@ -846,7 +846,7 @@
       "hit_at_3": true,
       "snippet_tokens": 329,
       "file_tokens": 2588,
-      "reduction": 0.8728748068006182
+      "reduction": 0.8729
     },
     {
       "query": "test align top",
@@ -855,7 +855,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1751,
       "file_tokens": 1187,
-      "reduction": -0.4751474304970513
+      "reduction": -0.4751
     },
     {
       "query": "erase line",
@@ -864,7 +864,7 @@
       "hit_at_3": true,
       "snippet_tokens": 215,
       "file_tokens": 5127,
-      "reduction": 0.9580651453091477
+      "reduction": 0.9581
     },
     {
       "query": "render str",
@@ -873,7 +873,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1163,
       "file_tokens": 21052,
-      "reduction": 0.9447558426752802
+      "reduction": 0.9448
     },
     {
       "query": "exit",
@@ -882,7 +882,7 @@
       "hit_at_3": true,
       "snippet_tokens": 142,
       "file_tokens": 13162,
-      "reduction": 0.9892113660537912
+      "reduction": 0.9892
     },
     {
       "query": "test print json with default ensure ascii",
@@ -891,7 +891,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1187,
       "file_tokens": 10838,
-      "reduction": 0.8904779479608784
+      "reduction": 0.8905
     },
     {
       "query": "init",
@@ -900,7 +900,7 @@
       "hit_at_3": false,
       "snippet_tokens": 301,
       "file_tokens": 13162,
-      "reduction": 0.9771311350858533
+      "reduction": 0.9771
     },
     {
       "query": "foo",
@@ -909,7 +909,7 @@
       "hit_at_3": false,
       "snippet_tokens": 232,
       "file_tokens": 5630,
-      "reduction": 0.9587921847246892
+      "reduction": 0.9588
     }
   ],
   "commit": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f"

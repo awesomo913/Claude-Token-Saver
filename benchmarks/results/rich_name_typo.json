@@ -8,8 +8,8 @@
   "tokenizer": "tiktoken cl100k_base (approximates Claude)",
   "hit_at_1": 0.2,
   "hit_at_3": 0.47,
-  "mean_reduction": 0.42476962047573963,
-  "median_reduction": 0.888773204524617,
+  "mean_reduction": 0.4248,
+  "median_reduction": 0.8888,
   "rows": [
     {
       "query": "test rneder simple",
@@ -18,7 +18,7 @@
       "hit_at_3": true,
       "snippet_tokens": 239,
       "file_tokens": 8790,
-      "reduction": 0.9728100113765643
+      "reduction": 0.9728
     },
     {
       "query": "get backgorund style",
@@ -27,7 +27,7 @@
       "hit_at_3": false,
       "snippet_tokens": 6225,
       "file_tokens": 7522,
-      "reduction": 0.17242754586546127
+      "reduction": 0.1724
     },
     {
       "query": "test rich prnit",
@@ -45,7 +45,7 @@
       "hit_at_3": true,
       "snippet_tokens": 260,
       "file_tokens": 3358,
-      "reduction": 0.9225729600952948
+      "reduction": 0.9226
     },
     {
       "query": "form ansi",
@@ -54,7 +54,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1064,
       "file_tokens": 10431,
-      "reduction": 0.8979963570127505
+      "reduction": 0.898
     },
     {
       "query": "rich meausre",
@@ -63,7 +63,7 @@
       "hit_at_3": false,
       "snippet_tokens": 228,
       "file_tokens": 791,
-      "reduction": 0.7117572692793932
+      "reduction": 0.7118
     },
     {
       "query": "track therad",
@@ -72,7 +72,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1331,
       "file_tokens": 13162,
-      "reduction": 0.8988755508281416
+      "reduction": 0.8989
     },
     {
       "query": "test ailgn no pad",
@@ -81,7 +81,7 @@
       "hit_at_3": true,
       "snippet_tokens": 296,
       "file_tokens": 1187,
-      "reduction": 0.7506318449873631
+      "reduction": 0.7506
     },
     {
       "query": "from paarm",
@@ -90,7 +90,7 @@
       "hit_at_3": true,
       "snippet_tokens": 363,
       "file_tokens": 5127,
-      "reduction": 0.9291983616149795
+      "reduction": 0.9292
     },
     {
       "query": "padidng",
@@ -99,7 +99,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1277,
       "file_tokens": 8409,
-      "reduction": 0.8481388987989059
+      "reduction": 0.8481
     },
     {
       "query": "test spniner markup",
@@ -108,7 +108,7 @@
       "hit_at_3": false,
       "snippet_tokens": 347,
       "file_tokens": 428,
-      "reduction": 0.18925233644859818
+      "reduction": 0.1893
     },
     {
       "query": "test pad rihgt",
@@ -117,7 +117,7 @@
       "hit_at_3": false,
       "snippet_tokens": 355,
       "file_tokens": 8790,
-      "reduction": 0.959613196814562
+      "reduction": 0.9596
     },
     {
       "query": "oepn",
@@ -135,7 +135,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1078,
       "file_tokens": 1239,
-      "reduction": 0.12994350282485878
+      "reduction": 0.1299
     },
     {
       "query": "sotp",
@@ -153,7 +153,7 @@
       "hit_at_3": true,
       "snippet_tokens": 631,
       "file_tokens": 10838,
-      "reduction": 0.9417789260011072
+      "reduction": 0.9418
     },
     {
       "query": "test ersae end of line",
@@ -162,7 +162,7 @@
       "hit_at_3": false,
       "snippet_tokens": 252,
       "file_tokens": 3358,
-      "reduction": 0.9249553305539011
+      "reduction": 0.925
     },
     {
       "query": "levae style",
@@ -171,7 +171,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6086,
       "file_tokens": 5564,
-      "reduction": -0.09381739755571528
+      "reduction": -0.0938
     },
     {
       "query": "rpelace link ids",
@@ -180,7 +180,7 @@
       "hit_at_3": true,
       "snippet_tokens": 154,
       "file_tokens": 163,
-      "reduction": 0.05521472392638038
+      "reduction": 0.0552
     },
     {
       "query": "iint",
@@ -198,7 +198,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16970,
       "file_tokens": 13162,
-      "reduction": -0.2893177328673453
+      "reduction": -0.2893
     },
     {
       "query": "relpace",
@@ -216,7 +216,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1004,
       "file_tokens": 1046,
-      "reduction": 0.040152963671128084
+      "reduction": 0.0402
     },
     {
       "query": "end cpature",
@@ -225,7 +225,7 @@
       "hit_at_3": true,
       "snippet_tokens": 336,
       "file_tokens": 21052,
-      "reduction": 0.9840395211856355
+      "reduction": 0.984
     },
     {
       "query": "test inspect integer with methods ptyhon38 and python39",
@@ -234,7 +234,7 @@
       "hit_at_3": true,
       "snippet_tokens": 2199,
       "file_tokens": 4737,
-      "reduction": 0.5357821405953135
+      "reduction": 0.5358
     },
     {
       "query": "test pytohn render simple indent guides",
@@ -243,7 +243,7 @@
       "hit_at_3": true,
       "snippet_tokens": 927,
       "file_tokens": 22429,
-      "reduction": 0.958669579562174
+      "reduction": 0.9587
     },
     {
       "query": "check lentgh",
@@ -252,7 +252,7 @@
       "hit_at_3": true,
       "snippet_tokens": 289,
       "file_tokens": 7641,
-      "reduction": 0.9621777254286088
+      "reduction": 0.9622
     },
     {
       "query": "test non printalbe",
@@ -261,7 +261,7 @@
       "hit_at_3": true,
       "snippet_tokens": 243,
       "file_tokens": 2499,
-      "reduction": 0.9027611044417767
+      "reduction": 0.9028
     },
     {
       "query": "bar",
@@ -270,7 +270,7 @@
       "hit_at_3": false,
       "snippet_tokens": 708,
       "file_tokens": 5630,
-      "reduction": 0.8742451154529307
+      "reduction": 0.8742
     },
     {
       "query": "test redner table",
@@ -279,7 +279,7 @@
       "hit_at_3": false,
       "snippet_tokens": 6939,
       "file_tokens": 6387,
-      "reduction": -0.08642555190230161
+      "reduction": -0.0864
     },
     {
       "query": "test renedr",
@@ -288,7 +288,7 @@
       "hit_at_3": false,
       "snippet_tokens": 403,
       "file_tokens": 259,
-      "reduction": -0.555984555984556
+      "reduction": -0.556
     },
     {
       "query": "test conrtol cursor move to",
@@ -297,7 +297,7 @@
       "hit_at_3": false,
       "snippet_tokens": 320,
       "file_tokens": 915,
-      "reduction": 0.6502732240437159
+      "reduction": 0.6503
     },
     {
       "query": "repr highilghter",
@@ -306,7 +306,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1004,
       "file_tokens": 3469,
-      "reduction": 0.7105794176996252
+      "reduction": 0.7106
     },
     {
       "query": "prgoress bar",
@@ -315,7 +315,7 @@
       "hit_at_3": false,
       "snippet_tokens": 708,
       "file_tokens": 1827,
-      "reduction": 0.6124794745484401
+      "reduction": 0.6125
     },
     {
       "query": "optinos",
@@ -324,7 +324,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1284,
       "file_tokens": 21052,
-      "reduction": 0.9390081702451074
+      "reduction": 0.939
     },
     {
       "query": "tset open",
@@ -333,7 +333,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1746,
       "file_tokens": 8887,
-      "reduction": 0.8035332508157984
+      "reduction": 0.8035
     },
     {
       "query": "update dimesnions",
@@ -342,7 +342,7 @@
       "hit_at_3": false,
       "snippet_tokens": 522,
       "file_tokens": 21052,
-      "reduction": 0.9752042561276838
+      "reduction": 0.9752
     },
     {
       "query": "test set tilte",
@@ -351,7 +351,7 @@
       "hit_at_3": false,
       "snippet_tokens": 440,
       "file_tokens": 3358,
-      "reduction": 0.8689696247766527
+      "reduction": 0.869
     },
     {
       "query": "test get style at offest",
@@ -360,7 +360,7 @@
       "hit_at_3": false,
       "snippet_tokens": 6002,
       "file_tokens": 8790,
-      "reduction": 0.3171786120591581
+      "reduction": 0.3172
     },
     {
       "query": "test referecne cycle container",
@@ -369,7 +369,7 @@
       "hit_at_3": true,
       "snippet_tokens": 314,
       "file_tokens": 5630,
-      "reduction": 0.9442273534635879
+      "reduction": 0.9442
     },
     {
       "query": "atuo rich repr",
@@ -378,7 +378,7 @@
       "hit_at_3": true,
       "snippet_tokens": 239,
       "file_tokens": 983,
-      "reduction": 0.7568667344862665
+      "reduction": 0.7569
     },
     {
       "query": "clal",
@@ -387,7 +387,7 @@
       "hit_at_3": false,
       "snippet_tokens": 361,
       "file_tokens": 700,
-      "reduction": 0.4842857142857143
+      "reduction": 0.4843
     },
     {
       "query": "test input paswsord",
@@ -396,7 +396,7 @@
       "hit_at_3": true,
       "snippet_tokens": 467,
       "file_tokens": 10838,
-      "reduction": 0.9569108691640524
+      "reduction": 0.9569
     },
     {
       "query": "wdith",
@@ -414,7 +414,7 @@
       "hit_at_3": false,
       "snippet_tokens": 228,
       "file_tokens": 959,
-      "reduction": 0.7622523461939521
+      "reduction": 0.7623
     },
     {
       "query": "pad",
@@ -423,7 +423,7 @@
       "hit_at_3": true,
       "snippet_tokens": 398,
       "file_tokens": 10431,
-      "reduction": 0.9618445019652957
+      "reduction": 0.9618
     },
     {
       "query": "float propmt",
@@ -432,7 +432,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1944,
       "file_tokens": 2625,
-      "reduction": 0.25942857142857145
+      "reduction": 0.2594
     },
     {
       "query": "test highlihgt json string only",
@@ -441,7 +441,7 @@
       "hit_at_3": true,
       "snippet_tokens": 977,
       "file_tokens": 4463,
-      "reduction": 0.7810889536186422
+      "reduction": 0.7811
     },
     {
       "query": "test resotre cursor",
@@ -450,7 +450,7 @@
       "hit_at_3": true,
       "snippet_tokens": 267,
       "file_tokens": 355,
-      "reduction": 0.24788732394366197
+      "reduction": 0.2479
     },
     {
       "query": "on cihld close",
@@ -459,7 +459,7 @@
       "hit_at_3": true,
       "snippet_tokens": 399,
       "file_tokens": 5564,
-      "reduction": 0.9282890007189073
+      "reduction": 0.9283
     },
     {
       "query": "tset log",
@@ -468,7 +468,7 @@
       "hit_at_3": false,
       "snippet_tokens": 1739,
       "file_tokens": 10838,
-      "reduction": 0.8395460417051117
+      "reduction": 0.8395
     },
     {
       "query": "ietr text",
@@ -477,7 +477,7 @@
       "hit_at_3": false,
       "snippet_tokens": 9978,
       "file_tokens": 10431,
-      "reduction": 0.043428242737992506
+      "reduction": 0.0434
     },
     {
       "query": "test no exceptoin",
@@ -486,7 +486,7 @@
       "hit_at_3": false,
       "snippet_tokens": 295,
       "file_tokens": 2588,
-      "reduction": 0.8860123647604328
+      "reduction": 0.886
     },
     {
       "query": "tset get top",
@@ -495,7 +495,7 @@
       "hit_at_3": false,
       "snippet_tokens": 512,
       "file_tokens": 795,
-      "reduction": 0.35597484276729563
+      "reduction": 0.356
     },
     {
       "query": "read cnotext",
@@ -504,7 +504,7 @@
       "hit_at_3": false,
       "snippet_tokens": 205,
       "file_tokens": 13162,
-      "reduction": 0.9844248594438535
+      "reduction": 0.9844
     },
     {
       "query": "console dimensoins",
@@ -513,7 +513,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16764,
       "file_tokens": 21052,
-      "reduction": 0.20368611058331754
+      "reduction": 0.2037
     },
     {
       "query": "test ansi tehme",
@@ -522,7 +522,7 @@
       "hit_at_3": true,
       "snippet_tokens": 262,
       "file_tokens": 22429,
-      "reduction": 0.988318694547238
+      "reduction": 0.9883
     },
     {
       "query": "test print text mulitple",
@@ -531,7 +531,7 @@
       "hit_at_3": false,
       "snippet_tokens": 9756,
       "file_tokens": 10838,
-      "reduction": 0.09983391769699201
+      "reduction": 0.0998
     },
     {
       "query": "donwload",
@@ -540,7 +540,7 @@
       "hit_at_3": true,
       "snippet_tokens": 656,
       "file_tokens": 537,
-      "reduction": -0.22160148975791438
+      "reduction": -0.2216
     },
     {
       "query": "enetr",
@@ -558,7 +558,7 @@
       "hit_at_3": false,
       "snippet_tokens": 649,
       "file_tokens": 8887,
-      "reduction": 0.9269719815460785
+      "reduction": 0.927
     },
     {
       "query": "test wrap long word perceeded by word of full line length",
@@ -567,7 +567,7 @@
       "hit_at_3": true,
       "snippet_tokens": 623,
       "file_tokens": 8790,
-      "reduction": 0.9291240045506257
+      "reduction": 0.9291
     },
     {
       "query": "clel",
@@ -576,7 +576,7 @@
       "hit_at_3": false,
       "snippet_tokens": 206,
       "file_tokens": 8409,
-      "reduction": 0.9755024378641931
+      "reduction": 0.9755
     },
     {
       "query": "d2",
@@ -585,7 +585,7 @@
       "hit_at_3": true,
       "snippet_tokens": 20,
       "file_tokens": 5630,
-      "reduction": 0.9964476021314387
+      "reduction": 0.9964
     },
     {
       "query": "test stlyize before",
@@ -594,7 +594,7 @@
       "hit_at_3": true,
       "snippet_tokens": 272,
       "file_tokens": 8790,
-      "reduction": 0.9690557451649602
+      "reduction": 0.9691
     },
     {
       "query": "get tmie",
@@ -603,7 +603,7 @@
       "hit_at_3": false,
       "snippet_tokens": 512,
       "file_tokens": 428,
-      "reduction": -0.19626168224299056
+      "reduction": -0.1963
     },
     {
       "query": "rneder",
@@ -612,7 +612,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16970,
       "file_tokens": 1834,
-      "reduction": -8.25299890948746
+      "reduction": -8.253
     },
     {
       "query": "not callalbe",
@@ -621,7 +621,7 @@
       "hit_at_3": true,
       "snippet_tokens": 120,
       "file_tokens": 4737,
-      "reduction": 0.9746675110829639
+      "reduction": 0.9747
     },
     {
       "query": "syntax wrappnig suite",
@@ -630,7 +630,7 @@
       "hit_at_3": true,
       "snippet_tokens": 5054,
       "file_tokens": 1590,
-      "reduction": -2.178616352201258
+      "reduction": -2.1786
     },
     {
       "query": "test highlgiht json no indent",
@@ -639,7 +639,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1080,
       "file_tokens": 4463,
-      "reduction": 0.7580103069684069
+      "reduction": 0.758
     },
     {
       "query": "hide curosr",
@@ -648,7 +648,7 @@
       "hit_at_3": true,
       "snippet_tokens": 220,
       "file_tokens": 5127,
-      "reduction": 0.9570899161302906
+      "reduction": 0.9571
     },
     {
       "query": "test cnosole width",
@@ -657,7 +657,7 @@
       "hit_at_3": false,
       "snippet_tokens": 165,
       "file_tokens": 8790,
-      "reduction": 0.9812286689419796
+      "reduction": 0.9812
     },
     {
       "query": "test print ecxeption locals",
@@ -666,7 +666,7 @@
       "hit_at_3": false,
       "snippet_tokens": 326,
       "file_tokens": 2588,
-      "reduction": 0.8740340030911902
+      "reduction": 0.874
     },
     {
       "query": "rich maesure",
@@ -675,7 +675,7 @@
       "hit_at_3": false,
       "snippet_tokens": 228,
       "file_tokens": 1048,
-      "reduction": 0.7824427480916031
+      "reduction": 0.7824
     },
     {
       "query": "get braces for defalutdict",
@@ -684,7 +684,7 @@
       "hit_at_3": false,
       "snippet_tokens": 512,
       "file_tokens": 7641,
-      "reduction": 0.9329930637351131
+      "reduction": 0.933
     },
     {
       "query": "tset open text mode",
@@ -693,7 +693,7 @@
       "hit_at_3": false,
       "snippet_tokens": 11015,
       "file_tokens": 8887,
-      "reduction": -0.23945088331270403
+      "reduction": -0.2395
     },
     {
       "query": "reigon",
@@ -720,7 +720,7 @@
       "hit_at_3": true,
       "snippet_tokens": 17436,
       "file_tokens": 2588,
-      "reduction": -5.7372488408037094
+      "reduction": -5.7372
     },
     {
       "query": "cnosole options",
@@ -729,7 +729,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1284,
       "file_tokens": 21052,
-      "reduction": 0.9390081702451074
+      "reduction": 0.939
     },
     {
       "query": "table eelment",
@@ -738,7 +738,7 @@
       "hit_at_3": true,
       "snippet_tokens": 6845,
       "file_tokens": 5564,
-      "reduction": -0.23023005032350818
+      "reduction": -0.2302
     },
     {
       "query": "test export svg speciifed unique id",
@@ -747,7 +747,7 @@
       "hit_at_3": true,
       "snippet_tokens": 253,
       "file_tokens": 10838,
-      "reduction": 0.9766562096327736
+      "reduction": 0.9767
     },
     {
       "query": "rneder",
@@ -756,7 +756,7 @@
       "hit_at_3": false,
       "snippet_tokens": 16970,
       "file_tokens": 1766,
-      "reduction": -8.609286523216308
+      "reduction": -8.6093
     },
     {
       "query": "rich cosnole",
@@ -765,7 +765,7 @@
       "hit_at_3": false,
       "snippet_tokens": 156,
       "file_tokens": 2268,
-      "reduction": 0.9312169312169312
+      "reduction": 0.9312
     },
     {
       "query": "test get sytle for token",
@@ -774,7 +774,7 @@
       "hit_at_3": false,
       "snippet_tokens": 373,
       "file_tokens": 22429,
-      "reduction": 0.9833697445271746
+      "reduction": 0.9834
     },
     {
       "query": "file porxy",
@@ -783,7 +783,7 @@
       "hit_at_3": true,
       "snippet_tokens": 462,
       "file_tokens": 397,
-      "reduction": -0.16372795969773302
+      "reduction": -0.1637
     },
     {
       "query": "test get nubmer styles",
@@ -792,7 +792,7 @@
       "hit_at_3": false,
       "snippet_tokens": 540,
       "file_tokens": 22429,
-      "reduction": 0.9759240269294217
+      "reduction": 0.9759
     },
     {
       "query": "test kitty temrinal",
@@ -801,7 +801,7 @@
       "hit_at_3": true,
       "snippet_tokens": 266,
       "file_tokens": 10838,
-      "reduction": 0.9754567263332719
+      "reduction": 0.9755
     },
     {
       "query": "iter synatx lines",
@@ -810,7 +810,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1217,
       "file_tokens": 7344,
-      "reduction": 0.8342864923747276
+      "reduction": 0.8343
     },
     {
       "query": "exit bfufer",
@@ -819,7 +819,7 @@
       "hit_at_3": true,
       "snippet_tokens": 125,
       "file_tokens": 21052,
-      "reduction": 0.994062321869656
+      "reduction": 0.9941
     },
     {
       "query": "iint",
@@ -837,7 +837,7 @@
       "hit_at_3": false,
       "snippet_tokens": 512,
       "file_tokens": 2625,
-      "reduction": 0.804952380952381
+      "reduction": 0.805
     },
     {
       "query": "test recurisve exception",
@@ -846,7 +846,7 @@
       "hit_at_3": true,
       "snippet_tokens": 329,
       "file_tokens": 2588,
-      "reduction": 0.8728748068006182
+      "reduction": 0.8729
     },
     {
       "query": "test ailgn top",
@@ -855,7 +855,7 @@
       "hit_at_3": true,
       "snippet_tokens": 178,
       "file_tokens": 1187,
-      "reduction": 0.8500421229991575
+      "reduction": 0.85
     },
     {
       "query": "ersae line",
@@ -864,7 +864,7 @@
       "hit_at_3": false,
       "snippet_tokens": 579,
       "file_tokens": 5127,
-      "reduction": 0.8870684610883558
+      "reduction": 0.8871
     },
     {
       "query": "rneder str",
@@ -873,7 +873,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1039,
       "file_tokens": 21052,
-      "reduction": 0.9506460193805815
+      "reduction": 0.9506
     },
     {
       "query": "eixt",
@@ -891,7 +891,7 @@
       "hit_at_3": true,
       "snippet_tokens": 1187,
       "file_tokens": 10838,
-      "reduction": 0.8904779479608784
+      "reduction": 0.8905
     },
     {
       "query": "iint",
@@ -909,7 +909,7 @@
       "hit_at_3": false,
       "snippet_tokens": 232,
       "file_tokens": 5630,
-      "reduction": 0.9587921847246892
+      "reduction": 0.9588
     }
   ],
   "commit": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f"
