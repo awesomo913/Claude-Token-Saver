@@ -27,7 +27,8 @@ def _get_encoder():
         _encoder = tiktoken.get_encoding("cl100k_base")
         logger.debug("tiktoken loaded (cl100k_base)")
     except Exception as e:
-        logger.debug("tiktoken not available, using heuristic: %s", e)
+        # Warn once: every token count after this is an estimate.
+        logger.warning("tiktoken unavailable (%s); token counts are approximate", e)
         _encoder = None
     return _encoder
 

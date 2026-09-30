@@ -220,11 +220,13 @@ class ClaudeContextManager:
 
         manifest.save()
 
-        # Save source snapshot for next delta check
+        # Save source snapshot for next delta check. Re-scan AFTER writing:
+        # prep itself just rewrote CLAUDE.md, and a pre-write snapshot made the
+        # very next prep see that as a source change and redo everything.
         import json
         last_snapshot_path.parent.mkdir(parents=True, exist_ok=True)
         last_snapshot_path.write_text(
-            json.dumps(current_mtimes, ensure_ascii=False),
+            json.dumps(scan_project_fast_mtimes(project_path, self.config), ensure_ascii=False),
             encoding="utf-8",
         )
 
