@@ -1,5 +1,5 @@
 # Claude Token Saver — Tutorial
-**Last updated:** 2026-09-30 (version 4.5.0)
+**Last updated:** 2026-09-30 (version 5.0.0)
 
 ---
 
@@ -153,7 +153,7 @@ Without `--yes` it asks for confirmation first.
 
 ## 6. Changelog (user-facing)
 
-### 2026-09-30 — v4.5.0
+### 2026-09-30 — v5.0.0
 - Added: CLI-first packaging — installing the package now gives you the `token-saver` command directly (`pipx install git+https://github.com/awesomo913/Claude-Token-Saver.git`).
 - Added: `token-saver search` command — find and print matching functions/classes from the command line, with `--source` to print the code.
 - Fixed: search ranking now rewards matching a symbol's *whole* name, not just one word of it — `get_environ_proxies` now outranks `get` for a query like "get environ proxies".

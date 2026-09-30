@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "claude-token-saver"
-version = "4.5.0"
+version = "5.0.0"
 description = "Pre-stage small, relevant code snippets for Claude Code so it reads blocks instead of whole files."
 readme = "README.md"
 requires-python = ">=3.10"

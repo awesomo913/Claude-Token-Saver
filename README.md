@@ -136,7 +136,7 @@ Source: [benchmarks/RESULTS.md](benchmarks/RESULTS.md)
 **Read these honestly:**
 
 - **Search by name works well** (right block in the top 3 for 81–97% of
-  queries). Before the ranking fix in v4.5.0 it put the right block first only
+  queries). Before the ranking fix in v5.0.0 it put the right block first only
   19–38% of the time.
 - **Plain-English and typo search are the weak spots.** Improving them is the
   top item on the roadmap.

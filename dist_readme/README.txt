@@ -79,4 +79,4 @@ TROUBLESHOOTING
                           (right-click exe -> Properties -> Unblock)
 
 LICENSE: MIT
-VERSION: 4.5.0
+VERSION: 5.0.0

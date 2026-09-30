@@ -1,6 +1,6 @@
 # Changelog
 
-## 4.5.0 — 2026-09-30
+## 5.0.0 — 2026-09-30
 
 **New**
 - `pip install` from GitHub gives a `token-saver` command that runs on Windows,

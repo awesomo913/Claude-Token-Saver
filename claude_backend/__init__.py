@@ -13,7 +13,7 @@ Usage:
     python -m claude_backend clean <project_path>
 """
 
-__version__ = "4.5.0"
+__version__ = "5.0.0"
 __app_name__ = "Claude Token Saver"
 
 __all__ = ["backend", "config", "types"]
