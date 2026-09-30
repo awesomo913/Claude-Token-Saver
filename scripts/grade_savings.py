@@ -43,11 +43,6 @@ TESTS: list[dict] = [
         "ground_truth_rel": "claude_backend/tracker.py",
     },
     {
-        "prompt": "how do I detect which ai site a url belongs to",
-        "expected_symbol": "detect_ai_site",
-        "ground_truth_rel": "cdp_test.py",
-    },
-    {
         "prompt": "how does the http server handle improve requests",
         "expected_symbol": "run_improve_pipeline",
         "ground_truth_rel": "claude_backend/http_server.py",

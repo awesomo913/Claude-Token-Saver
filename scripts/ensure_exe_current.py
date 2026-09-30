@@ -48,16 +48,9 @@ SHIPPED = DEPLOY_DIR / "ClaudeTokenSaver.exe"
 # excluded so editing the hook itself doesn't trigger a rebuild loop.
 SRC_GLOBS: tuple[str, ...] = (
     "claude_backend/**/*.py",
-    "ai/**/*.py",
-    "classifier/**/*.py",
-    "extension_native_bridge/**/*.py",
     "extensions/**/*.py",
-    "gemini_coder/**/*.py",
-    "gemini_coder_web/**/*.py",
-    "ui/**/*.py",
     "launch_token_saver.py",
     "launch_tray.py",
-    "broadcast.py",
     "patch_upstream.py",
     "build_exe.py",
     "requirements.txt",
