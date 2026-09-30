@@ -19,6 +19,15 @@ That function is **69 tokens**. The file it lives in, `utils.py`, is
 **8,618 tokens** (1,155 lines). If Claude opens the file to find it, you pay
 for all of them.
 
+## TL;DR
+
+- `pipx install git+https://github.com/awesomo913/Claude-Token-Saver.git`
+- `token-saver search . "what you need" --source` returns just the matching
+  functions/classes, with token counts, ready to paste into Claude.
+- Runs locally on Windows, macOS and Linux. Python, JavaScript and TypeScript.
+- Benchmarked on requests, flask and rich; every number is reproducible with
+  one command ([results](benchmarks/RESULTS.md)).
+
 ## Why
 
 Claude Code often reads an entire file to use one function in it. On a big

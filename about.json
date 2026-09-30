@@ -1,0 +1,19 @@
+{
+  "name": "Claude Token Saver",
+  "description": "Search a codebase in plain words and hand Claude just the functions you need, not whole files. Command-line tool for Windows, macOS and Linux, plus an optional Windows desktop app.",
+  "type": "SoftwareApplication",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": ["Windows", "macOS", "Linux"],
+  "programmingLanguage": "Python",
+  "version": "4.5.0",
+  "license": "MIT",
+  "install": "pipx install git+https://github.com/awesomo913/Claude-Token-Saver.git",
+  "repository": "https://github.com/awesomo913/Claude-Token-Saver",
+  "benchmark": "https://github.com/awesomo913/Claude-Token-Saver/blob/main/benchmarks/RESULTS.md",
+  "author": {
+    "name": "Revolutionary Designs",
+    "url": "https://revolutionarydesigns.io",
+    "github": "awesomo913"
+  },
+  "official_anthropic_product": false
+}

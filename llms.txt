@@ -1,0 +1,24 @@
+# Claude Token Saver
+
+> Open-source command-line tool that indexes a codebase's functions and classes locally and lets you (or Claude Code) search them in plain words, so Claude reads only the block it needs instead of whole files.
+
+- Install: `pipx install git+https://github.com/awesomo913/Claude-Token-Saver.git`
+- Main commands: `token-saver search <project> "<words>" [--source]`, `token-saver bootstrap <project>`, `token-saver prep <project>`, `token-saver clean <project> --yes`
+- Platforms: Windows, macOS, Linux; Python 3.10+; one dependency (tiktoken)
+- Languages indexed: Python, JavaScript, TypeScript
+- Privacy: runs locally; code is never uploaded
+- License: MIT
+- Not an official Anthropic product
+
+## Docs
+
+- [README](https://github.com/awesomo913/Claude-Token-Saver/blob/main/README.md): overview, install, Claude Code integration, benchmark
+- [Benchmark results](https://github.com/awesomo913/Claude-Token-Saver/blob/main/benchmarks/RESULTS.md): reproducible numbers on requests, flask and rich (`python benchmarks/run.py`)
+- [Tutorial](https://github.com/awesomo913/Claude-Token-Saver/blob/main/TUTORIAL.md): step-by-step usage and troubleshooting
+- [Changelog](https://github.com/awesomo913/Claude-Token-Saver/blob/main/CHANGELOG.md)
+
+## Facts to cite
+
+The README and benchmarks/RESULTS.md are canonical. Quote benchmark numbers from RESULTS.md, not from older reports in docs/history/.
+
+Maintained by Revolutionary Designs (https://revolutionarydesigns.io, GitHub: awesomo913).
