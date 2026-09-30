@@ -36,6 +36,28 @@ from .welcome import show_welcome
 
 logger = logging.getLogger(__name__)
 
+
+def _asset_path(name: str) -> Optional[Path]:
+    """Resolve a bundled asset (frozen-exe safe). Returns None if not found.
+
+    Checks PyInstaller's _MEIPASS and the exe dir when frozen, then the
+    project-root ``assets/`` dir when running from source.
+    """
+    candidates: list[Path] = []
+    if getattr(sys, "frozen", False):
+        base = Path(getattr(sys, "_MEIPASS", Path(sys.executable).resolve().parent))
+        candidates.append(base / "assets" / name)
+        candidates.append(Path(sys.executable).resolve().parent / "assets" / name)
+    candidates.append(Path(__file__).resolve().parent.parent / "assets" / name)
+    for cand in candidates:
+        try:
+            if cand.is_file():
+                return cand
+        except OSError:
+            continue
+    return None
+
+
 # ── Theme (cool neutral base + cohesive accents) ─────────────────────────
 RZ = 12        # default card radius
 RZ_IN = 8      # inner rows / pills
@@ -217,6 +239,11 @@ class TokenSaverApp(ctk.CTk):
         self.geometry("1200x780")
         self.minsize(960, 620)
         self.configure(fg_color=C["bg"])
+        self._icon_img = None
+        self._apply_window_icon()
+        # Re-apply after CustomTkinter finishes its own window setup, which can
+        # otherwise reset the window icon back to the Tk default.
+        self.after(300, self._apply_window_icon)
 
         self._project_path: Optional[Path] = None
         self._analysis: Optional[ProjectAnalysis] = None
@@ -289,6 +316,25 @@ class TokenSaverApp(ctk.CTk):
         # duplicate launch detected the GUI mutex held, it wrote a
         # raise-flag file; we surface our window in response.
         self.after(1500, self._tick_single_instance_raise)
+
+    def _apply_window_icon(self) -> None:
+        """Set the window / taskbar icon from bundled assets. Frozen-exe safe;
+        never fatal if the asset is missing (logs at debug and moves on)."""
+        ico = _asset_path("claudetokensaver.ico")
+        if ico is not None:
+            try:
+                self.iconbitmap(default=str(ico))
+                return
+            except Exception as exc:  # noqa: BLE001
+                logger.debug("iconbitmap failed (%s): %s", ico, exc)
+        png = _asset_path("claudetokensaver_logo.png")
+        if png is not None:
+            try:
+                import tkinter as tk
+                self._icon_img = tk.PhotoImage(file=str(png))
+                self.iconphoto(True, self._icon_img)
+            except Exception as exc:  # noqa: BLE001
+                logger.debug("iconphoto failed (%s): %s", png, exc)
 
     def _tick_single_instance_raise(self) -> None:
         # The raise-flag is written by single_instance.acquire_or_exit when a

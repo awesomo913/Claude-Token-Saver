@@ -86,6 +86,7 @@ def main() -> None:
         "--windowed",
         "--name", APP_NAME,
         "--add-data", "claude_backend;claude_backend",
+        "--add-data", "assets;assets",
         "--hidden-import", "claude_backend",
         "--hidden-import", "claude_backend.gui",
         "--hidden-import", "claude_backend.backend",

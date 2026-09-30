@@ -11,7 +11,7 @@ a = Analysis(
     ['launch_token_saver.py'],
     pathex=[],
     binaries=[],
-    datas=[('claude_backend', 'claude_backend')],
+    datas=[('claude_backend', 'claude_backend'), ('assets', 'assets')],
     hiddenimports=hiddenimports,
     hookspath=[],
     hooksconfig={},
