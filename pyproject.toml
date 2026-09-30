@@ -3,51 +3,58 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gemini_coder_web"
-version = "3.0.0"
-description = "Universal multi-session browser AI automation"
+name = "claude-token-saver"
+version = "4.5.0"
+description = "Pre-stage small, relevant code snippets for Claude Code so it reads blocks instead of whole files."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [
-    {name = "Gemini Coder Team"}
-]
-keywords = ["ai", "automation", "browser", "coding", "gemini"]
+keywords = ["claude", "claude-code", "llm", "tokens", "context", "developer-tools"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
 ]
 
+# The CLI (scan / bootstrap / prep / status / clean / savings) is pure standard
+# library. tiktoken gives exact token counts; without it counts fall back to a
+# character heuristic.
 dependencies = [
+    "tiktoken>=0.7.0",
+]
+
+[project.optional-dependencies]
+# Windows desktop app: GUI, tray icon, overlay, global hotkey.
+gui = [
     "customtkinter>=5.2.0",
     "pyautogui>=0.9.54",
     "pyperclip>=1.8.0",
     "pystray>=0.19.0",
     "Pillow>=10.0.0",
     "psutil>=5.9.0",
-    "websocket-client>=1.6.0",
+    "keyboard>=0.13.5",
 ]
-
-[project.optional-dependencies]
 dev = [
     "pytest>=7.0.0",
-    "pytest-asyncio>=0.21.0",
 ]
 
 [project.scripts]
-gemini-coder-web = "gemini_coder_web.__main__:main"
+token-saver = "claude_backend.cli:main"
 
-[project.gui-scripts]
-gemini-coder-web = "gemini_coder_web.launch:main"
+[project.urls]
+Homepage = "https://github.com/awesomo913/Claude-Token-Saver"
+Issues = "https://github.com/awesomo913/Claude-Token-Saver/issues"
 
 [tool.setuptools.packages.find]
-where = ["."]
-include = ["gemini_coder*", "gemini_coder_web*"]
+include = ["claude_backend*"]
 
 [tool.setuptools.package-data]
-"*" = ["py.typed"]
+claude_backend = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

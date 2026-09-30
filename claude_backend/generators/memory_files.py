@@ -19,6 +19,22 @@ _PRESERVED_FILES: tuple[str, ...] = (
     "session_notes.md",
 )
 
+# Reference files Token Saver owns outright. ``clean`` deletes only these,
+# never anything else in a memory dir.
+GENERATED_FILES: tuple[str, ...] = (
+    "reference_architecture.md",
+    "reference_patterns.md",
+    "reference_utilities.md",
+    "project_conventions.md",
+    "hot_functions.md",
+)
+
+# MEMORY.md is shared with Claude Code's own auto-memory index, so Token
+# Saver only ever rewrites the block between these markers.
+INDEX_FILENAME = "MEMORY.md"
+INDEX_START = "<!-- claude-token-saver:start -->"
+INDEX_END = "<!-- claude-token-saver:end -->"
+
 
 def compute_project_slug(project_path: Path) -> str:
     """Compute the Claude Code project slug from an absolute path.
@@ -136,15 +152,8 @@ def write_memory_files(analysis: ProjectAnalysis) -> list[str]:
     for target_dir in [claude_dir, project_dir]:
         target_dir.mkdir(parents=True, exist_ok=True)
         for filename, content in files.items():
-            path = target_dir / filename
-            # v0.7.0 — never overwrite preserved files. Bootstrap
-            # regeneration must not clobber hand-maintained context
-            # like session_notes.md.
-            if filename in _PRESERVED_FILES and path.is_file():
-                logger.debug("preserved file kept: %s", path)
-                continue
-            path.write_text(content, encoding="utf-8")
-            written.append(str(path))
+            if write_memory_file(target_dir, filename, content):
+                written.append(str(target_dir / filename))
 
     # Write origin.txt at the slug dir's parent (sibling of memory/) so
     # /projects can recover the real path without slug-reverse-mangling.
@@ -156,6 +165,99 @@ def write_memory_files(analysis: ProjectAnalysis) -> list[str]:
 
     logger.info("Wrote %d memory files to 2 locations", len(files))
     return written
+
+
+def write_memory_file(target_dir: Path, filename: str, content: str) -> bool:
+    """Write one generated memory file. Returns False when it was left alone.
+
+    Preserved files are never overwritten. MEMORY.md is merged: only the
+    marked Token Saver block is replaced, so entries Claude Code (or the
+    user) keep in the same index survive regeneration.
+    """
+    path = target_dir / filename
+    if filename in _PRESERVED_FILES and path.is_file():
+        logger.debug("preserved file kept: %s", path)
+        return False
+    if filename == INDEX_FILENAME:
+        existing = path.read_text(encoding="utf-8", errors="replace") if path.is_file() else ""
+        content = merge_index(existing, content)
+    path.write_text(content, encoding="utf-8")
+    return True
+
+
+def _is_legacy_generated_index(text: str) -> bool:
+    """True for a pre-marker MEMORY.md that only lists Token Saver's files."""
+    lines = [line for line in text.splitlines() if line.strip()]
+    return bool(lines) and all(
+        any(f"]({name})" in line for name in GENERATED_FILES) for line in lines
+    )
+
+
+def merge_index(existing: str, block: str) -> str:
+    """Put ``block`` inside the Token Saver markers of an existing MEMORY.md."""
+    wrapped = f"{INDEX_START}\n{block.rstrip()}\n{INDEX_END}\n"
+    start = existing.find(INDEX_START)
+    end = existing.find(INDEX_END)
+    if start != -1 and end > start:
+        tail = existing[end + len(INDEX_END):].lstrip("\n")
+        return existing[:start] + wrapped + tail
+    if _is_legacy_generated_index(existing):
+        return wrapped
+    head = existing.rstrip("\n")
+    return f"{head}\n\n{wrapped}" if head else wrapped
+
+
+def strip_index(existing: str) -> str | None:
+    """Remove the Token Saver block. None means the file holds no block of ours."""
+    start = existing.find(INDEX_START)
+    end = existing.find(INDEX_END)
+    if start != -1 and end > start:
+        return (existing[:start] + existing[end + len(INDEX_END):]).strip()
+    if _is_legacy_generated_index(existing):
+        return ""
+    return None
+
+
+def remove_memory_files(project_path: Path) -> list[str]:
+    """Delete only what Token Saver generated, in both memory dirs.
+
+    Claude Code keeps its own auto-memory in the same
+    ``~/.claude/projects/<slug>/memory`` dir, so this never removes a
+    whole directory unless it is empty afterwards.
+    """
+    claude_dir, project_dir = get_memory_dirs(project_path)
+    removed: list[str] = []
+    for target_dir in [claude_dir, project_dir]:
+        if not target_dir.is_dir():
+            continue
+        for name in GENERATED_FILES:
+            path = target_dir / name
+            if path.is_file():
+                path.unlink()
+                removed.append(str(path))
+        index = target_dir / INDEX_FILENAME
+        if index.is_file():
+            remaining = strip_index(index.read_text(encoding="utf-8", errors="replace"))
+            if remaining == "":
+                index.unlink()
+                removed.append(str(index))
+            elif remaining is not None:
+                index.write_text(remaining + "\n", encoding="utf-8")
+                removed.append(f"{index} (Token Saver section)")
+        if not any(target_dir.iterdir()):
+            target_dir.rmdir()
+            removed.append(str(target_dir))
+
+    # origin.txt only exists for Token Saver's /projects lookup; drop it
+    # once nothing of ours (or anyone's) is left beside it.
+    slug_dir = claude_dir.parent
+    origin = slug_dir / "origin.txt"
+    if origin.is_file() and not claude_dir.exists():
+        origin.unlink()
+        removed.append(str(origin))
+        if not any(slug_dir.iterdir()):
+            slug_dir.rmdir()
+    return removed
 
 
 # ---------------------------------------------------------------------------

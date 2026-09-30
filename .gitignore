@@ -38,3 +38,11 @@ logs/rebuild_*.log
 # `git worktree add` running under .claude/worktrees/; worktrees are
 # filesystem-local dev state, never repo content.
 .claude/worktrees/
+
+# Output of running Token Saver on this repo itself (dogfooding). Regenerate
+# locally with `token-saver bootstrap .`; never commit it.
+.claude/snippets/
+.claude/memory/
+.claude/session_context.json
+logs/
+.venv/

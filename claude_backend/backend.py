@@ -182,15 +182,17 @@ class ClaudeContextManager:
 
         if self.config.generate_memory:
             try:
-                from .generators.memory_files import generate_memory_files, get_memory_dirs
+                from .generators.memory_files import (
+                    generate_memory_files, get_memory_dirs, write_memory_file,
+                )
                 files = generate_memory_files(analysis)
                 claude_dir, project_dir = get_memory_dirs(analysis.root)
                 for target_dir in [claude_dir, project_dir]:
                     target_dir.mkdir(parents=True, exist_ok=True)
                     for filename, content in files.items():
                         path_str = str(target_dir / filename)
-                        if manifest.needs_update(path_str, content):
-                            (target_dir / filename).write_text(content, encoding="utf-8")
+                        if (manifest.needs_update(path_str, content)
+                                and write_memory_file(target_dir, filename, content)):
                             manifest.record(path_str, content=content, generator="prep")
                             result.files_updated.append(path_str)
                         else:
@@ -276,13 +278,16 @@ class ClaudeContextManager:
                     claude_md.unlink()
                 removed.append(str(claude_md))
 
-        # Remove .claude/memory, .claude/snippets, .claude/manifest.jsonl
-        for subdir in ["memory", "snippets"]:
-            target = project_path / ".claude" / subdir
-            if target.is_dir():
-                import shutil
-                shutil.rmtree(target)
-                removed.append(str(target))
+        # Memory files live in two places (the project and Claude Code's own
+        # memory dir); remove only the ones Token Saver generated.
+        from .generators.memory_files import remove_memory_files
+        removed.extend(remove_memory_files(project_path))
+
+        snippets = project_path / ".claude" / "snippets"
+        if snippets.is_dir():
+            import shutil
+            shutil.rmtree(snippets)
+            removed.append(str(snippets))
 
         manifest = project_path / ".claude" / "manifest.jsonl"
         if manifest.is_file():
