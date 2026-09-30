@@ -51,6 +51,15 @@ def test_merge_takes_over_legacy_unmarked_index() -> None:
     assert merged.count("reference_architecture.md") == 1
 
 
+def test_duplicate_blocks_collapse_to_one() -> None:
+    doubled = merge_index(USER_INDEX, BLOCK) + merge_index("", BLOCK)
+
+    merged = merge_index(doubled, BLOCK)
+
+    assert merged.count(INDEX_START) == 1 and merged.count(INDEX_END) == 1
+    assert strip_index(doubled) == USER_INDEX.strip()
+
+
 def test_strip_returns_none_for_foreign_index() -> None:
     assert strip_index(USER_INDEX) is None
 

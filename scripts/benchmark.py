@@ -1,17 +1,21 @@
 """Reproducible token-savings benchmark for any project.
 
 For a seeded random sample of functions/classes in the project:
-  1. Turn the symbol name into a plain query ("load_config" -> "load config"),
-     optionally with a typo, and run Token Saver's search on it.
+  1. Build a query for it (see modes below), optionally add a typo, and run
+     Token Saver's search on it.
   2. hit@1 / hit@3: did the right block come back first / in the top 3?
   3. Savings: tokens of the top-3 snippets Token Saver would hand Claude,
      versus tokens of the whole file Claude would otherwise read.
 
-Caveat printed with every run: queries come from symbol names, which is the
-easy case for name-based search. Treat hit rates as an upper bound.
+Two query modes:
+  --mode name       query = the symbol name with spaces (easy case; upper bound)
+  --mode docstring  query = first line of the block's docstring, i.e. a plain
+                    English description of what the code does (harder, closer
+                    to how people actually ask)
 
 Run:
     python scripts/benchmark.py path/to/project
+    python scripts/benchmark.py path/to/project --mode docstring
     python scripts/benchmark.py path/to/project --queries 200 --typos --json out.json
 """
 
@@ -55,15 +59,32 @@ def add_typo(query: str, rng: random.Random) -> str:
     return " ".join(words)
 
 
+def docstring_query(block: CodeBlock) -> str:
+    """First non-empty docstring line, e.g. 'Return the proxies to use.'"""
+    for line in (block.docstring or "").splitlines():
+        line = line.strip()
+        if line:
+            return line
+    return ""
+
+
 def is_target(block: CodeBlock, target: CodeBlock) -> bool:
     return block.name == target.name and block.file_path == target.file_path
 
 
-def run(project: Path, n_queries: int, typos: bool, seed: int) -> dict:
+def run(project: Path, n_queries: int, typos: bool, seed: int, mode: str = "name") -> dict:
     analysis = ClaudeContextManager().analyze(project)
+    if mode == "name":
+        def make_query(b: CodeBlock) -> str:
+            return name_to_query(b.name)
+        min_words = 1
+    else:
+        make_query = docstring_query
+        min_words = 3  # skip one-word docstrings like "Constructor."
     blocks = [
         b for b in analysis.blocks
-        if b.end_line - b.start_line + 1 >= MIN_BLOCK_LINES and name_to_query(b.name)
+        if b.end_line - b.start_line + 1 >= MIN_BLOCK_LINES
+        and len(make_query(b).split()) >= min_words
     ]
     if not blocks:
         raise SystemExit(f"No functions/classes found in {project}")
@@ -73,7 +94,7 @@ def run(project: Path, n_queries: int, typos: bool, seed: int) -> dict:
     file_tokens: dict[str, int] = {}
     rows = []
     for target in sample:
-        query = name_to_query(target.name)
+        query = make_query(target)
         if typos:
             query = add_typo(query, rng)
         results = [b for _, b in smart_search(analysis.blocks, query, max_results=TOP_K)]
@@ -99,6 +120,7 @@ def run(project: Path, n_queries: int, typos: bool, seed: int) -> dict:
         "project": project.name,
         "blocks_indexed": len(analysis.blocks),
         "queries": len(rows),
+        "mode": mode,
         "typos": typos,
         "seed": seed,
         "tokenizer": "tiktoken cl100k_base (approximates Claude)" if has_bpe()
@@ -115,21 +137,23 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("project", type=Path)
     parser.add_argument("--queries", type=int, default=100)
+    parser.add_argument("--mode", choices=["name", "docstring"], default="name")
     parser.add_argument("--typos", action="store_true", help="add one typo per query")
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--json", type=Path, help="write full per-query results here")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.WARNING)
-    report = run(args.project.resolve(), args.queries, args.typos, args.seed)
+    report = run(args.project.resolve(), args.queries, args.typos, args.seed, args.mode)
 
     print(f"Project:          {report['project']} ({report['blocks_indexed']} blocks indexed)")
-    print(f"Queries:          {report['queries']} (seed {report['seed']}, typos={report['typos']})")
+    print(f"Queries:          {report['queries']} (mode={report['mode']}, seed {report['seed']}, typos={report['typos']})")
     print(f"Tokenizer:        {report['tokenizer']}")
     print(f"hit@1 / hit@3:    {report['hit_at_1']:.0%} / {report['hit_at_3']:.0%}")
     print(f"Token reduction:  mean {report['mean_reduction']:.0%}, "
           f"median {report['median_reduction']:.0%} (top-{TOP_K} snippets vs whole file)")
-    print("Note: queries are built from symbol names (best case for search).")
+    if args.mode == "name":
+        print("Note: name mode is the easy case for search; see --mode docstring.")
     if args.json:
         args.json.write_text(json.dumps(report, indent=2), encoding="utf-8")
         print(f"Per-query results: {args.json}")

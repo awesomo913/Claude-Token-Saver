@@ -244,8 +244,8 @@ def find_dependencies(root: Path) -> list[str]:
                     name = line.split(">=")[0].split("==")[0].split("<")[0].split("[")[0].strip()
                     if name:
                         deps.append(name)
-        except OSError:
-            pass
+        except OSError as exc:
+            logger.warning("Could not read %s: %s", req, exc)
 
     pyproject = root / "pyproject.toml"
     if pyproject.is_file():
@@ -266,7 +266,8 @@ def find_dependencies(root: Path) -> list[str]:
                         name = name.split(">=")[0].split("==")[0].split("<")[0].split("[")[0].strip()
                         if name:
                             deps.append(name)
-        except OSError:
-            pass
+        except OSError as exc:
+            logger.warning("Could not read %s: %s", pyproject, exc)
 
-    return deps
+    # The same package is often listed in both files.
+    return list(dict.fromkeys(deps))

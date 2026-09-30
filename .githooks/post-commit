@@ -16,7 +16,7 @@ changed=$(git diff-tree --no-commit-id --name-only -r HEAD)
 needs_build=false
 while IFS= read -r path; do
     case "$path" in
-        claude_backend/*|ai/*|classifier/*|extension_native_bridge/*|extensions/*|gemini_coder/*|gemini_coder_web/*|ui/*|scripts/build_exe.py|scripts/ensure_exe_current.py|launch_token_saver.py|launch_tray.py|broadcast.py|patch_upstream.py|build_exe.py|requirements.txt|pyproject.toml)
+        claude_backend/*|extensions/*|assets/*|scripts/ensure_exe_current.py|launch_token_saver.py|launch_tray.py|patch_upstream.py|build_exe.py|requirements.txt|pyproject.toml)
             needs_build=true
             break
             ;;

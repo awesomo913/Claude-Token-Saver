@@ -3,63 +3,36 @@
 
 ## Overview
 
-- **Files**: 131 (.py (106), .md (14), .json (6), .js (4), .toml (1))
-- **Entry points**: `broadcast.py`, `cdp_test.py`, `launch_token_saver.py`, `launch_tray.py`, `patch_upstream.py`
-- **Dependencies**: customtkinter, pyautogui, pyperclip, pystray, Pillow, psutil, websocket-client, keyboard, customtkinter, pyautogui
+- **Files**: 77 (.py (59), .md (11), .json (4), .js (2), .toml (1))
+- **Entry points**: `build_exe.py`, `launch_token_saver.py`, `launch_tray.py`, `patch_upstream.py`, `claude_backend/cli.py`
+- **Dependencies**: tiktoken, customtkinter, pyautogui, pyperclip, pystray, Pillow, psutil, keyboard
 - **Key files**: `README.md`, `CLAUDE.md`, `pyproject.toml`, `requirements.txt`, `.gitignore`
 
 ## Structure
 
 ```
-NeoAutocoder/  (5 files)
-ai/  (2 files)
-classifier/  (5 files)
-  data/  (1 files)
-claude_backend/  (39 files)
+claude_backend/  (40 files)
   analyzers/  (4 files)
   generators/  (4 files)
   scanners/  (4 files)
-docs/  (5 files)
+docs/  (8 files)
   analytics/  (2 files)
-extension_native_bridge/  (6 files)
-  extension/  (3 files)
-  host/  (1 files)
-  scripts/  (1 files)
+  history/  (3 files)
 extensions/  (2 files)
   claude_token_saver/  (2 files)
-gemini_coder/  (11 files)
-  ui/  (3 files)
-gemini_coder_web/  (14 files)
-  ui/  (2 files)
-scripts/  (12 files)
-tests/  (3 files)
+scripts/  (13 files)
+tests/  (5 files)
   literag_sample/  (3 files)
-ui/  (2 files)
 ```
 
 ## Conventions
 
-- Use `pathlib.Path` for all path operations
 - Type hints are used extensively -- maintain them
 - Uses print() for output (consider migrating to logging)
-- Absolute imports preferred
 
 ## Modules
 
-- `NeoAutocoder/core_loop.py`
-- `NeoAutocoder/provider_chain.py`
-- `NeoAutocoder/session.py`
-- `ai_profiles.py` -- AI profiles for universal browser automation
-- `auto_save.py` -- Auto-save task output to Downloads folder as .txt files
-- `broadcast.py` -- Broadcast mode — send a task to all active sessions and loop endlessly
-- `browser_actions.py` -- Low-level browser actions for controlling ANY AI web chat
-- `browser_client.py` -- Backward compatibility — imports from universal_client
-- `build_exe.py` -- Build script for Claude Token Saver (standalone Windows exe)
-- `cdp_client.py` -- Chrome DevTools Protocol (CDP) client for browser automation
-- `cdp_test.py` -- CDP diagnostic and testing utility [entry]
-- `classifier/classifier.py` -- Local prompt classifier — determines routing without any API calls
-- `classifier/splitter.py` -- Task splitter — decomposes a mixed prompt into free-model and Claude subtasks
-- `classifier/types.py` -- Shared data types for PromptRouter
+- `build_exe.py` -- Build script for Claude Token Saver (standalone Windows exe) [entry]
 - `claude_backend/analyzers/code_extractor.py` -- Code block extraction using AST for Python and state-machine for JS/TS
 - `claude_backend/analyzers/pattern_detector.py` -- Detect coding conventions and patterns by sampling Python files
 - `claude_backend/analyzers/structure_mapper.py` -- Map project structure: modules, imports, public API, entry points [entry]
@@ -85,7 +58,20 @@ ui/  (2 files)
 - `claude_backend/scanners/local.py` -- Local filesystem scanner for additional source directories
 - `claude_backend/scanners/project.py` -- Project scanner: discovers and catalogs all files in a target project [entry]
 - `claude_backend/search.py` -- Fuzzy semantic search engine for code snippets
+- `claude_backend/session_detector.py` -- Enumerate bootstrap-able projects and rank them for the overlay picker [entry]
 - `claude_backend/session_launcher.py` -- Session launcher — invoked by Claude Code SessionStart hook [entry]
+- `claude_backend/single_instance.py` -- Single-instance enforcement for Token Saver tray + launcher
+- `claude_backend/storage.py` -- Project storage with pathlib, proper logging, and manifest tracking
+- `claude_backend/tokenizer.py` -- Accurate token counting with BPE tokenizer + fast fallback
+- `claude_backend/tracker.py` -- Token savings tracker and session context memory
+- `claude_backend/tray.py` -- System tray icon for Claude Token Saver — passive reminder + quick actions [entry]
+- `claude_backend/types.py` -- Shared data types for claude_backend
+- `claude_backend/welcome.py` -- First-run welcome dialog — explains what Token Saver does, permissions, workflow
+- `launch_token_saver.py` -- Entry point for PyInstaller — bootstraps claude_backend as a package [entry]
+- `launch_tray.py` -- Entry point for tray-only mode — runs the system tray icon [entry]
+- `patch_upstream.py` -- Auto-patcher: applies known fixes to upstream code before building [entry]
+- `scripts/analyze_real_savings.py` -- Analyze REAL token savings from actual usage history
+- `scripts/benchmark.py` -- Reproducible token-savings benchmark for any project [entry]
 
 ## Snippets
 

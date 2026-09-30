@@ -50,6 +50,34 @@ def test_bootstrap_preserves_existing_claude_code_memory(project: Path) -> None:
     assert "keep me" in (claude_dir / "MEMORY.md").read_text(encoding="utf-8")
 
 
+def test_search_prefers_full_name_over_single_word_match() -> None:
+    from claude_backend.search import smart_search
+    from claude_backend.types import CodeBlock
+
+    def block(name: str) -> CodeBlock:
+        return CodeBlock(name=name, kind="function", source=f"def {name}(): ...",
+                         start_line=1, end_line=5, file_path="pkg/utils.py")
+
+    blocks = [block("get"), block("get_environ_proxies"), block("environ")]
+
+    results = smart_search(blocks, "get environ proxies", max_results=3)
+
+    assert results[0][1].name == "get_environ_proxies"
+
+
+def test_search_command_finds_block(project: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    code = main(["search", str(project), "multiply", "--source"])
+
+    out = capsys.readouterr().out
+    assert code == 0
+    assert "multiply" in out
+    assert "```" in out
+
+
+def test_search_command_no_match_exits_1(project: Path) -> None:
+    assert main(["search", str(project), "zzzqqqxx"]) == 1
+
+
 def test_scan_dry_run_writes_nothing(project: Path) -> None:
     before = sorted(p.name for p in project.rglob("*"))
 

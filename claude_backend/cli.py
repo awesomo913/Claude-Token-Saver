@@ -14,7 +14,7 @@ from .config import ScanConfig, load_config
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        prog="claude-backend",
+        prog="token-saver",
         description="Claude Code context generator -- save tokens by pre-staging project context.",
     )
     parser.add_argument("-v", "--verbose", action="store_true", help="Debug logging")
@@ -44,6 +44,14 @@ def main(argv: list[str] | None = None) -> int:
     p_stat = sub.add_parser("status", help="Show generated file state")
     p_stat.add_argument("project_path", type=Path, help="Path to target project")
 
+    # search — the core feature, usable without the GUI
+    p_search = sub.add_parser("search", help="Find the functions/classes matching a query")
+    p_search.add_argument("project_path", type=Path, help="Path to target project")
+    p_search.add_argument("query", help='What you are looking for, e.g. "load config"')
+    p_search.add_argument("-n", "--limit", type=int, default=5, help="Max results")
+    p_search.add_argument("--source", action="store_true",
+                          help="Print the code of each hit (ready to paste into Claude)")
+
     # clean
     p_clean = sub.add_parser("clean", help="Remove generated artifacts")
     p_clean.add_argument("project_path", type=Path, help="Path to target project")
@@ -63,7 +71,9 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     # Configure logging
-    level = logging.DEBUG if args.verbose else logging.INFO
+    # search output is meant to be read or piped, so keep scan chatter out of it
+    quiet_by_default = args.command == "search"
+    level = logging.DEBUG if args.verbose else (logging.WARNING if quiet_by_default else logging.INFO)
     logging.basicConfig(
         level=level,
         format="%(levelname)s: %(message)s",
@@ -135,6 +145,9 @@ def main(argv: list[str] | None = None) -> int:
         info = mgr.status(args.project_path)
         print(json.dumps(info, indent=2))
 
+    elif args.command == "search":
+        return _run_search(mgr, args.project_path, args.query, args.limit, args.source)
+
     elif args.command == "clean":
         if not args.yes:
             print("This will remove generated CLAUDE.md sections, memory files, and snippets.")
@@ -152,6 +165,25 @@ def main(argv: list[str] | None = None) -> int:
         for r in removed:
             print(f"  - {r}")
 
+    return 0
+
+
+def _run_search(mgr: ClaudeContextManager, project_path: Path, query: str,
+                limit: int, show_source: bool) -> int:
+    """Print the best-matching blocks. Exit 1 when nothing matches."""
+    from .search import smart_search
+    from .tokenizer import count_tokens
+
+    analysis = mgr.analyze(project_path)
+    results = smart_search(analysis.blocks, query, max_results=limit)
+    if not results:
+        print(f"No matches for {query!r}.", file=sys.stderr)
+        return 1
+    for score, block in results:
+        loc = f"{block.file_path}:{block.start_line}"
+        print(f"{loc}  {block.name} ({block.kind}, ~{count_tokens(block.source)} tokens, score {score:.0f})")
+        if show_source:
+            print(f"\n```\n{block.source.rstrip()}\n```\n")
     return 0
 
 

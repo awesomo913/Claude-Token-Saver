@@ -193,14 +193,25 @@ def _is_legacy_generated_index(text: str) -> bool:
     )
 
 
+def _remove_blocks(text: str) -> tuple[str, int | None]:
+    """Drop every Token Saver block. Returns (rest, offset of the first block)."""
+    first: int | None = None
+    while True:
+        start = text.find(INDEX_START)
+        end = text.find(INDEX_END, start + 1) if start != -1 else -1
+        if start == -1 or end == -1:
+            return text, first
+        if first is None:
+            first = start
+        text = text[:start] + text[end + len(INDEX_END):].lstrip("\n")
+
+
 def merge_index(existing: str, block: str) -> str:
     """Put ``block`` inside the Token Saver markers of an existing MEMORY.md."""
     wrapped = f"{INDEX_START}\n{block.rstrip()}\n{INDEX_END}\n"
-    start = existing.find(INDEX_START)
-    end = existing.find(INDEX_END)
-    if start != -1 and end > start:
-        tail = existing[end + len(INDEX_END):].lstrip("\n")
-        return existing[:start] + wrapped + tail
+    rest, first = _remove_blocks(existing)
+    if first is not None:
+        return rest[:first] + wrapped + rest[first:]
     if _is_legacy_generated_index(existing):
         return wrapped
     head = existing.rstrip("\n")
@@ -209,13 +220,23 @@ def merge_index(existing: str, block: str) -> str:
 
 def strip_index(existing: str) -> str | None:
     """Remove the Token Saver block. None means the file holds no block of ours."""
-    start = existing.find(INDEX_START)
-    end = existing.find(INDEX_END)
-    if start != -1 and end > start:
-        return (existing[:start] + existing[end + len(INDEX_END):]).strip()
+    rest, first = _remove_blocks(existing)
+    if first is not None:
+        return rest.strip()
     if _is_legacy_generated_index(existing):
         return ""
     return None
+
+
+def _try_remove(path: Path, removed: list[str], label: str | None = None) -> bool:
+    """unlink/rmdir that logs and keeps going (e.g. a file open in an editor)."""
+    try:
+        path.rmdir() if path.is_dir() else path.unlink()
+    except OSError as exc:
+        logger.warning("Could not remove %s: %s", path, exc)
+        return False
+    removed.append(label or str(path))
+    return True
 
 
 def remove_memory_files(project_path: Path) -> list[str]:
@@ -223,7 +244,8 @@ def remove_memory_files(project_path: Path) -> list[str]:
 
     Claude Code keeps its own auto-memory in the same
     ``~/.claude/projects/<slug>/memory`` dir, so this never removes a
-    whole directory unless it is empty afterwards.
+    whole directory unless it is empty afterwards. A file that cannot be
+    removed is logged and skipped; the rest of the clean still runs.
     """
     claude_dir, project_dir = get_memory_dirs(project_path)
     removed: list[str] = []
@@ -233,30 +255,28 @@ def remove_memory_files(project_path: Path) -> list[str]:
         for name in GENERATED_FILES:
             path = target_dir / name
             if path.is_file():
-                path.unlink()
-                removed.append(str(path))
+                _try_remove(path, removed)
         index = target_dir / INDEX_FILENAME
         if index.is_file():
-            remaining = strip_index(index.read_text(encoding="utf-8", errors="replace"))
-            if remaining == "":
-                index.unlink()
-                removed.append(str(index))
-            elif remaining is not None:
-                index.write_text(remaining + "\n", encoding="utf-8")
-                removed.append(f"{index} (Token Saver section)")
+            try:
+                remaining = strip_index(index.read_text(encoding="utf-8", errors="replace"))
+                if remaining == "":
+                    _try_remove(index, removed)
+                elif remaining is not None:
+                    index.write_text(remaining + "\n", encoding="utf-8")
+                    removed.append(f"{index} (Token Saver section)")
+            except OSError as exc:
+                logger.warning("Could not update %s: %s", index, exc)
         if not any(target_dir.iterdir()):
-            target_dir.rmdir()
-            removed.append(str(target_dir))
+            _try_remove(target_dir, removed)
 
     # origin.txt only exists for Token Saver's /projects lookup; drop it
     # once nothing of ours (or anyone's) is left beside it.
     slug_dir = claude_dir.parent
     origin = slug_dir / "origin.txt"
     if origin.is_file() and not claude_dir.exists():
-        origin.unlink()
-        removed.append(str(origin))
-        if not any(slug_dir.iterdir()):
-            slug_dir.rmdir()
+        if _try_remove(origin, removed) and not any(slug_dir.iterdir()):
+            _try_remove(slug_dir, removed)
     return removed
 
 

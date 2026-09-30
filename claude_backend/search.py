@@ -421,6 +421,17 @@ def score_block(block: CodeBlock, query_terms: list[str], raw_words: list[str]) 
     if name_lower in raw_words:
         score += 25.0
 
+    # Reward matching the WHOLE name, not one word of it. Without this, a
+    # method called `get` outranked `get_environ_proxies` for the query
+    # "get environ proxies" because both earned the same +10 for "get".
+    if name_words and raw_words:
+        hits = sum(1 for nw in name_words if nw in raw_words)
+        name_cover = hits / len(name_words)
+        query_cover = sum(1 for qw in raw_words if qw in name_words) / len(raw_words)
+        score += 30.0 * name_cover * query_cover
+        if "".join(name_words) == "".join(raw_words):
+            score += 20.0  # query is the symbol name, just spelled with spaces
+
     doc_lower = (block.docstring or "").lower()
     doc_words = set(re.split(r"\W+", doc_lower)) if doc_lower else set()
     path_lower = block.file_path.lower()

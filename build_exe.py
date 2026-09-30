@@ -8,7 +8,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 APP_NAME = "ClaudeTokenSaver"
 ICON = HERE / "assets" / "claudetokensaver.ico"
-ICON_SOURCE = Path(r"C:\Users\computer\Desktop\AI\cursor_token_saver\assets\claudetokensaver.ico")
 DESKTOP_LNK = Path.home() / "Desktop" / f"{APP_NAME}.lnk"
 
 
@@ -21,9 +20,6 @@ DEPLOY_TARGETS: list[Path] = _default_deploy_targets()
 
 
 def _ensure_icon() -> Path | None:
-    ICON.parent.mkdir(parents=True, exist_ok=True)
-    if ICON_SOURCE.exists():
-        shutil.copy2(ICON_SOURCE, ICON)
     return ICON if ICON.exists() else None
 
 
